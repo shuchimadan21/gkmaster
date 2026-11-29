@@ -1,0 +1,502 @@
+{
+ "date": "2026-11-29",
+ "title": "Lok Sabha seats may rise from 543 to 816 under new delimitation bills; Indian women win Asian Champions Trophy hockey for record fourth time; India sweeps both World Junior chess titles",
+ "updatedAt": "2026-11-29T06:20:00+05:30",
+ "morning": {
+  "greeting": "Good morning!",
+  "line": "It's Sunday! Delhi-NCR wakes up to a foggy, chilly morning (about 10 °C) and 'very poor' air, so stay indoors early and keep outdoor play short.",
+  "thought": "A team that is a goal down at half-time has not lost; it has only found out how hard it must work in the second half. Never judge your day by its first half.",
+  "day": {
+   "name": "International Day of Solidarity with the Palestinian People (29 November)",
+   "about": "The United Nations observes this day every year on 29 November. It was chosen because on 29 November 1947 the UN General Assembly adopted Resolution 181, a plan to divide Palestine. The day was first marked in 1978 and reminds the world of the Palestinian people's rights."
+  },
+  "word": {
+   "word": "Delimitation",
+   "meaning": "(noun) the act of fixing or redrawing the boundaries of an area, such as an election constituency.",
+   "example": "After delimitation, our town may fall in a new Lok Sabha constituency."
+  },
+  "task": "Find out the name of your Lok Sabha constituency and your MP. If Parliament grows from 543 to 816 seats, by roughly what percentage would it increase? Show your working."
+ },
+ "headlines": [
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "New Delhi · India",
+   "title": "Government to bring bills that would raise Lok Sabha seats from 543 to 816 and reserve one-third for women.",
+   "summary": "The Lok Sabha will meet in a special four-day sitting from Monday (30 November to 3 December). The government will introduce three bills: the Constitution (132nd Amendment) Bill, 2026, the Delimitation (Second) Bill, 2026 and the Union Territories Laws (Amendment) Second Bill, 2026. If passed, every state would get about 50% more seats, the Lok Sabha would grow from 543 to 816 members, and 33% of seats would be reserved for women in the 2029 Lok Sabha election. Law Minister Arjun Ram Meghwal will move the first two bills and Home Minister Amit Shah the third.",
+   "gk": "Delimitation means redrawing the boundaries of constituencies based on population. A Constitution amendment bill needs a special (two-thirds) majority in both Houses of Parliament.",
+   "source": "News On AIR (28 Nov 2026)",
+   "url": "https://newsonair.gov.in/govt-to-introduce-delimitation-second-bill-2026-in-special-sitting-of-ls/"
+  },
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "Sikkim · West Bengal",
+   "title": "All 14 tunnels dug on the Sivok-Rangpo line, bringing Sikkim closer to its first railway.",
+   "summary": "Indian Railways has finished digging Tunnel No. 10, the longest tunnel (5.3 km) on the Sivok-Rangpo new railway line. With this, the digging of all 14 tunnels on the project is complete. Workers dug from both ends and through two side access tunnels. Lining the tunnels, laying the track and installing safety systems are still to be done. The 45-km broad gauge line runs through Darjeeling and Kalimpong districts of West Bengal and Pakyong district of Sikkim, and will help trade and tourism.",
+   "gk": "Sikkim became the 22nd state of India in 1975. Its capital is Gangtok, and it is the only Indian state that still has no railway line. The Teesta is Sikkim's main river.",
+   "source": "News On AIR (28 Nov 2026)",
+   "url": "https://newsonair.gov.in/completion-of-excavation-work-in-tunnel-10-brings-sikkim-closer-to-first-rail-connectivity/"
+  },
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "Kyiv · Ukraine",
+   "title": "Russia-Ukraine war: seven killed in Ukraine as both sides launch large drone attacks.",
+   "summary": "At least seven people were killed when a Russian strike hit a business in Nizhyn in Ukraine's northern Chernihiv region. Russia's Defence Ministry said it shot down more than 1,200 Ukrainian drones overnight, one of the highest numbers since the war began. Moscow's mayor said 123 drones heading towards the Russian capital were stopped. In the Russian-held part of Zaporizhzhia, two people died when a drone hit a hospital vehicle.",
+   "gk": "Ukraine's capital is Kyiv and its currency is the hryvnia. Russia launched its full-scale invasion of Ukraine in February 2022. The Dnieper is Ukraine's longest river.",
+   "source": "News On AIR (28 Nov 2026)",
+   "url": "https://newsonair.gov.in/ukraine-7-killed-several-injured-in-russian-attacks/"
+  },
+  {
+   "aud": "students",
+   "cat": "Environment",
+   "place": "North India",
+   "title": "IMD warns of dense fog over Delhi, Punjab, Haryana, UP and Himachal; snow likely in J&K from 4 December.",
+   "summary": "The India Meteorological Department (IMD) has forecast dense fog on Sunday over Delhi, Haryana, Chandigarh, Punjab, Uttar Pradesh and Himachal Pradesh. Delhi's air quality slipped to 'very poor' with an AQI of 315 at 8 pm on Saturday. Jammu and Kashmir will stay mostly dry until 3 December, but a fresh western disturbance is expected to bring light rain and snow from 4 to 7 December. In the south, thunderstorms are likely over Tamil Nadu, Puducherry, Lakshadweep and the Andaman and Nicobar Islands.",
+   "gk": "A western disturbance is a storm system from the Mediterranean region that brings winter rain and snow to north India. IMD was set up in 1875 and works under the Ministry of Earth Sciences.",
+   "source": "News On AIR (28 Nov 2026)",
+   "url": "https://newsonair.gov.in/imd-forecasts-dense-fog-over-north-india-tomorrow/"
+  },
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "Bhopal · Madhya Pradesh",
+   "title": "Indian women beat China 3-1 to win the Asian Champions Trophy hockey for a record fourth time.",
+   "summary": "Defending champions India came back from a goal down to beat China 3-1 in the final of the Women's Asian Champions Trophy in Bhopal. China led 1-0 at half-time, but Deepika equalised in the 37th minute, Ishika put India ahead in the 41st minute and Deepika scored again a minute later. It is India's record fourth title and third in a row (a hat-trick). Japan beat Malaysia 5-2 to win bronze.",
+   "gk": "Hockey India is the national body for the sport. India has won eight Olympic gold medals in men's hockey. Major Dhyan Chand's birthday, 29 August, is celebrated as National Sports Day.",
+   "source": "News On AIR (28 Nov 2026)",
+   "url": "https://newsonair.gov.in/womens-hockey-india-defeat-china-to-lift-trophy-for-fourth-time/"
+  },
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "Caracas · Venezuela",
+   "title": "Ethan Vaz and B. Savitha Shri win both World Junior (U-20) Chess titles for India.",
+   "summary": "At the World Junior Under-20 Chess Championship in Caracas, Venezuela, 15-year-old Ethan Vaz won the Open section with 9 points from 11 rounds, ahead of Azerbaijan's Khagan Ahmed and India's Prraneeth Vuppala. B. Savitha Shri won the Girls' section unbeaten with 9.5 points. It is the first time since 2008 that India has won both titles in the same year; that year Abhijeet Gupta and Harika Dronavalli won them in Turkey.",
+   "gk": "Caracas is the capital of Venezuela, a country in South America. FIDE, the world chess body, was founded in 1924. Viswanathan Anand became India's first Grandmaster in 1988.",
+   "source": "News On AIR (28 Nov 2026)",
+   "url": "https://newsonair.gov.in/ethan-vaz-and-b-savitha-make-india-sweep-both-u20-world-chess-championship-titles/"
+  },
+  {
+   "aud": "adults",
+   "cat": "International Relations",
+   "place": "New Delhi · India",
+   "title": "India hosts IORA Council of Ministers, announces $500,000 grant and adopts Delhi Communiqué 2026.",
+   "summary": "The 25th Meeting of the Council of Ministers of the Indian Ocean Rim Association (IORA) was held in New Delhi, chaired by External Affairs Minister Dr S. Jaishankar. Ministers from 23 member states and 12 dialogue partners attended. The Council approved two Indian proposals for IORA Centres of Excellence: a Digital Innovation Hub at CSIR-National Institute of Oceanography, Goa and a Centre in Maritime Law at Rashtriya Raksha University, Gujarat. India announced a USD 500,000 grant for IORA's capacity-building, and the meeting adopted the Delhi Communiqué 2026. IORA's Action Plan for 2028-2032 was also discussed.",
+   "gk": "IORA was set up in 1997 and its secretariat is in Mauritius. It has 23 member states; India is a founding member.",
+   "exam": "Remember: 25th IORA Council of Ministers, New Delhi; India's grant USD 500,000; Delhi Communiqué 2026; CoEs at CSIR-NIO Goa (digital innovation) and RRU Gujarat (maritime law).",
+   "source": "News On AIR (28 Nov 2026)",
+   "url": "https://newsonair.gov.in/india-announces-500000-grant-for-indian-ocean-rim-association-institutions-capacity-building-adopts-delhi-communique-2026-for-peaceful-and-stable-indian-ocean/"
+  },
+  {
+   "aud": "adults",
+   "cat": "Economy",
+   "place": "New Delhi · India",
+   "title": "Textiles Ministry puts stock limits on raw jute for balers, stockists and traders.",
+   "summary": "To keep supply steady and stop hoarding, the government has fixed limits on how much raw jute traders can hold. Registered balers with a baling press can keep up to 1,000 quintals; other stockists registered on the Jute SMART portal up to 100 quintals; and unregistered stockists or balers only 5 quintals. Jute mills can hold up to 90 days' consumption. Anyone holding more must sell and deliver the excess by the 10th of the next month, and must declare stocks every fortnight on the Jute SMART portal.",
+   "gk": "India is the world's largest producer of jute, the 'golden fibre'. West Bengal grows the most jute. The National Jute Board works under the Ministry of Textiles.",
+   "exam": "Remember: Raw jute stock limits — balers 1,000 qtl, registered stockists 100 qtl, unregistered 5 qtl, mills 90 days' consumption; Jute SMART portal; Ministry of Textiles.",
+   "source": "News On AIR (28 Nov 2026)",
+   "url": "https://newsonair.gov.in/govt-limits-jute-stock-for-balers-stockists-and-traders-to-ensure-availability/"
+  },
+  {
+   "aud": "adults",
+   "cat": "Schemes",
+   "place": "Haridwar · Uttarakhand",
+   "title": "NAVYA 2.0 launched to give vocational skill training to girls and young women aged 16-25.",
+   "summary": "Union Women and Child Development Minister Annapurna Devi launched the second phase, NAVYA 2.0, in Haridwar, Uttarakhand. It is a joint scheme of the Ministry of Women and Child Development and the Ministry of Skill Development and Entrepreneurship. It will run in 100 districts across 24 states and UTs, and the age group has been widened from 16-18 years to 16-25 years. She also opened Saksham Anganwadi Centres and new Anganwadis under PM JANMAN and gave certificates to PMKVY trainees.",
+   "gk": "PMKVY = Pradhan Mantri Kaushal Vikas Yojana, the flagship skilling scheme. PM JANMAN is a mission for Particularly Vulnerable Tribal Groups (PVTGs).",
+   "exam": "Remember: NAVYA 2.0 = MWCD + MSDE; launched in Haridwar; 100 districts, 24 States/UTs; age group 16-25 years.",
+   "source": "News On AIR (28 Nov 2026)",
+   "url": "https://newsonair.gov.in/navya-2-0-empowers-adolescent-girls-and-young-women-through-vocational-skill-training/"
+  },
+  {
+   "aud": "adults",
+   "cat": "Defence",
+   "place": "New Delhi · India",
+   "title": "CDS Gen N.S. Raja Subramani says India must build its own defence capabilities for future wars.",
+   "summary": "Chief of Defence Staff General N.S. Raja Subramani said in a lecture in New Delhi that self-reliance (Atmanirbharta) in defence is essential to sustain future military operations. He said warfare is moving from 'network-centric' to 'decision-centric', relying more on AI, constant surveillance and integrated capabilities. He called for a joint communication network for the three services and more focus on space, cyber defence, electronic warfare and underground warfare, citing Operation Sindoor and indigenous systems such as BrahMos and Akash.",
+   "gk": "The post of Chief of Defence Staff (CDS) was created in 2019; General Bipin Rawat was the first CDS. The CDS heads the Department of Military Affairs.",
+   "exam": "Remember: Current CDS = Gen N.S. Raja Subramani; warfare shifting from network-centric to decision-centric; indigenous systems BrahMos and Akash.",
+   "source": "News On AIR (28 Nov 2026)",
+   "url": "https://newsonair.gov.in/cds-general-n-s-raja-subramani-stresses-india-must-develop-indigenous-defence-capabilities-to-sustain-future-military-operations/"
+  },
+  {
+   "aud": "adults",
+   "cat": "Trade",
+   "place": "Jaipur & Dehradun · India",
+   "title": "Commerce Ministry holds workshops in Jaipur and Dehradun on using India's Free Trade Agreements.",
+   "summary": "The Ministry of Commerce and Industry held outreach programmes in Jaipur and Dehradun to help exporters, entrepreneurs and MSMEs benefit from India's Free Trade Agreements (FTAs). In Dehradun, MoS for MSME Bharat Singh Chaudhary said FTAs with Australia, the UAE and New Zealand give zero-duty or low-duty access to Indian goods. In Jaipur, Commerce Secretary Rajesh Agrawal urged businesses to make greater use of this preferential market access.",
+   "gk": "India-UAE CEPA came into force in May 2022 and India-Australia ECTA in December 2022. An FTA cuts or removes customs duties on trade between partner countries.",
+   "exam": "Remember: FTA outreach — Jaipur (Commerce Secretary Rajesh Agrawal) and Dehradun (MoS MSME Bharat Singh Chaudhary); FTAs cited: Australia, UAE, New Zealand.",
+   "source": "News On AIR (28 Nov 2026)",
+   "url": "https://newsonair.gov.in/commerce-ministry-organises-series-of-workshops-on-opportunities-arising-from-ftas/"
+  },
+  {
+   "aud": "adults",
+   "cat": "Appointments",
+   "place": "Jalandhar · Punjab",
+   "title": "Punjab Armed Police DG M.F. Farooqui elected President of the Indian Tchoukball Federation.",
+   "summary": "M.F. Farooqui, Director General of the Punjab Armed Police, was elected unopposed as President of the Indian Tchoukball Federation at an election held at the PAP Complex in Jalandhar. Dr Rashmi Vij was made General Secretary. The first South Asian Tchoukball Championship will be held in Jalandhar from 26 to 28 February next year, and efforts are on to register the federation with the Union Sports Ministry.",
+   "gk": "Tchoukball is an indoor team sport in which players bounce the ball off a small rebound frame; it was created by Swiss doctor Hermann Brandt in the 1970s. Jalandhar is known as India's sports goods hub.",
+   "exam": "Remember: Indian Tchoukball Federation President = M.F. Farooqui (DG, PAP); General Secretary = Dr Rashmi Vij; first South Asian Championship in Jalandhar, 26-28 Feb.",
+   "source": "News On AIR (28 Nov 2026)",
+   "url": "https://newsonair.gov.in/dg-punjab-armed-police-elected-as-president-of-indian-tchoukball-federation/"
+  }
+ ],
+ "quiz": [
+  {
+   "headline": 1,
+   "q": "Under the proposed bill, the strength of the Lok Sabha would rise from 543 to how many seats?",
+   "options": [
+    "750",
+    "816",
+    "888",
+    "650"
+   ],
+   "answer": 1,
+   "explain": "The bill would raise Lok Sabha seats from 543 to 816, with 33% reserved for women."
+  },
+  {
+   "headline": 2,
+   "q": "Tunnel No. 10, now fully dug, is part of which railway project?",
+   "options": [
+    "Sivok-Rangpo",
+    "Rishikesh-Karnaprayag",
+    "Jiribam-Imphal",
+    "Bairabi-Sairang"
+   ],
+   "answer": 0,
+   "explain": "It is the longest (5.3 km) of 14 tunnels on the Sivok-Rangpo line to Sikkim."
+  },
+  {
+   "headline": 3,
+   "q": "Nizhyn, where a Russian strike killed seven people, is in which Ukrainian region?",
+   "options": [
+    "Zaporizhzhia",
+    "Kharkiv",
+    "Odesa",
+    "Chernihiv"
+   ],
+   "answer": 3,
+   "explain": "Nizhyn is in the Chernihiv region of northern Ukraine."
+  },
+  {
+   "headline": 4,
+   "q": "What weather system is expected to bring rain and snow to J&K from 4 to 7 December?",
+   "options": [
+    "A cyclone",
+    "The south-west monsoon",
+    "A western disturbance",
+    "A heat wave"
+   ],
+   "answer": 2,
+   "explain": "A fresh western disturbance will bring light rain and snow from 4 to 7 December."
+  },
+  {
+   "headline": 5,
+   "q": "Whom did India beat 3-1 in the final of the Women's Asian Champions Trophy?",
+   "options": [
+    "Japan",
+    "China",
+    "Malaysia",
+    "South Korea"
+   ],
+   "answer": 1,
+   "explain": "India beat China 3-1 in Bhopal for a record fourth title."
+  },
+  {
+   "headline": 6,
+   "q": "In which city was the World Junior U-20 Chess Championship held?",
+   "options": [
+    "Caracas",
+    "Lima",
+    "Bogota",
+    "Santiago"
+   ],
+   "answer": 0,
+   "explain": "It was held in Caracas, Venezuela."
+  },
+  {
+   "headline": 7,
+   "q": "How much did India announce as a grant for IORA's capacity-building?",
+   "options": [
+    "USD 1 million",
+    "USD 250,000",
+    "USD 5 million",
+    "USD 500,000"
+   ],
+   "answer": 3,
+   "explain": "India announced USD 500,000 and the meeting adopted the Delhi Communiqué 2026."
+  },
+  {
+   "headline": 8,
+   "q": "What is the stock limit for registered balers of raw jute?",
+   "options": [
+    "100 quintals",
+    "5 quintals",
+    "1,000 quintals",
+    "10,000 quintals"
+   ],
+   "answer": 2,
+   "explain": "Registered balers can hold up to 1,000 quintals; other registered stockists 100 quintals."
+  },
+  {
+   "headline": 9,
+   "q": "Under NAVYA 2.0, the eligible age group has been widened to:",
+   "options": [
+    "16-25 years",
+    "14-18 years",
+    "18-30 years",
+    "16-21 years"
+   ],
+   "answer": 0,
+   "explain": "It was widened from 16-18 years to 16-25 years."
+  },
+  {
+   "headline": 10,
+   "q": "According to the CDS, warfare is shifting from 'network-centric' to:",
+   "options": [
+    "platform-centric",
+    "decision-centric",
+    "soldier-centric",
+    "weapon-centric"
+   ],
+   "answer": 1,
+   "explain": "Gen Raja Subramani said warfare is becoming decision-centric, relying more on AI and surveillance."
+  },
+  {
+   "headline": 11,
+   "q": "Which three FTA partners did MoS Bharat Singh Chaudhary cite in Dehradun?",
+   "options": [
+    "USA, UK, Japan",
+    "EU, Canada, Russia",
+    "Australia, UAE, New Zealand",
+    "Singapore, Korea, Chile"
+   ],
+   "answer": 2,
+   "explain": "He cited FTAs with Australia, the UAE and New Zealand."
+  },
+  {
+   "headline": 12,
+   "q": "Who has been elected President of the Indian Tchoukball Federation?",
+   "options": [
+    "Rashmi Vij",
+    "Gaurav Yadav",
+    "Arpit Shukla",
+    "M.F. Farooqui"
+   ],
+   "answer": 3,
+   "explain": "M.F. Farooqui, DG of Punjab Armed Police, was elected unopposed."
+  }
+ ],
+ "ai": [
+  {
+   "aud": "students",
+   "place": "Dubai · UAE",
+   "title": "A Dubai school group plans an AI-led school where pupils learn at their own pace.",
+   "summary": "Gems Education is piloting an AI-led learning model through its 'GR8 School', with a soft launch expected in January. Pupils would study academic subjects with AI tools at their own speed, with about 90 minutes to two hours a day of teacher-led academic learning. Some experts warn about relying too much on AI, while Gems says technology should support teachers, not replace them. The UAE has taught AI lessons in government schools from kindergarten to Grade 12 since the 2025-26 academic year.",
+   "gk": "The UAE (United Arab Emirates) has seven emirates; its capital is Abu Dhabi. The UAE appointed the world's first Minister of State for AI in 2017.",
+   "source": "The National (17 Nov 2026)",
+   "url": "https://www.thenationalnews.com/news/uae/2026/11/17/will-teachers-be-replaced-by-ai-in-classrooms/",
+   "quiz": {
+    "q": "What is the name of the AI-led school model being piloted by Gems Education?",
+    "options": [
+     "AI Academy",
+     "GR8 School",
+     "Smart Shala",
+     "FutureLab"
+    ],
+    "answer": 1,
+    "explain": "Gems is piloting the GR8 School, with a soft launch expected in January."
+   }
+  },
+  {
+   "aud": "students",
+   "place": "United States",
+   "title": "US teachers bring back handwritten work and oral tests so students cannot lean on AI chatbots.",
+   "summary": "Teachers across the US are redesigning their classes to limit the use of AI chatbots. A sixth-grade humanities teacher, Tristen Chang, is one of them. Teachers are giving more handwritten and in-class writing, oral presentations, oral exams and face-to-face discussions, so that students do the thinking themselves. No national count of schools making these changes has been reported.",
+   "gk": "A chatbot is a computer program that talks with people using text or voice. ChatGPT was launched by OpenAI in November 2022.",
+   "source": "Wisevoter (28 Nov 2026)",
+   "url": "https://wisevoter.com/world/us/2026/11/28/teachers-redesign-classrooms-limit-ai-chatbot-use",
+   "quiz": {
+    "q": "Which kind of work are US teachers using more to limit AI chatbot use?",
+    "options": [
+     "Online homework",
+     "Take-home projects",
+     "Handwritten and in-class work",
+     "Multiple-choice apps"
+    ],
+    "answer": 2,
+    "explain": "Teachers are assigning more handwritten and in-class work and oral exams."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "India",
+   "title": "Google opens its AI educator training to all Indian teachers in English and six Indian languages.",
+   "summary": "Google says its AI training for educators (Google AI Educator Series) trained 80,000 teachers in India in September sessions, and is now available to all Indian educators as self-paced online modules. The modules are offered in English and six Indian languages: Hindi, Marathi, Telugu, Assamese, Odia and Punjabi, with more languages planned next year. The programme is also expanding to Brazil, Mexico, Spain, Australia and sub-Saharan Africa.",
+   "gk": "Assamese, Odia and Punjabi are among the 22 languages in the Eighth Schedule of the Constitution. NEP 2020 calls for regular professional development of teachers.",
+   "exam": "Remember: Google AI Educator Series — 80,000 Indian educators trained in September; modules in English + 6 languages (Hindi, Marathi, Telugu, Assamese, Odia, Punjabi).",
+   "source": "Google blog (Nov 2026)",
+   "url": "https://blog.google/products-and-platforms/products/education/google-ai-educator-series-global-expansion-november-2026/",
+   "quiz": {
+    "q": "How many educators did Google's AI training reach in India in the September sessions?",
+    "options": [
+     "8,000",
+     "80,000",
+     "8 lakh",
+     "1 crore"
+    ],
+    "answer": 1,
+    "explain": "80,000 educators were trained; modules are now open to all Indian educators."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "Mumbai · India",
+   "title": "SEBI exploring a dedicated, India-made AI model for the securities market.",
+   "summary": "SEBI Chairman Tuhin Kanta Pandey said the regulator is exploring a dedicated AI model for the securities market to protect data confidentiality and keep systems reliable. It would be built in India as part of Digital Public Infrastructure. SEBI also plans AI cybersecurity training for engineers with Rashtriya Raksha University and NISM. He said unique investors have grown about four times since 2018-19 to around 15.4 crore, and equity market capitalisation has crossed ₹500 lakh crore.",
+   "gk": "SEBI (Securities and Exchange Board of India) became a statutory body in 1992 and is headquartered in Mumbai. NISM = National Institute of Securities Markets.",
+   "exam": "Remember: SEBI Chairman = Tuhin Kanta Pandey; dedicated AI model as DPI; unique investors ~15.4 crore; market cap > ₹500 lakh crore; training with RRU and NISM.",
+   "source": "News On AIR (28 Nov 2026)",
+   "url": "https://newsonair.gov.in/sebi-plans-to-develop-dedicated-ai-model-for-data-confidentiality-and-reliability/",
+   "quiz": {
+    "q": "Who is the SEBI Chairman who spoke about a dedicated AI model for the securities market?",
+    "options": [
+     "Madhabi Puri Buch",
+     "Sanjay Malhotra",
+     "Ajay Tyagi",
+     "Tuhin Kanta Pandey"
+    ],
+    "answer": 3,
+    "explain": "SEBI Chairman Tuhin Kanta Pandey spoke at a market event on 28 Nov."
+   }
+  }
+ ],
+ "weather": {
+  "city": "Delhi-NCR",
+  "days": [
+   {
+    "date": "2026-11-29",
+    "condition": "Mist and moderate fog in the morning, then mainly clear",
+    "max": 25,
+    "min": 10
+   },
+   {
+    "date": "2026-11-30",
+    "condition": "Mist and moderate fog in the morning, then mainly clear",
+    "max": 24,
+    "min": 10
+   },
+   {
+    "date": "2026-12-01",
+    "condition": "Foggy morning, then partly cloudy",
+    "max": 23,
+    "min": 9
+   },
+   {
+    "date": "2026-12-02",
+    "condition": "Shallow fog in the morning, then partly cloudy",
+    "max": 23,
+    "min": 9
+   },
+   {
+    "date": "2026-12-03",
+    "condition": "Shallow fog in the morning, then partly cloudy",
+    "max": 23,
+    "min": 9
+   }
+  ],
+  "facts": [
+   {
+    "label": "Sunrise",
+    "value": "06:55"
+   },
+   {
+    "label": "Sunset",
+    "value": "about 17:24"
+   },
+   {
+    "label": "Latest observed max/min (Safdarjung, 27 Nov)",
+    "value": "28.6 °C / 9.3 °C (max 2.6 °C above normal, min 1.0 °C below); Ghaziabad 28 °C / 9.2 °C"
+   },
+   {
+    "label": "IMD warnings for Delhi",
+    "value": "Dense fog likely today (29 Nov); no rain expected for the next 7 days"
+   }
+  ],
+  "note": "Dry days with foggy, chilly mornings. IMD says maximums will fall by 2-3 °C over the next few days. IMD gave ranges (e.g. max 24-26 °C, min 9-11 °C for today); the figures shown are mid-points, taken from IMD's Delhi bulletin issued on 27 Nov at 8:50 pm (the newest available this morning). 28 Nov's observed temperatures were not yet available.",
+  "regionSource": "News On AIR and ETV Bharat citing IMD (28 Nov 2026)",
+  "regionUrl": "https://newsonair.gov.in/imd-forecasts-dense-fog-over-north-india-tomorrow/",
+  "regions": [
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Punjab, Haryana, Chandigarh & Uttar Pradesh",
+    "outlook": "Dense fog likely on 29 Nov; Amritsar had zero visibility and Gorakhpur 50 m on 28 Nov."
+   },
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Himachal Pradesh",
+    "outlook": "Dense fog likely till 1 December; dry weather."
+   },
+   {
+    "icon": "snow",
+    "name": "Jammu & Kashmir",
+    "outlook": "Dry till 3 December; light rain and snow likely from 4 to 7 December due to a western disturbance."
+   },
+   {
+    "icon": "storm",
+    "alert": true,
+    "name": "Tamil Nadu, Puducherry & Lakshadweep",
+    "outlook": "Thunderstorms with lightning and gusty winds over the next two days; scattered showers till 3 December."
+   },
+   {
+    "icon": "rain",
+    "alert": true,
+    "name": "Andaman & Nicobar Islands",
+    "outlook": "Widespread rain from 30 November, heavy at isolated places 30 Nov-2 Dec."
+   },
+   {
+    "icon": "smog",
+    "alert": true,
+    "name": "Delhi-NCR",
+    "outlook": "Air quality turned 'very poor' (AQI 315 at 8 pm on 28 Nov) with fog and calm winds."
+   }
+  ],
+  "source": "IMD Delhi daily weather report and forecast (issued 27 Nov 2026, 8:50 pm)",
+  "url": "https://mausam.imd.gov.in/newdelhi/mcdata/delhi_forecast.pdf"
+ },
+ "aqi": {
+  "asOf": "Saturday 28 Nov 2026: city figures as reported by ETV Bharat at 11:05 am (CPCB / Sameer data; exact reading time not stated). The CPCB 4 pm bulletin of 28 Nov was not available. Delhi later rose to 315 at 8 pm (CPCB, via News On AIR).",
+  "cities": [
+   {
+    "name": "Ghaziabad",
+    "aqi": 234,
+    "home": true
+   },
+   {
+    "name": "Delhi",
+    "aqi": 252
+   },
+   {
+    "name": "Noida",
+    "aqi": 281
+   },
+   {
+    "name": "Gurugram",
+    "aqi": 236
+   },
+   {
+    "name": "Faridabad",
+    "aqi": 258
+   }
+  ],
+  "note": "On Saturday morning all five cities were 'poor' (201-300), with Noida (281) the worst and Ghaziabad (234) slightly better than the others. Delhi worsened through the day and was 'very poor' (315) by 8 pm, so expect worse air this morning. In Delhi, CRRI Mathura Road was the worst station (333), and 10 of 58 stations were 'very poor'. GRAP Stage II was in force across Delhi-NCR as last reported (26 Nov).",
+  "source": "ETV Bharat (citing CPCB), 28 Nov 2026; News On AIR",
+  "url": "https://www.etvbharat.com/en/bharat/delhi-ncr-battles-poor-air-quality-and-winter-chill-imd-forecasts-dense-fog-in-north-india-rain-in-south-enn26112801156"
+ }
+}
