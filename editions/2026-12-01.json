@@ -1,0 +1,501 @@
+{
+ "date": "2026-12-01",
+ "title": "India's GDP grows 7.9% in July-September; Sindarov beats Gukesh again to lead World Chess Championship 4-2; Parliament's special session takes up women's reservation bills",
+ "updatedAt": "2026-12-01T06:40:00+05:30",
+ "morning": {
+  "greeting": "Good morning!",
+  "line": "It's Tuesday, the first day of December! Delhi-NCR wakes up to a misty, chilly morning (about 10 °C) with 'poor' air, so wear a warm layer and keep outdoor activity light.",
+  "thought": "A new month is like a clean page. You cannot rewrite last month, but you can decide what the first line of this one will say.",
+  "day": {
+   "name": "World AIDS Day (1 December)",
+   "about": "World AIDS Day has been observed on 1 December every year since 1988 to raise awareness about HIV/AIDS and remember those who have died. The red ribbon is its symbol. 1 December is also the Raising Day of India's Border Security Force (BSF), set up in 1965, and Nagaland's Statehood Day (1963)."
+  },
+  "word": {
+   "word": "Consensus",
+   "meaning": "(noun) general agreement among a group of people.",
+   "example": "The government hopes to build a consensus in Parliament on the women's reservation bills."
+  },
+  "task": "Make a list of all the electronic items lying unused at home (old phones, chargers, batteries, bulbs). Find out where the nearest e-waste collection point is in your area, and why e-waste should not go into the regular dustbin."
+ },
+ "headlines": [
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "New Delhi · India",
+   "title": "Parliament's four-day special session opens to take up bills on women's reservation and more Lok Sabha seats.",
+   "summary": "A special session of Parliament began on Monday, 30 November, and is scheduled to run till 3 December. The government plans to introduce the Delimitation (Second) Bill, 2026, which will give effect to 33% reservation for women in the Lok Sabha and state assemblies, and the Constitution (132nd Amendment) Bill, 2026, which would raise the maximum strength of the Lok Sabha to 850 (up to 815 members from states and 35 from Union Territories). The Union Cabinet cleared the bills on 27 November.",
+   "gk": "'Delimitation' means redrawing the boundaries of constituencies based on population. Women's reservation was first passed as the Nari Shakti Vandan Adhiniyam (106th Constitutional Amendment) in 2023. A Constitution amendment needs a special majority in both Houses.",
+   "source": "The Week and IANS, 30 Nov 2026",
+   "url": "https://www.theweek.in/news/india/2026/11/30/parliament-special-session-women-reservation-bill.html"
+  },
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "Wayanad · Kerala",
+   "title": "Wayanad set to become India's first e-waste-free district.",
+   "summary": "Wayanad district in Kerala is set to become the country's first e-waste-free district. In a three-month campaign called BHOOMI, 102.85 tonnes of electronic waste such as old phones, chargers and appliances were collected from 23 gram panchayats and 3 municipalities and handed over to the Clean Kerala Company for safe recycling.",
+   "gk": "E-waste means thrown-away electrical and electronic items. It can contain harmful metals such as lead and mercury, so it must be recycled safely. India's E-Waste (Management) Rules were updated in 2022.",
+   "source": "AffairsCloud current affairs, 28-30 Nov 2026",
+   "url": "https://affairscloud.com/current-affairs-28-29-30-november-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "Madrid · Spain",
+   "title": "Spain's conservative Popular Party wins the snap election; with far-right Vox it has a majority, and Sánchez concedes defeat.",
+   "summary": "In Spain's snap general election held on 29 November, the Popular Party (PP) led by Alberto Núñez Feijóo won 132 of the 350 seats in the Congress of Deputies, while Vox won 52, together making a majority. Prime Minister Pedro Sánchez's Socialist party (PSOE) won 116 seats. Sánchez conceded defeat, calling it a sad night for the country. A PP-Vox government has not yet been formed.",
+   "gk": "A majority in a 350-seat house needs 176 seats. Spain is a parliamentary monarchy; its king is Felipe VI. Its capital is Madrid and its currency is the euro.",
+   "source": "Euronews (AFP, AP), 29-30 Nov 2026",
+   "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"
+  },
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "The Hague · Netherlands",
+   "title": "Former Philippine president Rodrigo Duterte pleads not guilty as his trial opens at the International Criminal Court.",
+   "summary": "Rodrigo Duterte, 81, pleaded not guilty on Monday, 30 November, to three counts of murder and attempted murder as crimes against humanity, linked to killings during his 'war on drugs'. Prosecutors are expected to cover more than 80 alleged murders between 2013 and 2018. He was arrested and sent to the ICC in March 2025, and a verdict is unlikely before 2028.",
+   "gk": "The International Criminal Court (ICC) in The Hague was set up under the Rome Statute of 1998. It tries individuals for genocide, war crimes and crimes against humanity. India is not a member of the ICC.",
+   "source": "Al Jazeera, 30 Nov 2026",
+   "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial"
+  },
+  {
+   "aud": "students",
+   "cat": "Science/Environment",
+   "place": "Western Ghats · India",
+   "title": "Scientists describe a new tree snake, Beddome's bronzeback, from the Western Ghats.",
+   "summary": "Researchers from the Indian Institute of Science and other institutions have described a new species of tree snake, Dendrelaphis beddomei, or Beddome's bronzeback, from the Western Ghats. It is named after Colonel Richard Henry Beddome (1830-1911), a naturalist who studied reptiles of South India. It lives at heights of 44 to 1,038 metres, and the scientists have proposed listing it as 'Near Threatened'.",
+   "gk": "The Western Ghats run parallel to India's west coast and are a UNESCO World Heritage Site (2012) and one of the world's biodiversity hotspots. Bronzebacks are slender, fast, non-venomous tree snakes.",
+   "source": "AffairsCloud current affairs, 28-30 Nov 2026",
+   "url": "https://affairscloud.com/current-affairs-28-29-30-november-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "Geneva · Switzerland",
+   "title": "World Chess Championship: Sindarov beats Gukesh again in Game 6 and leads 4-2.",
+   "summary": "Uzbekistan's Javokhir Sindarov beat India's defending champion D. Gukesh in Game 6 on Monday in Geneva to take a 4-2 lead. The game was a Sicilian Defence (Hyperaccelerated Dragon). Under time pressure, Gukesh moved his queen away from defence and resigned on move 25. Gukesh plays Game 7 with the black pieces on Tuesday; eight games remain in the 14-game match.",
+   "gk": "In chess, a win gives 1 point and a draw half a point. D. Gukesh became world champion in December 2024 by beating Ding Liren in Singapore. FIDE, the world chess body, was founded in Paris in 1924.",
+   "source": "The Tribune (ANI), 1 Dec 2026",
+   "url": "https://www.tribuneindia.com/news/chess-match/world-chess-championship-sindarov-strikes-again-takes-commanding-4-2-lead-as-gukesh-crumbles-under-time-pressure"
+  },
+  {
+   "aud": "adults",
+   "cat": "Economy",
+   "place": "New Delhi · India",
+   "title": "India's GDP grows 7.9% in the July-September quarter (Q2 FY27).",
+   "summary": "Data released by the Ministry of Statistics (MoSPI) on 30 November show real GDP grew 7.9% in Q2 of 2026-27, up from 7.8% in Q1 but below 8.1% in the same quarter last year. Growth in the first half (April-September) was 7.9%. Real GVA grew 7.8%, nominal GDP 12.5%, manufacturing 9.3%, construction 9.8% and the services (tertiary) sector 8.8%. Real GDP stood at ₹81.39 lakh crore.",
+   "gk": "GDP figures are released by the National Statistics Office (NSO) under MoSPI. Real GDP removes the effect of inflation; nominal GDP is at current prices.",
+   "source": "IBTimes India (MoSPI data), 30 Nov 2026",
+   "url": "https://www.ibtimes.co.in/indias-gdp-grows-7-9-q2-fy27-fm-nirmala-sitharaman-says-economy-growing-despite-global-908815",
+   "exam": "Q2 FY27 real GDP 7.9% (Q1 7.8%; Q2 FY26 8.1%); H1 7.9%; GVA 7.8%; nominal 12.5%; manufacturing 9.3%; GFCF 10.4%. Released by NSO/MoSPI."
+  },
+  {
+   "aud": "adults",
+   "cat": "Markets",
+   "place": "Mumbai · India",
+   "title": "NSE gets RBI nod for corporate bond index futures; becomes the world's third-largest listed exchange by value.",
+   "summary": "The National Stock Exchange (NSE) has received RBI approval to launch futures on a corporate bond index, after SEBI gave its no-objection on 1 October 2026. NSE has also become the world's third-largest listed exchange group by market capitalisation at about US$64.1 billion, ahead of Deutsche Börse (US$63.4 bn) and LSEG (US$62.4 bn), behind CME Group and ICE.",
+   "gk": "NSE was incorporated in 1992 and is headquartered in Mumbai; its main index is the Nifty 50. Interest-rate and bond derivatives come under joint RBI-SEBI oversight.",
+   "source": "AffairsCloud current affairs, 28-30 Nov 2026",
+   "url": "https://affairscloud.com/current-affairs-28-29-30-november-2026/",
+   "exam": "NSE (est. 1992, Mumbai) = 3rd-largest listed exchange (US$64.1 bn) after CME Group and ICE. RBI approved corporate bond index futures; SEBI NOC 1 Oct 2026."
+  },
+  {
+   "aud": "adults",
+   "cat": "Schemes",
+   "place": "New Delhi · India",
+   "title": "Nayi Chetna 5.0: fifth edition of the national gender-equality campaign runs till 23 December.",
+   "summary": "The fifth edition of 'Nayi Chetna', a campaign for gender equality under DAY-NRLM, was launched at PUSA, New Delhi, by Shivraj Singh Chouhan and Annapurna Devi and runs from 25 November to 23 December 2026. Its theme is 'From Access to Agency: Empowering Women through Livelihoods and Equal Opportunities for a Viksit Bharat'. A four-way MoU was signed for a Violence-Free Village Initiative (pilot in 9 states/UTs), and the '#NumberSaveKiya?' drive promotes helplines 181 (women), 112 (emergency) and 1098 (child).",
+   "gk": "DAY-NRLM (Deendayal Antyodaya Yojana-National Rural Livelihoods Mission) works through women's self-help groups and is run by the Ministry of Rural Development. It was launched as NRLM in 2011.",
+   "source": "AffairsCloud current affairs, 28-30 Nov 2026",
+   "url": "https://affairscloud.com/current-affairs-28-29-30-november-2026/",
+   "exam": "Nayi Chetna 5.0: 25 Nov-23 Dec 2026; theme 'From Access to Agency…'; helplines 181/112/1098; Violence-Free Village pilot in 9 states/UTs."
+  },
+  {
+   "aud": "adults",
+   "cat": "Banking",
+   "place": "New Delhi · India",
+   "title": "Rural Development Ministry and NABARD sign agreement to run the interest subvention scheme for women's SHGs.",
+   "summary": "The Department of Rural Development and NABARD signed an agreement on 25 November under which NABARD will manage the Interest Subvention Scheme for women's self-help groups (SHGs) and the Women Enterprise Acceleration Fund (WEAF) under DAY-NRLM. An Interest Subvention Portal was launched. Over ₹14 lakh crore of formal credit has already reached SHGs; the target is ₹10 lakh crore more for SHGs and ₹1 lakh crore for individual women's enterprises over five years.",
+   "gk": "NABARD (National Bank for Agriculture and Rural Development) was set up on 12 July 1982 on the recommendation of the Shivaraman Committee; it is headquartered in Mumbai. 'Interest subvention' means the government pays part of the interest on a loan.",
+   "source": "AffairsCloud current affairs, 28-30 Nov 2026",
+   "url": "https://affairscloud.com/current-affairs-28-29-30-november-2026/",
+   "exam": "DoRD-NABARD pact (25 Nov 2026): Interest Subvention Scheme for SHGs + Women Enterprise Acceleration Fund (WEAF) under DAY-NRLM. NABARD est. 1982."
+  },
+  {
+   "aud": "adults",
+   "cat": "Infrastructure",
+   "place": "New Delhi · India",
+   "title": "Cabinet approves a second container terminal at Kamarajar Port and a new airport at Silchar, Assam.",
+   "summary": "The Cabinet Committee on Economic Affairs approved a second container terminal at Kamarajar Port Ltd near Chennai at a cost of ₹4,288.26 crore, to be built in PPP (DBFOT) mode. It will be 900 m long with an 18 m draft, handle 2 million TEU a year and take ships of up to 24,346 TEU. The CCEA also approved a ₹2,014-crore greenfield airport at Doloo, Silchar, in Assam.",
+   "gk": "TEU (twenty-foot equivalent unit) measures container capacity. Kamarajar Port (Ennore) is India's only major port run as a company. Maritime India Vision 2030 is the roadmap for India's ports sector.",
+   "source": "AffairsCloud current affairs, 28-30 Nov 2026",
+   "url": "https://affairscloud.com/current-affairs-28-29-30-november-2026/",
+   "exam": "Kamarajar Port 2nd container terminal: ₹4,288.26 cr, PPP-DBFOT, 2 million TEU/yr. Greenfield airport at Doloo, Silchar (Assam): ₹2,014 cr. Approved by CCEA."
+  },
+  {
+   "aud": "adults",
+   "cat": "International",
+   "place": "Maldives",
+   "title": "Ajit Doval attends the 8th NSA-level meeting of the Colombo Security Conclave hosted by the Maldives.",
+   "summary": "The Maldives hosted the 8th meeting of National Security Advisers of the Colombo Security Conclave (CSC). India was represented by NSA Ajit Doval. Members signed Agreed Minutes and adopted a Roadmap of Cooperation 2026-2027 covering five areas: maritime safety and security, counter-terrorism, transnational crime, cyber security and disaster relief. Australia and Malaysia attended as guests.",
+   "gk": "The Colombo Security Conclave began as a trilateral maritime-security group of India, Sri Lanka and the Maldives; its secretariat is in Colombo, Sri Lanka. The Maldives' capital is Malé.",
+   "source": "AffairsCloud current affairs, 28-30 Nov 2026",
+   "url": "https://affairscloud.com/current-affairs-28-29-30-november-2026/",
+   "exam": "8th CSC NSA meeting hosted by Maldives; India: Ajit Doval; Roadmap of Cooperation 2026-27 with 5 pillars; guests: Australia, Malaysia. Secretariat: Colombo."
+  }
+ ],
+ "quiz": [
+  {
+   "headline": 1,
+   "q": "What is the maximum Lok Sabha strength proposed in the Constitution (132nd Amendment) Bill, 2026?",
+   "options": [
+    "816",
+    "850",
+    "600",
+    "543"
+   ],
+   "answer": 1,
+   "explain": "The bill would raise the maximum strength to 850: up to 815 from states and 35 from Union Territories."
+  },
+  {
+   "headline": 2,
+   "q": "Which district is set to become India's first e-waste-free district?",
+   "options": [
+    "Idukki",
+    "Kodagu",
+    "Nilgiris",
+    "Wayanad"
+   ],
+   "answer": 3,
+   "explain": "Wayanad in Kerala collected 102.85 tonnes of e-waste in the BHOOMI campaign."
+  },
+  {
+   "headline": 3,
+   "q": "Which party won the most seats in Spain's snap election on 29 November?",
+   "options": [
+    "Popular Party (PP)",
+    "Socialists (PSOE)",
+    "Vox",
+    "Sumar"
+   ],
+   "answer": 0,
+   "explain": "The PP led by Alberto Núñez Feijóo won 132 seats; with Vox's 52 it has a majority."
+  },
+  {
+   "headline": 4,
+   "q": "In which city is the International Criminal Court, where Rodrigo Duterte's trial has opened?",
+   "options": [
+    "Geneva",
+    "New York",
+    "The Hague",
+    "Vienna"
+   ],
+   "answer": 2,
+   "explain": "The ICC sits in The Hague, Netherlands. Duterte pleaded not guilty on 30 November."
+  },
+  {
+   "headline": 5,
+   "q": "Beddome's bronzeback, a newly described species, is a kind of:",
+   "options": [
+    "Frog",
+    "Tree snake",
+    "Butterfly",
+    "Fish"
+   ],
+   "answer": 1,
+   "explain": "Dendrelaphis beddomei is a new tree snake from the Western Ghats."
+  },
+  {
+   "headline": 6,
+   "q": "After Game 6 of the World Chess Championship, what is the score between Sindarov and Gukesh?",
+   "options": [
+    "3-3",
+    "3-2 to Sindarov",
+    "4-2 to Gukesh",
+    "4-2 to Sindarov"
+   ],
+   "answer": 3,
+   "explain": "Sindarov won Game 6 to lead 4-2 with eight games left."
+  },
+  {
+   "headline": 7,
+   "q": "What was India's real GDP growth in Q2 (July-September) of 2026-27?",
+   "options": [
+    "7.9%",
+    "7.3%",
+    "8.2%",
+    "6.8%"
+   ],
+   "answer": 0,
+   "explain": "MoSPI data show 7.9%, up from 7.8% in Q1."
+  },
+  {
+   "headline": 8,
+   "q": "NSE has become the world's third-largest listed exchange by market capitalisation. In which year was NSE incorporated?",
+   "options": [
+    "1875",
+    "1988",
+    "1992",
+    "2000"
+   ],
+   "answer": 2,
+   "explain": "NSE was incorporated in 1992 and is based in Mumbai. (BSE, set up in 1875, is Asia's oldest exchange.)"
+  },
+  {
+   "headline": 9,
+   "q": "Nayi Chetna 5.0 is a national campaign on:",
+   "options": [
+    "Gender equality",
+    "Road safety",
+    "Digital payments",
+    "Clean air"
+   ],
+   "answer": 0,
+   "explain": "It is a DAY-NRLM gender-equality campaign running from 25 November to 23 December 2026."
+  },
+  {
+   "headline": 10,
+   "q": "Under the new agreement, which institution will manage the Interest Subvention Scheme for women's SHGs?",
+   "options": [
+    "SIDBI",
+    "NABARD",
+    "RBI",
+    "EXIM Bank"
+   ],
+   "answer": 1,
+   "explain": "The Department of Rural Development signed the pact with NABARD."
+  },
+  {
+   "headline": 11,
+   "q": "A new greenfield airport approved by the Cabinet will come up at Doloo near which city?",
+   "options": [
+    "Jorhat",
+    "Agartala",
+    "Imphal",
+    "Silchar"
+   ],
+   "answer": 3,
+   "explain": "The CCEA approved a ₹2,014-crore airport at Doloo, Silchar, in Assam."
+  },
+  {
+   "headline": 12,
+   "q": "Which country hosted the 8th NSA-level meeting of the Colombo Security Conclave?",
+   "options": [
+    "Sri Lanka",
+    "Mauritius",
+    "Maldives",
+    "Bangladesh"
+   ],
+   "answer": 2,
+   "explain": "The Maldives hosted it; NSA Ajit Doval represented India."
+  }
+ ],
+ "ai": [
+  {
+   "aud": "students",
+   "place": "Worldwide · including India",
+   "title": "'Hour of AI' to be held during Computer Science Education Week, 7-13 December.",
+   "summary": "Schools around the world are invited to run an 'Hour of AI', a free one-class-period introduction to artificial intelligence, during Computer Science Education Week (7-13 December 2026). It is organised by CodeAI (the non-profit earlier called Code.org) with partners, and replaces the famous 'Hour of Code'. Activities are grouped by age, some need no devices at all, and 17 activities were available in at least one Indian language.",
+   "gk": "Computer Science Education Week is held every December in honour of computer pioneer Grace Hopper, born on 9 December 1906. She helped develop COBOL, an early programming language.",
+   "source": "EdTechReview, 30 Nov 2026",
+   "url": "https://www.edtechreview.in/voices/practices/hour-of-ai-2026-how-schools-can-run-one-during-computer-science-education-week-7-13-december/",
+   "quiz": {
+    "q": "Computer Science Education Week is held every December in honour of which computer pioneer?",
+    "options": [
+     "Ada Lovelace",
+     "Alan Turing",
+     "Grace Hopper",
+     "Charles Babbage"
+    ],
+    "answer": 2,
+    "explain": "It honours Grace Hopper, born on 9 December 1906."
+   }
+  },
+  {
+   "aud": "students",
+   "place": "London · United Kingdom",
+   "title": "England plans to teach AI literacy in schools and widen its Computing GCSE.",
+   "summary": "England's Department for Education opened a consultation on 30 November on a revised national curriculum. Primary pupils would learn to spot misleading content, and secondary students would study bias and how algorithms and AI-generated material shape what they see. The Computing GCSE would add practical work with data and AI. The new curriculum is due in summer 2027, with teaching from September 2028.",
+   "gk": "GCSE stands for General Certificate of Secondary Education, taken in England at about age 16, like India's Class 10 board exams. In India, CBSE offers Artificial Intelligence as a skill subject.",
+   "source": "EdTech Innovation Hub, 30 Nov 2026",
+   "url": "https://www.edtechinnovationhub.com/news/englands-national-curriculum-overhaul-brings-ai-literacy-and-a-broader-computing-gcse-to-schools",
+   "quiz": {
+    "q": "From when is the revised English curriculum, with AI literacy, due to be taught in schools?",
+    "options": [
+     "January 2027",
+     "September 2028",
+     "April 2027",
+     "September 2030"
+    ],
+    "answer": 1,
+    "explain": "It is due to be published in summer 2027 with first teaching from September 2028."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "Cambridge (USA) · New York (USA)",
+   "title": "MIT and Cornell Tech test an AI-text detector that catches 93% of disguised AI writing.",
+   "summary": "Researchers at MIT and Cornell Tech built an experimental detector that uses 'test-time adaptation' to adjust to new batches of text. In a controlled test it identified 93.3% of AI-generated writing that had been altered to avoid detection, compared with 27% for the commercial tool Pangram. It was tested on research abstracts with samples from 11 large language models. A researcher cautioned it is not clear whether detection is a solvable problem. The work will be presented at NeurIPS 2026.",
+   "gk": "LLM stands for Large Language Model, the technology behind AI chatbots. NeurIPS (Neural Information Processing Systems) is one of the world's leading AI research conferences.",
+   "exam": "MIT + Cornell Tech detector: 93.3% detection of disguised AI text vs 27% for Pangram; method = test-time adaptation; to be presented at NeurIPS 2026. For teachers: detectors are still unreliable—assess the process, not just the final text.",
+   "source": "EdTech Innovation Hub, 30 Nov 2026",
+   "url": "https://www.edtechinnovationhub.com/news/mit-and-cornell-tech-test-ai-detector-that-catches-93-of-disguised-ai-writing",
+   "quiz": {
+    "q": "What share of disguised AI-written text did the MIT-Cornell Tech detector identify in testing?",
+    "options": [
+     "27%",
+     "50%",
+     "75.5%",
+     "93.3%"
+    ],
+    "answer": 3,
+    "explain": "It caught 93.3%, against 27% for the commercial detector Pangram."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "Washington · USA",
+   "title": "US regulator FCC conditionally allows SpaceX's 'Starmind' plan of up to 1 million satellites for AI data centres in space.",
+   "summary": "The US Federal Communications Commission (FCC) on 25 November gave SpaceX conditional authorisation for 'Starmind', a constellation of up to 1 million low-Earth-orbit satellites (500-1,002 km) meant to work as solar-powered data centres for AI. The 15-year licence requires at least one satellite by 2033, 10% of the fleet by 2035, half by 2038 and the full constellation by 2040.",
+   "gk": "Low Earth Orbit (LEO) generally means altitudes up to about 2,000 km. The FCC was set up in 1934. India's space regulator for private firms is IN-SPACe.",
+   "exam": "Starmind (SpaceX): up to 1 million LEO satellites (500-1,002 km) for AI data centres; FCC conditional nod 25 Nov 2026; 15-year licence; full deployment by 2040. FCC est. 1934.",
+   "source": "AffairsCloud current affairs, 28-30 Nov 2026",
+   "url": "https://affairscloud.com/current-affairs-28-29-30-november-2026/",
+   "quiz": {
+    "q": "What is the main purpose of SpaceX's proposed 'Starmind' satellite constellation?",
+    "options": [
+     "Weather forecasting",
+     "Solar-powered AI data centres in orbit",
+     "GPS navigation",
+     "Space tourism"
+    ],
+    "answer": 1,
+    "explain": "Starmind satellites are meant to act as solar-powered data centres for AI."
+   }
+  }
+ ],
+ "weather": {
+  "city": "Delhi-NCR",
+  "days": [
+   {
+    "date": "2026-12-01",
+    "condition": "Mist and shallow fog in the morning (moderate fog in places), then partly cloudy",
+    "max": 24,
+    "min": 10
+   },
+   {
+    "date": "2026-12-02",
+    "condition": "Mist and shallow fog in the morning, then partly cloudy",
+    "max": 24,
+    "min": 10
+   },
+   {
+    "date": "2026-12-03",
+    "condition": "Mist and shallow fog in the morning, then partly cloudy",
+    "max": 23,
+    "min": 10
+   },
+   {
+    "date": "2026-12-04",
+    "condition": "Mist and shallow fog in the morning, then partly cloudy",
+    "max": 23,
+    "min": 9
+   },
+   {
+    "date": "2026-12-05",
+    "condition": "Misty morning, partly cloudy and breezy; isolated light rain possible",
+    "max": 24,
+    "min": 9
+   }
+  ],
+  "facts": [
+   {
+    "label": "Sunrise",
+    "value": "06:56"
+   },
+   {
+    "label": "Sunset",
+    "value": "about 17:24"
+   },
+   {
+    "label": "Latest observed max/min (Safdarjung, 29 Nov)",
+    "value": "26.6 °C / 10.7 °C (both near normal); 30 Nov figures not yet available"
+   },
+   {
+    "label": "IMD warnings for Delhi",
+    "value": "Dense fog at isolated places possible till 2 December; no rain expected till 4 December"
+   }
+  ],
+  "note": "A dry, chilly week with misty or foggy mornings; IMD expects day temperatures to fall slowly. IMD gave ranges (e.g. max 23-25 °C, min 9-11 °C for today); the figures shown are mid-points, so all five days are estimated from ranges. A fresh western disturbance reaches the western Himalaya from the night of 2 December; news reports citing IMD mention isolated rain over Delhi, Haryana and Chandigarh on 5 December, though IMD's Delhi table showed no rain.",
+  "regions": [
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Punjab",
+    "outlook": "Dense to very dense fog in isolated pockets till 2 Dec."
+   },
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Delhi, Haryana, Chandigarh & Uttar Pradesh",
+    "outlook": "Dense fog at isolated places in the mornings till 1-2 Dec."
+   },
+   {
+    "icon": "rain",
+    "alert": true,
+    "name": "Jammu-Kashmir, Ladakh, Himachal & Uttarakhand",
+    "outlook": "Western disturbance from 2 Dec night: widespread rain in J&K and Ladakh on 4-5 Dec with thunderstorms and gusty winds; light rain in Himachal and Uttarakhand 3-5 Dec."
+   },
+   {
+    "icon": "rain",
+    "alert": true,
+    "name": "Tamil Nadu, Puducherry & Kerala",
+    "outlook": "Thunderstorms this week; heavy rain at isolated places on 4-5 Dec."
+   },
+   {
+    "icon": "rain",
+    "alert": true,
+    "name": "Andaman & Nicobar Islands",
+    "outlook": "Heavy rain at isolated places till 1 Dec, with gusty winds of 40-50 km/h."
+   },
+   {
+    "icon": "smog",
+    "alert": true,
+    "name": "Delhi-NCR",
+    "outlook": "Air 'poor' (Delhi 286 on Monday morning); expected to stay poor on 1-2 Dec, then poor to very poor."
+   }
+  ],
+  "source": "IMD Delhi daily weather report and forecast (issued 29 Nov 2026, 8:45 pm); The Week and ETV Bharat (IMD bulletin, 30 Nov)",
+  "url": "https://mausam.imd.gov.in/newdelhi/mcdata/delhi_forecast.pdf"
+ },
+ "aqi": {
+  "asOf": "Monday 30 Nov 2026, about 7 am: CPCB real-time readings for Delhi and NCR cities (via Business Standard). The CPCB 4 pm 24-hour bulletin for 30 Nov was not found.",
+  "cities": [
+   {
+    "name": "Ghaziabad",
+    "aqi": 226,
+    "home": true
+   },
+   {
+    "name": "Delhi",
+    "aqi": 286
+   },
+   {
+    "name": "Noida",
+    "aqi": 216
+   },
+   {
+    "name": "Gurugram",
+    "aqi": 269
+   },
+   {
+    "name": "Faridabad",
+    "aqi": 148
+   }
+  ],
+  "note": "Air improved from Sunday, when Delhi's 24-hour average was 311 ('very poor'). On Monday morning Delhi (286), Gurugram (269), Ghaziabad (226) and Noida (216) were 'poor' and Faridabad (148) 'moderate'; Ghaziabad's Ved Vihar station read 352. Delhi's November average of 299 was its cleanest November since 2015. IMD's early-warning system expects 'poor' air on 1-2 December, then poor to very poor. GRAP Stage II was last reported in force across Delhi-NCR; no change was found.",
+  "source": "Business Standard (CPCB data), 30 Nov 2026; Outlook, 30 Nov 2026",
+  "url": "https://www.business-standard.com/india-news/delhi-aqi-at-286-as-weak-winds-keep-pollutants-trapped-over-the-capital-126113000090_1.html"
+ }
+}
