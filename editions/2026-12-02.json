@@ -1,0 +1,501 @@
+{
+ "date": "2026-12-02",
+ "title": "Lok Sabha passes Constitution amendment raising its strength to 850 and paving the way for women's reservation; RBI caps extra ATM charges at ₹23; Trump says Turkiye will give up Russia's S-400 for US F-35s",
+ "updatedAt": "2026-12-02T06:20:00+05:30",
+ "morning": {
+  "greeting": "Good morning!",
+  "line": "It's Wednesday, 2 December! Delhi-NCR wakes up to a misty, cool morning (about 10 °C) with 'poor' air, so carry a warm layer and keep outdoor running light.",
+  "thought": "Clean air, like good marks, is not a gift from luck. It is the sum of many small choices made by many people every single day.",
+  "day": {
+   "name": "National Pollution Control Day (2 December)",
+   "about": "India observes National Pollution Control Day on 2 December in memory of the victims of the Bhopal Gas Tragedy of 2-3 December 1984, when methyl isocyanate gas leaked from the Union Carbide factory in Bhopal. The day spreads awareness about controlling industrial and everyday pollution. 2 December is also the UN's International Day for the Abolition of Slavery."
+  },
+  "word": {
+   "word": "Ratify",
+   "meaning": "(verb) to formally approve an agreement or law so that it becomes official.",
+   "example": "Some Constitution amendments must be ratified by at least half of the state legislatures."
+  },
+  "task": "Check today's AQI for your area on the SAMEER app or the CPCB website. Then write down three things your family or class can do this week to cut air pollution, and share the best one in assembly."
+ },
+ "headlines": [
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "New Delhi · India",
+   "title": "Lok Sabha passes the Constitution (132nd Amendment) Bill to raise its strength to 850 and pave the way for women's reservation.",
+   "summary": "On Tuesday, 1 December, the Lok Sabha passed the Constitution (132nd Amendment) Bill, 2026 with 363 votes in favour and 166 against, out of 530 members present, crossing the two-thirds majority needed. The Delimitation (Second) Bill and the Union Territories Laws (Amendment) Second Bill were also cleared. The bills raise the maximum strength of the Lok Sabha to 850, give every state and UT about 50% more seats, and pave the way for 33% reservation for women. A similar amendment had fallen short in the Lok Sabha in April 2026. The bills now go to the Rajya Sabha.",
+   "gk": "A Constitution amendment under Article 368 needs a 'special majority' in each House: a majority of the total membership and two-thirds of members present and voting. Amendments that change states' representation in Parliament also need ratification by at least half of the state legislatures.",
+   "source": "LiveLaw and The Asian Age, 1 Dec 2026",
+   "url": "https://www.livelaw.in/top-stories/delimitation-lok-sabha-passes-constitution-132nd-amendment-bill-by-363-166-560828"
+  },
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "New Delhi · India",
+   "title": "BSF celebrates its 62nd Raising Day on 1 December.",
+   "summary": "The Border Security Force (BSF) marked its 62nd Raising Day on 1 December 2026. It was set up on 1 December 1965 with 25 battalions and today has 193 battalions guarding about 6,386 km of India's international borders with Pakistan and Bangladesh. It is called India's 'first line of defence' and played a major role in the 1971 war.",
+   "gk": "BSF is the world's largest border-guarding force and one of the seven Central Armed Police Forces (CAPFs) under the Ministry of Home Affairs.",
+   "source": "AffairsCloud current affairs, 1 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-1-december-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "Kyiv · Ukraine",
+   "title": "Russian daytime missile attacks kill four people in Kyiv, Ukraine's capital.",
+   "summary": "Russian missile attacks on Kyiv on Tuesday, 1 December, killed four people and wounded at least 20, Mayor Vitali Klitschko said. Ukraine's air force said five Russian Tu-160 bombers launched cruise missiles, and traffic on all Kyiv bridges over the Dnipro river was stopped. The attacks came a day after President Volodymyr Zelenskyy met NATO's top commander in Europe in Kyiv to discuss security guarantees.",
+   "gk": "Kyiv stands on the Dnipro river. The Russia-Ukraine war began with Russia's full-scale invasion in February 2022. NATO (North Atlantic Treaty Organization) was founded in 1949 and is headquartered in Brussels.",
+   "source": "Al Jazeera (with Reuters), 1 Dec 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv"
+  },
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "Washington · USA",
+   "title": "Trump says Turkiye will give up its Russian S-400 missile system and get US F-35 fighter jets.",
+   "summary": "US President Donald Trump said at the White House on 1 December, after meeting Azerbaijan's President Ilham Aliyev, that Turkiye had agreed to get rid of its Russian-made S-400 air-defence system and that the US would supply it F-35 jets. The US removed Turkiye from the F-35 programme in 2019 after it bought the S-400, and later placed sanctions on it.",
+   "gk": "The S-400 'Triumf' is a Russian long-range surface-to-air missile system; India also operates it. The F-35 is a US stealth fighter made by Lockheed Martin. Turkiye's capital is Ankara.",
+   "source": "Al Jazeera, 1 Dec 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s"
+  },
+  {
+   "aud": "students",
+   "cat": "Science/Environment",
+   "place": "Chile · Hawaii (USA)",
+   "title": "Astronomers confirm Elias 2-24 b, the youngest known Jupiter-mass planet, still forming around its star.",
+   "summary": "An international team led by Andrea Bernardi of Universidad Diego Portales, Chile, confirmed a giant planet called Elias 2-24 b using data from the W. M. Keck Observatory in Hawaii and other telescopes. It is less than one million years old, has about 1.9 to 4 times the mass of Jupiter, and is still forming inside a disc of gas and dust around a young star about 450 light-years away.",
+   "gk": "A planet outside our Solar System is called an exoplanet. A light-year is the distance light travels in one year (about 9.46 trillion km). Jupiter is the largest planet in our Solar System.",
+   "source": "AffairsCloud current affairs, 1 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-1-december-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "Bhopal · Madhya Pradesh",
+   "title": "India beat China 3-1 to win the Women's Asian Champions Trophy hockey title for a record fourth time.",
+   "summary": "India's women's hockey team beat China 3-1 in the final of the Women's Asian Champions Trophy held in Bhopal from 19 to 28 November 2026. It was India's third title in a row and fourth overall (2016, 2023, 2024, 2026). Deepika was named Player of the Tournament and was the top scorer with 12 goals. Japan won bronze. Meanwhile, Game 7 of the World Chess Championship between D. Gukesh and Javokhir Sindarov (who leads 4-2) is due today in Geneva.",
+   "gk": "The Women's Asian Champions Trophy is organised by the Asian Hockey Federation (AHF). Hockey India is the national body for the sport. Bhopal is the capital of Madhya Pradesh.",
+   "source": "AffairsCloud current affairs, 1 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-1-december-2026/"
+  },
+  {
+   "aud": "adults",
+   "cat": "Banking",
+   "place": "Mumbai · India",
+   "title": "RBI issues consolidated directions on ATM and PoS cash withdrawals; minimum daily CRR maintenance cut to 90%.",
+   "summary": "The RBI issued the RBI (Cash Withdrawal Transactions through ATMs and PoS Terminals) Directions, 2026. Savings account holders get five free transactions a month at their own bank's ATMs, and three (metro) or five (non-metro) at other banks' ATMs; beyond these, the maximum charge is ₹23 per transaction. Separately, the minimum daily CRR balance banks must keep was reduced from 99% to 90% of the requirement, effective 1 December, and a uniform SOP was issued for payments banks to spot money-mule and fraud-linked accounts.",
+   "gk": "CRR (Cash Reserve Ratio) is the share of a bank's deposits it must keep with the RBI as cash. The RBI was set up on 1 April 1935 under the RBI Act, 1934; its headquarters is in Mumbai.",
+   "source": "AffairsCloud current affairs, 1 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-1-december-2026/",
+   "exam": "ATM/PoS Directions 2026: free txns 5 (own bank), 3 metro/5 non-metro (other banks); max ₹23 per extra txn. Min daily CRR maintenance 99% → 90% from 1 Dec 2026. SOP for payments banks on money-mule accounts."
+  },
+  {
+   "aud": "adults",
+   "cat": "Economy",
+   "place": "New Delhi · India",
+   "title": "ADB signs a US$75 million loan with Veritas Finance to boost credit for small businesses.",
+   "summary": "The Asian Development Bank (ADB) signed a US$75 million loan with Veritas Finance Limited under its 'Expanding Access to Finance for MSMEs' project, to improve formal credit for micro, small and medium enterprises in rural and semi-urban India. At least 30% of ADB's money will go to women borrowers. With US$55 million in parallel commercial loans, the total package is US$130 million. India's MSME financing gap is estimated at over US$300 billion.",
+   "gk": "ADB was set up in 1966 and is headquartered in Manila, Philippines. MSME stands for Micro, Small and Medium Enterprises.",
+   "source": "AffairsCloud current affairs, 1 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-1-december-2026/",
+   "exam": "ADB–Veritas Finance: US$75 mn loan (+US$55 mn parallel = US$130 mn); ≥30% for women borrowers; VFL's first ECB. ADB: est. 1966, HQ Manila."
+  },
+  {
+   "aud": "adults",
+   "cat": "Schemes",
+   "place": "Haridwar · Uttarakhand",
+   "title": "NAVYA 2.0 launched: skilling scheme for young women expanded to 100 districts and ages 16-25.",
+   "summary": "Union Minister Annpurna Devi (Women and Child Development) and Jayant Chaudhary (Skill Development) launched NAVYA 2.0 in Haridwar, Uttarakhand. The scheme, which offers vocational training to adolescent girls and young women in non-traditional job roles, now covers 100 districts in 24 states/UTs, up from 27, and the age group has been widened from 16-18 to 16-25 years.",
+   "gk": "NAVYA was first launched on 24 June 2025 in Sonbhadra, Uttar Pradesh, in 27 districts across 19 states. It is a joint initiative of the Ministry of Women and Child Development (MWCD) and the Ministry of Skill Development and Entrepreneurship (MSDE).",
+   "source": "AffairsCloud current affairs, 1 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-1-december-2026/",
+   "exam": "NAVYA 2.0: launched in Haridwar; 100 districts in 24 States/UTs (from 27); age 16-25 (from 16-18); MWCD + MSDE. NAVYA 1.0: 24 June 2025, Sonbhadra (UP)."
+  },
+  {
+   "aud": "adults",
+   "cat": "International",
+   "place": "New Delhi · India",
+   "title": "India hosts the 25th IORA Council of Ministers; Delhi Communique adopted.",
+   "summary": "India, chair of the Indian Ocean Rim Association (IORA) for 2025-2027, hosted the 25th Council of Ministers meeting in New Delhi under External Affairs Minister S. Jaishankar. The theme was 'Innovation, Openness, Resilience and Adaptability in the Indian Ocean Region', and the Delhi Communique was adopted unanimously. India announced a US$500,000 grant for IORA capacity building, and two centres of excellence were endorsed: a Digital Innovation Hub at CSIR-NIO, Goa, and a centre for maritime law at Rashtriya Raksha University, Gujarat.",
+   "gk": "IORA was founded in 1997 and its secretariat is in Ebene, Mauritius. It has 23 member states.",
+   "source": "AffairsCloud current affairs, 1 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-1-december-2026/",
+   "exam": "25th IORA COM, New Delhi; India chair 2025-27; Delhi Communique; US$500,000 grant; CoEs at CSIR-NIO Goa (digital innovation) and RRU Gujarat (maritime law)."
+  },
+  {
+   "aud": "adults",
+   "cat": "Appointments",
+   "place": "Bengaluru · Karnataka",
+   "title": "RBI extends Carol Furtado's term as interim MD & CEO of Ujjivan Small Finance Bank by three months.",
+   "summary": "The RBI has extended Carol Furtado's term as interim MD and CEO of Ujjivan Small Finance Bank by three months from 1 December 2026, or until a regular MD & CEO is appointed, whichever is earlier. She had been interim CEO since 1 September 2026, after the early retirement of Sanjeev Nautiyal.",
+   "gk": "Ujjivan Small Finance Bank began banking operations on 1 February 2017 and is headquartered in Bengaluru. Small finance banks serve small businesses, farmers and low-income groups.",
+   "source": "AffairsCloud current affairs, 1 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-1-december-2026/",
+   "exam": "Ujjivan SFB (HQ Bengaluru; banking since 1 Feb 2017): Carol Furtado interim MD & CEO extended 3 months from 1 Dec 2026; predecessor Sanjeev Nautiyal."
+  },
+  {
+   "aud": "adults",
+   "cat": "Awards",
+   "place": "Panaji · Goa",
+   "title": "57th IFFI ends: 'Aquí' wins the Golden Peacock; Rishab Shetty is Best Actor.",
+   "summary": "The 57th International Film Festival of India (IFFI) was held in Panaji, Goa, from 20 to 28 November 2026 with the theme 'Stories Without Borders'. The Golden Peacock for Best Film went to 'Aquí' directed by Tiago Guedes. Volker Schlöndorff won the Silver Peacock for Best Director ('Visitation'), Rishab Shetty won Best Actor (Male) for 'Kantara: A Legend – Chapter 1', and Maya O'Rourke won Best Actor (Female) for 'The Meltdown'.",
+   "gk": "IFFI was first held in 1952 and has been held permanently in Goa since 2004. It is organised by the Ministry of Information and Broadcasting with NFDC and the Goa government.",
+   "source": "AffairsCloud current affairs, 1 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-1-december-2026/",
+   "exam": "57th IFFI (Goa, 20-28 Nov 2026), theme 'Stories Without Borders': Golden Peacock – 'Aquí' (Tiago Guedes); Best Director – Volker Schlöndorff; Best Actor – Rishab Shetty; Best Actress – Maya O'Rourke."
+  }
+ ],
+ "quiz": [
+  {
+   "headline": 1,
+   "q": "By what vote did the Lok Sabha pass the Constitution (132nd Amendment) Bill on 1 December?",
+   "options": [
+    "298-230",
+    "363-166",
+    "352-178",
+    "400-130"
+   ],
+   "answer": 1,
+   "explain": "363 members voted for it and 166 against, crossing the two-thirds mark of the 530 present."
+  },
+  {
+   "headline": 2,
+   "q": "In which year was the Border Security Force (BSF) set up?",
+   "options": [
+    "1947",
+    "1962",
+    "1971",
+    "1965"
+   ],
+   "answer": 3,
+   "explain": "BSF was raised on 1 December 1965; 2026 is its 62nd Raising Day."
+  },
+  {
+   "headline": 3,
+   "q": "Kyiv, the capital of Ukraine, stands on which river?",
+   "options": [
+    "Dnipro",
+    "Danube",
+    "Volga",
+    "Don"
+   ],
+   "answer": 0,
+   "explain": "Kyiv lies on the Dnipro; traffic on its bridges was stopped during the attack."
+  },
+  {
+   "headline": 4,
+   "q": "Turkiye was removed from the F-35 programme in 2019 because it bought which Russian system?",
+   "options": [
+    "Su-57",
+    "Kalashnikov AK-203",
+    "S-400",
+    "Iskander"
+   ],
+   "answer": 2,
+   "explain": "Turkiye bought the S-400 air-defence system; Trump now says it will give it up."
+  },
+  {
+   "headline": 5,
+   "q": "Elias 2-24 b, the youngest known Jupiter-mass planet, is about how old?",
+   "options": [
+    "Less than one million years",
+    "About 4.6 billion years",
+    "About 100 million years",
+    "About 10 billion years"
+   ],
+   "answer": 0,
+   "explain": "It is under one million years old and still forming in a disc around its star."
+  },
+  {
+   "headline": 6,
+   "q": "Whom did India beat in the final of the 2026 Women's Asian Champions Trophy?",
+   "options": [
+    "Japan",
+    "Malaysia",
+    "South Korea",
+    "China"
+   ],
+   "answer": 3,
+   "explain": "India beat China 3-1 in Bhopal for a record fourth title."
+  },
+  {
+   "headline": 7,
+   "q": "Under RBI's new directions, what is the maximum charge per ATM transaction beyond the free limit?",
+   "options": [
+    "₹21",
+    "₹23",
+    "₹25",
+    "₹20"
+   ],
+   "answer": 1,
+   "explain": "The maximum charge is ₹23 per transaction after the free limit."
+  },
+  {
+   "headline": 8,
+   "q": "Where is the headquarters of the Asian Development Bank?",
+   "options": [
+    "Tokyo",
+    "Beijing",
+    "Manila",
+    "Singapore"
+   ],
+   "answer": 2,
+   "explain": "ADB, set up in 1966, is headquartered in Manila, Philippines."
+  },
+  {
+   "headline": 9,
+   "q": "Under NAVYA 2.0, what is the new eligible age group?",
+   "options": [
+    "14-18 years",
+    "16-25 years",
+    "18-30 years",
+    "16-18 years"
+   ],
+   "answer": 1,
+   "explain": "The age range was widened from 16-18 to 16-25 years."
+  },
+  {
+   "headline": 10,
+   "q": "Where is the secretariat of the Indian Ocean Rim Association (IORA)?",
+   "options": [
+    "Mauritius",
+    "New Delhi",
+    "Colombo",
+    "Perth"
+   ],
+   "answer": 0,
+   "explain": "IORA's secretariat is at Ebene, Mauritius. India chairs IORA for 2025-27."
+  },
+  {
+   "headline": 11,
+   "q": "Carol Furtado's term as interim MD & CEO has been extended at which bank?",
+   "options": [
+    "AU Small Finance Bank",
+    "Equitas Small Finance Bank",
+    "Jana Small Finance Bank",
+    "Ujjivan Small Finance Bank"
+   ],
+   "answer": 3,
+   "explain": "The RBI extended her term at Ujjivan SFB by three months."
+  },
+  {
+   "headline": 12,
+   "q": "Which film won the Golden Peacock for Best Film at the 57th IFFI?",
+   "options": [
+    "Visitation",
+    "The Meltdown",
+    "Aquí",
+    "Kantara: A Legend – Chapter 1"
+   ],
+   "answer": 2,
+   "explain": "'Aquí', directed by Tiago Guedes, won the Golden Peacock."
+  }
+ ],
+ "ai": [
+  {
+   "aud": "students",
+   "place": "New Delhi · India",
+   "title": "India launches Chariot-1, home-grown AI models for English and 10 Indian languages, under the IndiaAI Mission.",
+   "summary": "MeitY Secretary S. Krishnan launched Chariot-1 at Bharat Mandapam, New Delhi. Built from scratch in India by Chariot Artificial Intelligence, one of the first four teams chosen under the IndiaAI Mission to build Indian foundation models, it includes a large language model and a text-to-speech (TTS) model that speaks English and 10 Indian languages. Its new 'IndicShift' method handles 12 Indian scripts while using far fewer tokens.",
+   "gk": "A 'foundation model' is a large AI model trained on huge amounts of data that can be adapted for many tasks. The IndiaAI Mission was approved in March 2024 with an outlay of over ₹10,000 crore. MeitY is the Ministry of Electronics and Information Technology.",
+   "source": "AffairsCloud current affairs, 1 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-1-december-2026/",
+   "quiz": {
+    "q": "Chariot-1, launched under the IndiaAI Mission, includes a text-to-speech model covering English and how many Indian languages?",
+    "options": [
+     "5",
+     "22",
+     "10",
+     "12"
+    ],
+    "answer": 2,
+    "explain": "The TTS model covers English and 10 Indian languages."
+   }
+  },
+  {
+   "aud": "students",
+   "place": "India",
+   "title": "AI and computational thinking are now part of school lessons from Class 3 in 2026-27.",
+   "summary": "A curriculum on Computational Thinking and Artificial Intelligence has been introduced for Classes III to VIII from the 2026-27 academic year through NCERT and CBSE initiatives, and AI-related courses have also been developed for Classes IX to XII. Educators stress that students should check AI-generated answers and not accept them as automatically correct.",
+   "gk": "Computational thinking means breaking a problem into steps, spotting patterns and designing a solution, the way a computer programmer does. The National Education Policy (NEP) 2020 highlights AI along with mathematics and computational thinking.",
+   "source": "Bilkul Online, 1 Dec 2026",
+   "url": "https://bilkulonline.com/2026/12/01/ai-enters-classrooms-how-institutions-are-preparing-students-for-the-future/",
+   "quiz": {
+    "q": "From which class has a Computational Thinking and AI curriculum been introduced in 2026-27?",
+    "options": [
+     "Class III",
+     "Class VI",
+     "Class IX",
+     "Class XI"
+    ],
+    "answer": 0,
+    "explain": "It covers Classes III to VIII, with AI courses also developed for Classes IX to XII."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "New Delhi · India",
+   "title": "IndiaAI Fellowship 2026-27: application deadline extended to 15 December.",
+   "summary": "The last date to apply for the IndiaAI Fellowship for 2026-27 has been extended from 30 November to 15 December 2026 (portal: fellowship.indiaai.gov.in). It supports full-time undergraduate and postgraduate students working on AI projects with up to ₹1 lakh (UG) and ₹2 lakh (PG), plus a one-time travel grant of up to ₹1 lakh if a research paper is accepted at a qualifying international conference. Applicants must be Indian nationals who have completed at least three full-time AI courses.",
+   "gk": "The fellowship is part of the IndiaAI Mission's 'FutureSkills' pillar under MeitY. Teachers can share it with Class 12 pass-outs now in college.",
+   "exam": "IndiaAI Fellowship 2026-27: deadline 15 Dec 2026 (was 30 Nov); UG up to ₹1 lakh, PG up to ₹2 lakh; travel grant up to ₹1 lakh; Indian nationals, full-time students only. Check the official portal before applying.",
+   "source": "Peepals Yuva, 1 Dec 2026",
+   "url": "https://peepalsglobal.com/yuva/article/indiaai-fellowship-2026-27-deadline-extended-december-15-2026-12-01",
+   "quiz": {
+    "q": "What is the maximum IndiaAI Fellowship support for a postgraduate student's AI project?",
+    "options": [
+     "₹50,000",
+     "₹1 lakh",
+     "₹5 lakh",
+     "₹2 lakh"
+    ],
+    "answer": 3,
+    "explain": "Postgraduates can get up to ₹2 lakh; undergraduates up to ₹1 lakh."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "Washington · USA",
+   "title": "40 US lawmakers ask regulators to probe Google over AI tools in schools.",
+   "summary": "On 1 December, 40 members of the US House of Representatives asked the Department of Justice and the Federal Trade Commission to investigate Google, saying schools are forced to choose between keeping AI features on for students or turning them off and losing Google Search in its education tools. Los Angeles and New York City had banned generative AI in schools for a year in September. Google says more than 150 million students and teachers use Google Classroom and plans a 'guided learning' pilot in 2027.",
+   "gk": "The FTC (Federal Trade Commission, set up in 1914) is the US consumer-protection and competition regulator; India's equivalent for competition is the Competition Commission of India (CCI). Gemini is Google's AI model.",
+   "exam": "US: 40 House members urge DOJ & FTC to probe Google over AI in schools (1 Dec 2026). Google Classroom: 150 mn+ users. For teachers: check what AI features are switched on in school accounts and set clear class rules.",
+   "source": "Spectrum News, 1 Dec 2026",
+   "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/01/lawmakers-doj-google-ai-schools",
+   "quiz": {
+    "q": "Which two US agencies were asked to investigate Google over AI in schools?",
+    "options": [
+     "FBI and CIA",
+     "Department of Justice and FTC",
+     "SEC and Federal Reserve",
+     "FCC and NASA"
+    ],
+    "answer": 1,
+    "explain": "The lawmakers wrote to the Department of Justice and the Federal Trade Commission."
+   }
+  }
+ ],
+ "weather": {
+  "city": "Delhi-NCR",
+  "days": [
+   {
+    "date": "2026-12-02",
+    "condition": "Mist and shallow fog in the morning (moderate fog in places), then partly cloudy",
+    "max": 23,
+    "min": 10
+   },
+   {
+    "date": "2026-12-03",
+    "condition": "Mist and shallow fog in the morning, then partly cloudy",
+    "max": 24,
+    "min": 9
+   },
+   {
+    "date": "2026-12-04",
+    "condition": "Mist and shallow fog in the morning, then partly cloudy",
+    "max": 24,
+    "min": 9
+   },
+   {
+    "date": "2026-12-05",
+    "condition": "Cloudy at times; isolated to scattered light rain possible",
+    "max": 23,
+    "min": 10
+   },
+   {
+    "date": "2026-12-06",
+    "condition": "Misty morning, partly cloudy",
+    "max": 23,
+    "min": 10
+   }
+  ],
+  "facts": [
+   {
+    "label": "Sunrise",
+    "value": "about 06:57"
+   },
+   {
+    "label": "Sunset",
+    "value": "about 17:24"
+   },
+   {
+    "label": "Yesterday's max/min (Safdarjung, 1 Dec)",
+    "value": "26.3 °C / 10.7 °C (both near normal)"
+   },
+   {
+    "label": "IMD warnings for Delhi",
+    "value": "Dense fog at isolated places till 3 December; isolated to scattered rain on 5 December"
+   }
+  ],
+  "note": "Chilly, misty mornings this week with fog till 3 December. IMD gave ranges (today max 22-24 °C, min 9-11 °C; 3-4 Dec max 23-25 °C, min 8-10 °C); the figures shown are mid-points. 5 and 6 December are estimates, as IMD gave no Delhi figures for them. A fresh western disturbance reaches the hills from tonight, bringing a chance of light rain on 5 December; forecasters expect a clearer drop in temperature after about 8 December.",
+  "regions": [
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Punjab, Haryana, Chandigarh & Delhi",
+    "outlook": "Dense fog at isolated places till 3 Dec; very dense in Punjab on 2 Dec."
+   },
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "East Uttar Pradesh, Himachal & Odisha",
+    "outlook": "Dense fog in the mornings: East UP and Himachal on 2 Dec, Odisha till 5 Dec."
+   },
+   {
+    "icon": "snow",
+    "alert": true,
+    "name": "Jammu-Kashmir & Ladakh",
+    "outlook": "Western disturbance: widespread rain and snow on 4-5 Dec, isolated heavy rain/snow on 4 Dec, thunderstorms with gusts up to 50 km/h."
+   },
+   {
+    "icon": "rain",
+    "alert": false,
+    "name": "Himachal Pradesh & Uttarakhand",
+    "outlook": "Isolated to scattered rain or snow on 3-7 Dec."
+   },
+   {
+    "icon": "rain",
+    "alert": true,
+    "name": "Tamil Nadu, Puducherry & Kerala",
+    "outlook": "Isolated heavy rain in Tamil Nadu and Puducherry on 2-6 Dec and in Kerala on 4-5 Dec, with thunderstorms."
+   },
+   {
+    "icon": "sun",
+    "alert": false,
+    "name": "West & Central India",
+    "outlook": "No significant weather expected this week."
+   }
+  ],
+  "source": "IMD press release (1 Dec 2026, 12:55 pm) with Delhi forecast; PTI via ThePrint (1 Dec observed temperatures)",
+  "url": "https://internal.imd.gov.in/press_release/20261201_pr_5538.pdf"
+ },
+ "aqi": {
+  "asOf": "Tuesday 1 Dec 2026, morning: CPCB readings for NCR cities as reported by ETV Bharat; Delhi's figure is its 24-hour average for 1 Dec (PTI). Faridabad's figure was not found, so Greater Noida is shown instead.",
+  "cities": [
+   {
+    "name": "Ghaziabad",
+    "aqi": 262,
+    "home": true
+   },
+   {
+    "name": "Delhi",
+    "aqi": 284
+   },
+   {
+    "name": "Noida",
+    "aqi": 251
+   },
+   {
+    "name": "Gurugram",
+    "aqi": 284
+   },
+   {
+    "name": "Greater Noida",
+    "aqi": 238
+   }
+  ],
+  "note": "All five readings are 'poor'. Delhi's 24-hour average of 284 on 1 December was its lowest for that date since 2019, but 21 of its 59 stations were 'very poor' (worst: Siri Fort, 386). IMD's early-warning system expects 'poor' air for the next few days, with weak winds keeping dispersal unfavourable till 3 December. GRAP Stage II was last reported in force across Delhi-NCR; no change was found.",
+  "source": "ETV Bharat (1 Dec, morning); ThePrint/PTI (CPCB data), 1 Dec 2026",
+  "url": "https://theprint.in/india/delhis-breathes-poor-air-even-as-aqi-for-dec-1-hits-7-year-low-21-stations-log-very-poor-readings/3114786/"
+ }
+}
