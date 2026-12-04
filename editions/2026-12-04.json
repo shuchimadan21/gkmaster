@@ -1,0 +1,501 @@
+{
+ "date": "2026-12-04",
+ "title": "Rajya Sabha passes delimitation and women's reservation amendment 177-65; Navy deploys 20 warships under Operation Urja Suraksha on Navy Day; India enters UNDP's 'high human development' group",
+ "updatedAt": "2026-12-04T06:20:00+05:30",
+ "morning": {
+  "greeting": "Good morning!",
+  "line": "It's Friday, 4 December, and it's Navy Day! Delhi-NCR wakes up to a foggy, cool morning (about 10 °C) with 'poor' to 'very poor' air, so carry a warm layer and an umbrella, as light rain is possible.",
+  "thought": "A ship is safe in the harbour, but that is not what ships are built for. Try one thing today that feels a little out of your comfort zone.",
+  "day": {
+   "name": "Indian Navy Day (4 December)",
+   "about": "India celebrates Navy Day on 4 December to honour the Indian Navy and to remember Operation Trident of 1971, when Indian Navy missile boats attacked Karachi harbour during the India-Pakistan war. The Navy's motto is 'Sham No Varunah' (May the Lord of the Waters be auspicious unto us)."
+  },
+  "word": {
+   "word": "Delimitation",
+   "meaning": "(noun) the act of fixing or redrawing the boundaries of an area, such as an election constituency.",
+   "example": "After delimitation, some states will have more Lok Sabha seats than before."
+  },
+  "task": "On a map of India, mark the three Naval Commands (Western - Mumbai, Eastern - Visakhapatnam, Southern - Kochi) and list the seas and ocean that surround India. Share one interesting Navy fact in assembly."
+ },
+ "headlines": [
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "New Delhi · India",
+   "title": "Rajya Sabha passes the Constitution (132nd Amendment) Bill 177-65; Parliament's delimitation and women's reservation package is cleared.",
+   "summary": "The Rajya Sabha passed the Constitution (132nd Amendment) Bill, 2026 with 177 votes in favour and 65 against, after the Lok Sabha had passed it on 1 December. The package raises the strength of the Lok Sabha through fresh delimitation and brings 33% reservation for women in the Lok Sabha and state assemblies. Home Minister Amit Shah told the House that the government had not changed the existing delimitation law. Both Houses were then adjourned sine die (without fixing a date to meet again). Before the amendment can go to the President, at least half of the states (14 of 28) must ratify it.",
+   "gk": "'Delimitation' means redrawing the boundaries of constituencies based on population. Under Article 368, a Constitution amendment needs a special majority in each House; amendments affecting states' representation in Parliament also need ratification by half of the state legislatures.",
+   "source": "Observer Voice and News Dive, 3 Dec 2026",
+   "url": "https://observervoice.com/todays-school-assembly-news-headlines-04-december-2026-256006/"
+  },
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "Arabian Sea · India",
+   "title": "On Navy Day eve, Indian Navy says 20 warships are guarding Indian trade in the Western Arabian Sea under 'Operation Urja Suraksha'.",
+   "summary": "Ahead of Navy Day (4 December), the Chief of the Naval Staff, Admiral Krishna Swaminathan, said the Indian Navy has deployed 20 warships in the Western Arabian Sea under Operation Urja Suraksha ('energy security'). The ships protect merchant vessels carrying crude oil, LPG and LNG to India amid the crisis in West Asia. The theme of Navy Day 2026 is 'Surakshit Sagar, Samriddh Bharat' (Safe Seas, Prosperous India).",
+   "gk": "Navy Day (4 December) marks Operation Trident of 1971, when Indian Navy missile boats attacked Karachi harbour during the India-Pakistan war. India imports most of its crude oil, much of it through the Arabian Sea.",
+   "source": "DSGuruJi current affairs, 3 Dec 2026",
+   "url": "https://www.dsguruji.com/2026/12/daily-current-affairs-3-december-2026.html"
+  },
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "Damascus · Syria",
+   "title": "Türkiye, Syria and Jordan sign a deal to rebuild rail and road links, including parts of the old Hejaz Railway.",
+   "summary": "Transport ministers of Türkiye, Syria and Jordan signed a three-way agreement in Damascus on 3 December. It aims to fill gaps in cross-border rail links, restore sections of the historic Hejaz Railway in Syria and improve international highways. Türkiye will host the next meeting. On the same day, Syria reopened its embassy in Ankara after 14 years; it had suspended work there in 2012.",
+   "gk": "The Hejaz Railway was built by the Ottoman Empire and opened in 1908 to link Damascus with Medina. Capitals: Syria - Damascus, Jordan - Amman, Türkiye - Ankara.",
+   "source": "Anadolu Agency morning briefing, 3 Dec 2026",
+   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-3-2026/4146094"
+  },
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "Oslo · Norway",
+   "title": "Norway's ruling party decides not to renew the term of the Nobel Peace Prize Committee chair.",
+   "summary": "Norway's ruling Labour Party decided not to give Jørgen Watne Frydnes, chair of the Norwegian Nobel Committee, a new term. US President Donald Trump called it a 'massive embarrassment' for Norway and linked it to his not winning the Peace Prize. The Nobel Committee chooses the winner of the Nobel Peace Prize each year.",
+   "gk": "The Nobel Peace Prize is the only Nobel Prize given in Oslo, Norway; the others are given in Stockholm, Sweden. The five members of the Norwegian Nobel Committee are appointed by Norway's Parliament, the Storting.",
+   "source": "Observer Voice, 3 Dec 2026",
+   "url": "https://observervoice.com/todays-school-assembly-news-headlines-04-december-2026-256006/"
+  },
+  {
+   "aud": "students",
+   "cat": "Science/Environment",
+   "place": "Geneva · Switzerland",
+   "title": "UN weather agency says El Niño will peak this month and may be among the strongest since 1950.",
+   "summary": "The World Meteorological Organization (WMO) said in its monthly Global Seasonal Climate Update that El Niño will keep getting stronger before peaking in December, and could be one of the strongest since at least 1950. A strong El Niño can weaken India's monsoon and push up food prices; the World Bank expects food prices to rise 18% between 2025 and 2027.",
+   "gk": "El Niño ('the little boy' in Spanish) is the unusual warming of the surface waters of the central and eastern Pacific Ocean. Its opposite, a cooling phase, is called La Niña. The WMO is headquartered in Geneva.",
+   "source": "Observer Voice, 3 Dec 2026",
+   "url": "https://observervoice.com/todays-school-assembly-news-headlines-04-december-2026-256006/"
+  },
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "New Delhi · India",
+   "title": "Shooter Gagan Narang elected unopposed as President of the Indian Olympic Association.",
+   "summary": "Olympic bronze medallist shooter Gagan Narang has been elected unopposed as President of the Indian Olympic Association (IOA) for 2026-2030 after both rivals, Rajeev Mehta and Virendra Sachdeva, withdrew. He succeeds P.T. Usha. Narang, 43, won bronze in the 10m air rifle at the 2012 London Olympics and is the first Olympic medallist to head the IOA. Anju Bobby George is set to be the female vice-president.",
+   "gk": "The IOA, founded in 1927, is India's National Olympic Committee and is based in New Delhi. P.T. Usha became its first woman president in 2022.",
+   "source": "Observer Voice, News Dive and CrackTarget, 2-3 Dec 2026",
+   "url": "https://observervoice.com/todays-school-assembly-news-headlines-04-december-2026-256006/"
+  },
+  {
+   "aud": "adults",
+   "cat": "Reports & Indices",
+   "place": "New Delhi · India",
+   "title": "UNDP Human Development Report 2026 places India in the 'high human development' category for the first time.",
+   "summary": "The UNDP Human Development Report 2026, released on 1 December, gives India an HDI value of 0.700 for 2025, moving it into the 'high human development' category for the first time. A PIB note says India's HDI has risen 60.6% since 1990 (from 0.436). Life expectancy at birth rose from 69.3 years (2015) to 72.5 years (2025), and a child entering school can expect 13 years of schooling. The global HDI rose by just 0.001 points in 2025.",
+   "gk": "HDI combines health (life expectancy), education (years of schooling) and standard of living (income per person). It was launched by UNDP in 1990, based on the work of Mahbub ul Haq and Amartya Sen. HDI of 0.700-0.799 = 'high'.",
+   "source": "CrackTarget current affairs (citing UNDP and PIB), 3 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-3-december-2026/",
+   "exam": "HDR 2026 (UNDP, released 1 Dec 2026): India HDI 0.700 (2025) → 'high' category for first time; up 60.6% since 1990 (0.436); life expectancy 72.5 yrs; expected schooling 13 yrs."
+  },
+  {
+   "aud": "adults",
+   "cat": "Banking",
+   "place": "New Delhi · India",
+   "title": "Finance Ministry workshop pushes 'One Nation, One KYC' to make KYC simpler and fully digital.",
+   "summary": "A one-day workshop on simplifying and digitalising KYC (Know Your Customer) was held in New Delhi on 2 December, co-chaired by the Secretaries of the Department of Economic Affairs and the Department of Financial Services. It followed directions from the 30th meeting of the Financial Stability and Development Council (FSDC) on 23 October 2026. Under 'One Nation, One KYC', a customer who completes KYC once gets a Central KYC (CKYC) number that can be used to open accounts with many regulated entities. Seamless digital KYC for NRIs and Foreign Portfolio Investors was also discussed.",
+   "gk": "The Central KYC Records Registry is run by CERSAI. The FSDC is chaired by the Union Finance Minister.",
+   "source": "CrackTarget current affairs, 3 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-3-december-2026/",
+   "exam": "'One Nation, One KYC' workshop: 2 Dec 2026, New Delhi; DEA + DFS; follows 30th FSDC meeting (23 Oct 2026); CKYC number from Central KYC Records Registry (CERSAI)."
+  },
+  {
+   "aud": "adults",
+   "cat": "Schemes",
+   "place": "New Delhi · India",
+   "title": "NITI Aayog and UN World Food Programme release 'Fighting Hunger and Malnutrition: The India Story'.",
+   "summary": "NITI Aayog and the UN World Food Programme (WFP) released a compendium of essays titled 'Fighting Hunger and Malnutrition: The India Story' on 2 December. It marks ten years of full implementation of the National Food Security Act (NFSA), 2013, rolled out in all States and UTs in 2016. It highlights the Targeted Public Distribution System (TPDS), Mission Saksham Anganwadi, Poshan 2.0 and PM POSHAN, which together reach over 100 crore beneficiaries, including 81 crore under TPDS.",
+   "gk": "NFSA 2013 gives legal entitlement to subsidised food grains to up to 75% of the rural and 50% of the urban population. WFP is headquartered in Rome and won the Nobel Peace Prize in 2020.",
+   "source": "CrackTarget current affairs, 3 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-3-december-2026/",
+   "exam": "NITI Aayog + WFP compendium 'Fighting Hunger and Malnutrition: The India Story' (2 Dec 2026); 10 yrs of full NFSA rollout (2016); 100 crore+ beneficiaries, 81 crore under TPDS."
+  },
+  {
+   "aud": "adults",
+   "cat": "Urban Development",
+   "place": "New Delhi · India",
+   "title": "Urban Challenge Fund: apex committee approves city projects worth over ₹6,100 crore.",
+   "summary": "The 6th meeting of the National Apex Committee under the Urban Challenge Fund, chaired by the Secretary (Urban Development), Ministry of Housing and Urban Affairs, was held on 2 December. It approved proposals worth over ₹6,100 crore from Tamil Nadu, Andhra Pradesh, Bihar, Madhya Pradesh, Himachal Pradesh and Arunachal Pradesh. Nearly 68% of the cost is to be raised through market-based financing. Projects include slum/EWS redevelopment, stormwater drainage, 'sponge city' and greenfield projects.",
+   "gk": "A 'sponge city' is designed to soak up, store and reuse rainwater using green spaces and permeable surfaces, reducing urban flooding. EWS = Economically Weaker Sections.",
+   "source": "CrackTarget current affairs, 3 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-3-december-2026/",
+   "exam": "Urban Challenge Fund – 6th National Apex Committee (2 Dec 2026, MoHUA): ₹6,100 crore+ projects from 6 states; ~68% via market-based financing."
+  },
+  {
+   "aud": "adults",
+   "cat": "Appointments",
+   "place": "London · UK / Bengaluru",
+   "title": "Prof. K. VijayRaghavan becomes the first Indian Foreign Secretary of the Royal Society.",
+   "summary": "Geneticist and developmental biologist Professor K. VijayRaghavan has been appointed Foreign Secretary and a Vice-President of the Royal Society, the first Indian to hold the post. The Society cited his work on how the nervous system and muscles develop in the fruit fly (Drosophila). He will be based in Bengaluru. He was India's Principal Scientific Adviser from April 2018 to April 2022.",
+   "gk": "The Royal Society, founded in 1660 in London, is the UK's national academy of sciences. VijayRaghavan earlier served as Secretary, Department of Biotechnology; he became a Fellow of the Royal Society in 2012 and received the Padma Shri in 2013.",
+   "source": "CrackTarget and DSGuruJi current affairs, 3 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-3-december-2026/",
+   "exam": "K. VijayRaghavan: 1st Indian Foreign Secretary & VP of Royal Society (est. 1660, London); ex-PSA (2018-22); FRS 2012; Padma Shri 2013."
+  },
+  {
+   "aud": "adults",
+   "cat": "Awards",
+   "place": "New Delhi · India",
+   "title": "Ministry of MSME wins the Gold Medal at the 45th India International Trade Fair.",
+   "summary": "The Ministry of MSME won the Gold Medal among Ministries and Government Organisations at the 45th India International Trade Fair (IITF), held at Bharat Mandapam, New Delhi, from 13 to 27 November 2026. NSIC got a Special Appreciation Medal for its 'Empowering India' pavilion, and the Coir Board won Gold for Excellence in Display among Commodity Boards. The MSME pavilion, themed 'MSME – Vikas Bhi, Virasat Bhi', had 437 stalls.",
+   "gk": "IITF is organised every November by ITPO (India Trade Promotion Organisation). NSIC = National Small Industries Corporation; KVIC = Khadi and Village Industries Commission.",
+   "source": "CrackTarget current affairs, 3 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-3-december-2026/",
+   "exam": "45th IITF (13-27 Nov 2026, Bharat Mandapam): MSME Ministry – Gold Medal; NSIC – Special Appreciation Medal; Coir Board – Gold (Commodity Boards); theme 'MSME – Vikas Bhi, Virasat Bhi'; 437 stalls."
+  }
+ ],
+ "quiz": [
+  {
+   "headline": 1,
+   "q": "By what vote did the Rajya Sabha pass the Constitution (132nd Amendment) Bill?",
+   "options": [
+    "363-166",
+    "177-65",
+    "200-40",
+    "150-90"
+   ],
+   "answer": 1,
+   "explain": "177 members voted for it and 65 against."
+  },
+  {
+   "headline": 2,
+   "q": "Navy Day on 4 December commemorates which 1971 operation?",
+   "options": [
+    "Operation Vijay",
+    "Operation Meghdoot",
+    "Operation Trident",
+    "Operation Blue Star"
+   ],
+   "answer": 2,
+   "explain": "Operation Trident was the Indian Navy's 1971 attack on Karachi harbour."
+  },
+  {
+   "headline": 3,
+   "q": "The historic Hejaz Railway originally linked Damascus with which city?",
+   "options": [
+    "Medina",
+    "Baghdad",
+    "Cairo",
+    "Istanbul"
+   ],
+   "answer": 0,
+   "explain": "The Ottoman-built Hejaz Railway (1908) ran from Damascus to Medina."
+  },
+  {
+   "headline": 4,
+   "q": "In which city is the Nobel Peace Prize awarded?",
+   "options": [
+    "Stockholm",
+    "Geneva",
+    "Copenhagen",
+    "Oslo"
+   ],
+   "answer": 3,
+   "explain": "The Peace Prize is given in Oslo, Norway; other Nobel Prizes in Stockholm."
+  },
+  {
+   "headline": 5,
+   "q": "El Niño is the unusual warming of surface waters in which ocean?",
+   "options": [
+    "Indian Ocean",
+    "Pacific Ocean",
+    "Atlantic Ocean",
+    "Arctic Ocean"
+   ],
+   "answer": 1,
+   "explain": "El Niño is a warming of the central and eastern Pacific Ocean."
+  },
+  {
+   "headline": 6,
+   "q": "Gagan Narang, the new IOA President, won an Olympic medal in which sport?",
+   "options": [
+    "Wrestling",
+    "Boxing",
+    "Badminton",
+    "Shooting"
+   ],
+   "answer": 3,
+   "explain": "He won bronze in 10m air rifle shooting at London 2012."
+  },
+  {
+   "headline": 7,
+   "q": "What HDI value does UNDP's Human Development Report 2026 give India for 2025?",
+   "options": [
+    "0.700",
+    "0.644",
+    "0.633",
+    "0.750"
+   ],
+   "answer": 0,
+   "explain": "India's HDI of 0.700 puts it in the 'high human development' category for the first time."
+  },
+  {
+   "headline": 8,
+   "q": "Under 'One Nation, One KYC', what does a customer get after completing KYC once?",
+   "options": [
+    "A PAN card",
+    "A UPI ID",
+    "A Central KYC (CKYC) number",
+    "A new Aadhaar number"
+   ],
+   "answer": 2,
+   "explain": "The CKYC number from the Central KYC Records Registry can be reused across regulated entities."
+  },
+  {
+   "headline": 9,
+   "q": "The NITI Aayog-WFP compendium marks ten years of full implementation of which Act?",
+   "options": [
+    "Right to Education Act",
+    "National Food Security Act, 2013",
+    "MGNREGA, 2005",
+    "Consumer Protection Act, 2019"
+   ],
+   "answer": 1,
+   "explain": "NFSA 2013 was rolled out in all States/UTs in 2016."
+  },
+  {
+   "headline": 10,
+   "q": "About what share of the Urban Challenge Fund projects' cost is to be raised through market-based financing?",
+   "options": [
+    "25%",
+    "50%",
+    "90%",
+    "68%"
+   ],
+   "answer": 3,
+   "explain": "Nearly 68% of the ₹6,100 crore+ cost will come from market-based financing."
+  },
+  {
+   "headline": 11,
+   "q": "K. VijayRaghavan is the first Indian to become Foreign Secretary of which body?",
+   "options": [
+    "Royal Society",
+    "UNESCO",
+    "World Health Organization",
+    "Indian National Science Academy"
+   ],
+   "answer": 0,
+   "explain": "He is the Royal Society's first Indian Foreign Secretary."
+  },
+  {
+   "headline": 12,
+   "q": "Where was the 45th India International Trade Fair held?",
+   "options": [
+    "Pragati Maidan, Mumbai",
+    "Bharat Mandapam, New Delhi",
+    "Yashobhoomi, Ahmedabad",
+    "Gandhinagar"
+   ],
+   "answer": 1,
+   "explain": "The 45th IITF was held at Bharat Mandapam, New Delhi, 13-27 November 2026."
+  }
+ ],
+ "ai": [
+  {
+   "aud": "students",
+   "place": "Bengaluru · Karnataka",
+   "title": "Karnataka approves an Artificial Intelligence University and a ₹997.5 crore robotics-and-AI innovation zone.",
+   "summary": "On 2 December, the Karnataka Cabinet approved the Karnataka Artificial Intelligence University Act. The university will offer undergraduate, postgraduate and doctoral courses in AI and emerging technologies using a 'hub-and-spoke' model, with ₹200 crore set aside apart from land. The Cabinet also approved BRAINZ (Bengaluru Robotics and Artificial Intelligence Innovation Zone) at a cost of ₹997.50 crore on nine acres in the Aerospace Park, Devanahalli, to be built in 48 months as a public-private partnership.",
+   "gk": "In a 'hub-and-spoke' model, one main campus (hub) supports several smaller centres (spokes). Bengaluru is often called India's 'Silicon Valley'.",
+   "source": "CrackTarget current affairs, 3 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-3-december-2026/",
+   "quiz": {
+    "q": "What is the name of Karnataka's new robotics and AI innovation zone?",
+    "options": [
+     "BRAINZ",
+     "NEURON",
+     "ROBOHUB",
+     "AI-KAR"
+    ],
+    "answer": 0,
+    "explain": "BRAINZ = Bengaluru Robotics and Artificial Intelligence Innovation Zone."
+   }
+  },
+  {
+   "aud": "students",
+   "place": "New Delhi · India",
+   "title": "AI chatbot 'Samajik Sahayak' will answer questions on welfare schemes in 22 Indian languages.",
+   "summary": "The Ministry of Social Justice and Empowerment has introduced an AI-powered chatbot called 'Samajik Sahayak' on its SAMAVESH platform, which brings welfare scheme portals under one gateway. Linked with BHASHINI, the chatbot will answer questions on schemes, eligibility and services in 22 Indian languages. The Ministry signed an MoU with the Digital India BHASHINI Division under MeitY.",
+   "gk": "BHASHINI is India's AI-based language translation platform under the Ministry of Electronics and IT (MeitY). The Eighth Schedule of the Constitution lists 22 languages.",
+   "source": "CrackTarget current affairs, 3 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-3-december-2026/",
+   "quiz": {
+    "q": "In how many Indian languages will the 'Samajik Sahayak' chatbot answer questions?",
+    "options": [
+     "10",
+     "12",
+     "22",
+     "28"
+    ],
+    "answer": 2,
+    "explain": "Through BHASHINI, it works in 22 Indian languages."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "New Delhi · India",
+   "title": "AI-Ready Education Conclave 2026 on 10 December to bring together 100+ academic and tech leaders.",
+   "summary": "Digit will host the AI-Ready Education Conclave 2026 at The Lalit, New Delhi, on 10 December, on the theme 'Shaping the future of education with AI'. Vice-chancellors, school principals, educators and technology experts from institutions such as JNU, Delhi University, Ashoka, Amity, Bennett and Sharda universities are expected. Topics include AI literacy for educators, academic assessment and integrity, and computing infrastructure.",
+   "gk": "'AI literacy' means understanding what AI can and cannot do, and using it safely and honestly. Teachers in Delhi-NCR may find the sessions on assessment and academic integrity useful.",
+   "exam": "For teachers: AI-Ready Education Conclave 2026 – 10 Dec, The Lalit, New Delhi; theme 'Shaping the future of education with AI'; focus on AI literacy, assessment and academic integrity.",
+   "source": "Digit, 3 Dec 2026",
+   "url": "https://www.digit.in/features/general/digit-to-host-ai-ready-education-conclave-2026-bringing-together-more-than-100-academic-and-technology-leaders.html",
+   "quiz": {
+    "q": "Which theme has been chosen for the AI-Ready Education Conclave 2026?",
+    "options": [
+     "AI for All",
+     "Shaping the future of education with AI",
+     "Digital Bharat, Smart Bharat",
+     "Learning Beyond Classrooms"
+    ],
+    "answer": 1,
+    "explain": "The conclave's theme is 'Shaping the future of education with AI'."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "Mumbai · India",
+   "title": "Accenture and Jio Platforms form a 50:50 AI joint venture with an initial US$480 million.",
+   "summary": "Accenture and Jio Platforms announced on 2 December an initial investment of US$480 million in a 50:50 joint venture, with each partner putting in US$240 million. The company will build AI-powered autonomous solutions for global businesses and is expected to start operations by mid-to-late 2027. It will first target customers in the United States and Europe in telecom, retail and commerce, and energy, testing products first within Reliance Group companies.",
+   "gk": "Jio Platforms is a subsidiary of Reliance Industries. Accenture is a global IT services and consulting company headquartered in Dublin, Ireland.",
+   "exam": "Accenture–Jio Platforms AI JV: 50:50; US$480 mn (US$240 mn each); operational mid-to-late 2027; focus US & Europe – telecom, retail, energy.",
+   "source": "CrackTarget current affairs, 3 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-3-december-2026/",
+   "quiz": {
+    "q": "How much is each partner investing in the Accenture–Jio Platforms AI joint venture?",
+    "options": [
+     "US$480 million",
+     "US$100 million",
+     "US$500 million",
+     "US$240 million"
+    ],
+    "answer": 3,
+    "explain": "Each partner commits US$240 million, a total of US$480 million."
+   }
+  }
+ ],
+ "weather": {
+  "city": "Delhi-NCR",
+  "days": [
+   {
+    "date": "2026-12-04",
+    "condition": "Mist and shallow fog in the morning (moderate fog in places), then partly cloudy; isolated light rain possible",
+    "max": 24,
+    "min": 10
+   },
+   {
+    "date": "2026-12-05",
+    "condition": "Misty morning, partly cloudy; isolated light rain possible",
+    "max": 24,
+    "min": 11
+   },
+   {
+    "date": "2026-12-06",
+    "condition": "Misty morning, then mainly clear",
+    "max": 25,
+    "min": 12
+   },
+   {
+    "date": "2026-12-07",
+    "condition": "Misty morning, then mainly clear",
+    "max": 24,
+    "min": 11
+   },
+   {
+    "date": "2026-12-08",
+    "condition": "Misty morning, then mainly clear",
+    "max": 23,
+    "min": 10
+   }
+  ],
+  "facts": [
+   {
+    "label": "Sunrise",
+    "value": "06:58"
+   },
+   {
+    "label": "Sunset",
+    "value": "about 17:24"
+   },
+   {
+    "label": "Latest observed max/min (Safdarjung, 2 Dec)",
+    "value": "25.6 °C / 10.1 °C (both near normal)"
+   },
+   {
+    "label": "IMD outlook for Delhi",
+    "value": "Isolated rain possible on 4-5 Dec; temperatures steady for a few days, then a fall of 2-3 °C"
+   }
+  ],
+  "note": "Foggy, cool mornings continue. IMD gave ranges for each day (4 Dec max 23-25 °C, min 9-11 °C; 6 Dec max 24-26 °C, min 11-13 °C; 8 Dec max 22-24 °C, min 9-11 °C); the figures shown are mid-points. The Delhi forecast is from IMD's 2 December bulletin, the latest found. A western disturbance is bringing rain and snow to the hills, and IMD's all-India bulletin of 3 December shows isolated rain in Delhi, Haryana and Chandigarh on 4-5 December. Yesterday's (3 Dec) readings were not yet available.",
+  "regions": [
+   {
+    "icon": "rain",
+    "alert": true,
+    "name": "Jammu-Kashmir & Ladakh",
+    "outlook": "Widespread rain on 4-5 Dec with isolated heavy rain on 4 Dec; thunderstorms with gusty winds on 4-5 Dec; snow on higher reaches."
+   },
+   {
+    "icon": "snow",
+    "alert": false,
+    "name": "Himachal Pradesh & Uttarakhand",
+    "outlook": "Rain at times through 9 Dec, with snow in higher districts; scattered rain on 4-5 Dec."
+   },
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Punjab, Haryana & Uttar Pradesh",
+    "outlook": "Dense fog at isolated places in the mornings; light rain in Punjab till 5 Dec and in west UP on 5-6 Dec. Night temperatures to fall by 2-4 °C after 4 Dec."
+   },
+   {
+    "icon": "rain",
+    "alert": true,
+    "name": "Tamil Nadu, Puducherry & Kerala",
+    "outlook": "Isolated heavy rain in Tamil Nadu on 4 Dec with thunderstorms; rain in Kerala and Tamil Nadu through the week."
+   },
+   {
+    "icon": "rain",
+    "alert": true,
+    "name": "Northeast India",
+    "outlook": "Rain in Arunachal Pradesh from 5 Dec, with isolated heavy rain on 7 Dec; rain in Assam and Meghalaya from 6 Dec."
+   },
+   {
+    "icon": "sun",
+    "alert": false,
+    "name": "West & Central India",
+    "outlook": "No significant weather expected this week."
+   }
+  ],
+  "source": "IMD Delhi bulletin (2 Dec 2026, 8:45 pm) and IMD all-India weather summary (3 Dec 2026, 8:45 pm)",
+  "url": "https://mausam.imd.gov.in/newdelhi/mcdata/delhi_forecast.pdf"
+ },
+ "aqi": {
+  "asOf": "Thursday 3 Dec 2026, morning: CPCB readings as reported by NationPress (published 8:16 am). Readings for 4 December were not yet available.",
+  "cities": [
+   {
+    "name": "Ghaziabad",
+    "aqi": 300,
+    "home": true
+   },
+   {
+    "name": "Delhi",
+    "aqi": 307
+   },
+   {
+    "name": "Noida",
+    "aqi": 286
+   },
+   {
+    "name": "Gurugram",
+    "aqi": 293
+   },
+   {
+    "name": "Faridabad",
+    "aqi": 181
+   }
+  ],
+  "note": "Air worsened on Thursday morning as fog and calm winds trapped pollution. Delhi (307) slipped into 'very poor'; Ghaziabad (300), Gurugram and Noida were 'poor' near the top of the band; Faridabad (181) was the only NCR city in 'moderate'. Worst Delhi stations at 7 am: DTU 382, Aya Nagar 360. Light rain on 4-5 Dec may help a little. GRAP Stage II was last reported in force across Delhi-NCR; no newer order was found.",
+  "source": "NationPress (CPCB data), 3 Dec 2026",
+  "url": "https://www.nationpress.com/national/delhi-aqi-307-as-fog-wraps-ncr"
+ }
+}
