@@ -1,0 +1,334 @@
+{
+ "date": "2026-12-06",
+ "title": "Education Ministry launches free 'Exam Prep Karo' portal; seven BARC-developed crop varieties notified; Gagan Narang becomes the first Olympic medallist to head the IOA",
+ "updatedAt": "2026-12-06T06:15:00+05:30",
+ "morning": {
+  "greeting": "Good morning!",
+  "line": "It's Sunday, 6 December, Mahaparinirvan Diwas, when India remembers Dr B.R. Ambedkar. Delhi-NCR wakes up to a misty morning (about 11 °C) and 'very poor' air, so keep outdoor play short and wear a mask if you go out.",
+  "thought": "Your questions are more powerful than your answers. Every time you ask 'why?', you open a new door.",
+  "day": {
+   "name": "Mahaparinirvan Diwas (6 December)",
+   "about": "Dr Bhimrao Ramji Ambedkar, chairman of the Drafting Committee of the Indian Constitution, passed away on 6 December 1956 in Delhi. Every year the country pays tribute to him on this day, and lakhs of people gather at Chaitya Bhoomi in Mumbai. He was a champion of equality, education and the rights of the poor and oppressed, and was awarded the Bharat Ratna in 1990."
+  },
+  "word": {
+   "word": "Equality",
+   "meaning": "(noun) the state of everyone having the same rights, respect and opportunities.",
+   "example": "Dr Ambedkar believed that equality must be part of everyday life, not just written in law."
+  },
+  "task": "Open the Preamble of the Constitution (it is printed in your NCERT textbooks). Pick one word from it, such as Justice, Liberty, Equality or Fraternity, and write two lines on how you can practise it in class this week."
+ },
+ "headlines": [
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "New Delhi · India",
+   "title": "Education Ministry launches 'Exam Prep Karo', a free portal for exam preparation.",
+   "summary": "The Union Education Ministry has developed the Exam Prep Karo portal with free study material and support for entrance and recruitment exams. It has an NCERT aptitude test to help Class 9 and 10 students choose subjects and streams, a guided crash course for JEE Main, full-length NEET mock tests that match the real exam pattern, and mock tests for UGC NET. College students and researchers can register as volunteers to clear doubts and make mentor videos. More courses will be added later.",
+   "gk": "NCERT (National Council of Educational Research and Training) was set up in 1961 and prepares school textbooks. JEE Main and NEET are conducted by the National Testing Agency (NTA), set up in 2017.",
+   "source": "News On AIR, 5 Dec 2026",
+   "url": "https://newsonair.gov.in/education-ministry-launches-exam-prep-karo-portal-for-students/"
+  },
+  {
+   "aud": "students",
+   "cat": "Science/Environment",
+   "place": "Mumbai · India",
+   "title": "Government notifies seven new crop varieties developed by BARC, taking its total to 79.",
+   "summary": "The Government has notified seven new crop varieties of mungbean (moong), sesame, wheat, jowar and rice developed by the Bhabha Atomic Research Centre (BARC) with agricultural universities. They resist diseases such as yellow mosaic virus, stand up better to fungus and to falling over in wind (lodging), cope with climate change and give higher yields. BARC has now developed 79 crop varieties. DAE Secretary Dr Ajit Kumar Mohanty said this shows how nuclear science helps food and nutrition security.",
+   "gk": "BARC, in Trombay (Mumbai), is India's premier nuclear research centre under the Department of Atomic Energy. It uses radiation to create useful changes (mutations) in seeds, a method called mutation breeding.",
+   "source": "News On AIR, 5 Dec 2026",
+   "url": "https://newsonair.gov.in/government-notifies-seven-barc-developed-varieties-of-pulses-cereals-and-oilseeds/"
+  },
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "Kutch · Gujarat",
+   "title": "PM Modi urges the textile industry to use new trade agreements to export more, explains a 'Five-F' approach.",
+   "summary": "Speaking by video at the opening of Welspun's new home-textile unit in Kutch, Prime Minister Narendra Modi said the government aims to take India's textile sector to the top of the world. He described the 'Five-F' approach: Farm to Fibre, Fibre to Factory, Factory to Fashion, Fashion to Foreign. He said several big economies are signing Free Trade Agreements (FTAs) with India, and asked exporters of garments, carpets and handicrafts to reach new markets. The unit is expected to give jobs to more than 5,000 people.",
+   "gk": "A Free Trade Agreement lowers or removes taxes (tariffs) on goods traded between countries. PM MITRA Parks are large integrated textile parks set up under a central scheme. Kutch is India's largest district by area.",
+   "source": "News On AIR, 5 Dec 2026",
+   "url": "https://newsonair.gov.in/pm-urges-textile-sector-to-expand-exports-through-ftas-says-govt-aims-to-take-indias-textile-sector-to-global-heights/"
+  },
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "Doha · Qatar",
+   "title": "At the Doha Forum, Iran's foreign minister says only talks can end the war with the US.",
+   "summary": "Speaking at the 24th Doha Forum in Qatar on 5 December, Iran's Foreign Minister Abbas Araghchi said the United States had not achieved its war aims and that 'there is only a negotiated solution'. He said lack of trust in Washington was the biggest obstacle to talks, that Iran was not thinking of leaving the Nuclear Non-Proliferation Treaty (NPT), and called for a new security arrangement for the Gulf region. The US and Israel began attacking Iran in February 2026.",
+   "gk": "The Doha Forum is a yearly global meeting on diplomacy held in Qatar's capital, Doha. The NPT (signed 1968) aims to stop the spread of nuclear weapons; India has never signed it.",
+   "source": "Al Jazeera, 5 Dec 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution"
+  },
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "Geneva · Switzerland",
+   "title": "World Chess Championship: Gukesh draws Game 9; Sindarov leads 5.5-3.5 with six games left.",
+   "summary": "India's D. Gukesh, playing with the black pieces, drew Game 9 against Uzbekistan's Javokhir Sindarov in 41 moves. Game 8 had also been drawn. Sindarov now leads 5.5-3.5, with six games still to play, so Gukesh needs wins to keep his world title. Game 10 is scheduled for today, 6 December.",
+   "gk": "In chess, a win gives 1 point and a draw gives half a point to each player. Gukesh became the youngest undisputed world champion in 2024 at 18. Viswanathan Anand was India's first world chess champion.",
+   "source": "myKhel, 5 Dec 2026; News On AIR, 4 Dec 2026",
+   "url": "https://www.mykhel.com/cricket/december-5-sports-bulletin-lhuan-dre-pretorius-creates-cricket-history-india-announce-sri-lanka-sq-460873.html"
+  },
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "Rome · Italy",
+   "title": "Suruchi Inder Singh wins bronze in women's 10m air pistol at the ISSF World Cup Final.",
+   "summary": "Indian shooter Suruchi Inder Singh won the bronze medal in the women's 10m air pistol event at the ISSF World Cup Final in Rome, scoring 222.3. Hungary's Veronika Major won gold with 243.5 and China's Yao Qianxun took silver. India has sent a nine-member team to the event, led by Manu Bhaker.",
+   "gk": "ISSF is the International Shooting Sport Federation. The World Cup Final brings together the year's top shooters. Rome is the capital of Italy and hosted the 1960 Olympics.",
+   "source": "News On AIR, 5 Dec 2026",
+   "url": "https://newsonair.gov.in/suruchi-inder-singh-clinches-bronze-in-womens-10m-air-pistol-at-issf-world-cup-final/"
+  },
+  {
+   "aud": "adults",
+   "cat": "Sports Administration",
+   "place": "New Delhi · India",
+   "title": "Gagan Narang elected unopposed as President of the Indian Olympic Association for 2026-2030.",
+   "summary": "Olympic medallist shooter Gagan Narang has been elected President of the Indian Olympic Association (IOA), succeeding P.T. Usha. He is the first Olympic medallist to head the IOA and was its Vice-President from 2022 to 2026. Long jumper Anju Bobby George was elected unopposed as Vice-President (Female).",
+   "gk": "Narang won bronze in 10m air rifle at London 2012 and was India's Chef de Mission at Paris 2024. He received the Arjuna Award (2005), Khel Ratna (2011) and Padma Shri (2011). The IOA was founded in 1927.",
+   "source": "AffairsCloud, 5 Dec 2026; News On AIR, 5 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-5-december-2026/",
+   "exam": "IOA President (2026-30): Gagan Narang (unopposed), succeeds P.T. Usha; first Olympic medallist in the post. VP (Female): Anju Bobby George. IOA founded 1927."
+  },
+  {
+   "aud": "adults",
+   "cat": "Appointments",
+   "place": "London · UK",
+   "title": "K. VijayRaghavan becomes the first Indian Foreign Secretary and Vice-President of the Royal Society.",
+   "summary": "Former Principal Scientific Adviser Prof. K. VijayRaghavan has taken over as Foreign Secretary and Vice-President of the Royal Society, UK. He is the first Indian and the first person based outside the UK to hold the post. He succeeds Prof. Sir Mark Walport, whose term ended on 30 November 2026, and shares the role with Prof. Alison Noble.",
+   "gk": "The Royal Society (founded 1660, London) is the world's oldest continuously existing scientific academy. VijayRaghavan was Secretary, DBT and Principal Scientific Adviser (2018-2022) and received the Padma Shri in 2013.",
+   "source": "AffairsCloud, 5 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-5-december-2026/",
+   "exam": "Royal Society Foreign Secretary & VP: Prof. K. VijayRaghavan (first Indian; first based outside UK); succeeds Sir Mark Walport; ex-PSA (2018-22), Padma Shri 2013."
+  },
+  {
+   "aud": "adults",
+   "cat": "Banking",
+   "place": "GIFT City · Gujarat",
+   "title": "IREDA signs a USD 100 million external commercial borrowing deal with SBI's GIFT City unit.",
+   "summary": "Indian Renewable Energy Development Agency (IREDA) signed a USD 100 million External Commercial Borrowing (ECB) agreement for five years with SBI's IFSC Banking Unit at GIFT City. The loan is unsecured, linked to the SOFR benchmark and repayable in one go at maturity (bullet repayment). The money will fund renewable energy, energy-efficiency and clean-energy projects.",
+   "gk": "IREDA is a Navratna CPSE under the Ministry of New and Renewable Energy, set up in 1987, headquartered in New Delhi. SOFR (Secured Overnight Financing Rate) replaced LIBOR as the US-dollar benchmark rate.",
+   "source": "AffairsCloud, 5 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-5-december-2026/",
+   "exam": "IREDA–SBI IFSC Banking Unit (GIFT City): USD 100 mn ECB, 5 years, unsecured, SOFR-linked, bullet repayment. IREDA: Navratna, MNRE, est. 1987, CMD Jatin Kumar Nayak."
+  },
+  {
+   "aud": "adults",
+   "cat": "Defence",
+   "place": "New Delhi · India",
+   "title": "Defence Ministry signs about ₹767 crore contract with BEML for Self-Propelled Mine Buriers.",
+   "summary": "The Ministry of Defence signed a contract worth about ₹767 crore with BEML for Self-Propelled Mine Buriers (SPMB) for the Indian Army, to be delivered over 36 months. The machine can lay six types of anti-tank mines in plains, semi-desert and desert areas. Designed by DRDO's R&DE (Engineers) lab and bought under the 'Buy (Indian-IDDM)' category, it will be made in India for the first time, at BEML's Palakkad and Mysuru plants.",
+   "gk": "IDDM = Indigenously Designed, Developed and Manufactured, the top-priority category in the Defence Acquisition Procedure. BEML is a Schedule 'A' CPSE under the Ministry of Defence.",
+   "source": "AffairsCloud, 5 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-5-december-2026/",
+   "exam": "MoD–BEML: ~₹767 cr, Self-Propelled Mine Buriers for Army, 36 months; Buy (Indian-IDDM); designed by DRDO's R&DE(Engineers); made at Palakkad & Mysuru; lays 6 types of anti-tank mines."
+  },
+  {
+   "aud": "adults",
+   "cat": "Schemes",
+   "place": "New Delhi · India",
+   "title": "The 10th of every month to be observed as 'Nasha Mukti Sankalp Diwas' from 10 December.",
+   "summary": "The Ministry of Social Justice and Empowerment announced that the 10th of every month will be observed as Nasha Mukti Sankalp Diwas, starting 10 December 2026, to mark six years of the Nasha Mukt Bharat Abhiyaan. Pledges, quizzes, slogan, poetry and essay competitions will be held. The first Nasha Mukt Bharat Quiz runs from 1 to 31 December 2026 and is open to citizens of all ages. 72 ministries and departments have taken the Nasha Mukt Bharat e-pledge.",
+   "gk": "Nasha Mukt Bharat Abhiyaan (drug-free India campaign) is run by the Ministry of Social Justice and Empowerment. International Day against Drug Abuse and Illicit Trafficking is observed on 26 June.",
+   "source": "AffairsCloud, 5 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-5-december-2026/",
+   "exam": "Nasha Mukti Sankalp Diwas: 10th of every month from 10 Dec 2026 (MoSJE); marks 6 yrs of Nasha Mukt Bharat Abhiyaan; NMB Quiz 1-31 Dec 2026; 72 ministries/departments took e-pledge."
+  },
+  {
+   "aud": "adults",
+   "cat": "Banking",
+   "place": "Mumbai · India",
+   "title": "HSBC India launches Apple Pay for credit card customers, the second bank in India to do so.",
+   "summary": "HSBC India has launched Apple Pay for its Visa and Mastercard credit card holders, allowing contactless payments with compatible iPhones and Apple Watches. Payments are approved with Face ID, Touch ID or the device passcode instead of a card PIN or OTP. HSBC is the first international lender and the second bank in India to offer Apple Pay, after Axis Bank (September 2026).",
+   "gk": "HSBC stands for Hongkong and Shanghai Banking Corporation; its group is headquartered in London. Contactless 'tap to pay' uses NFC (Near Field Communication).",
+   "source": "AffairsCloud, 5 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-5-december-2026/",
+   "exam": "Apple Pay in India: Axis Bank first (Sep 2026); HSBC India second and first international lender (Dec 2026), for Visa & Mastercard credit cards; authentication via Face ID/Touch ID/passcode."
+  }
+ ],
+ "quiz": [
+  {
+   "headline": 1,
+   "q": "What is the name of the Education Ministry's new free exam-preparation portal?",
+   "options": ["Exam Prep Karo", "Pariksha Pe Charcha", "DIKSHA", "SWAYAM Plus"],
+   "answer": 0,
+   "explain": "Exam Prep Karo offers free mock tests and courses for JEE Main, NEET, UGC NET and more."
+  },
+  {
+   "headline": 2,
+   "q": "Which research centre developed the seven new crop varieties notified by the government?",
+   "options": ["ICAR", "ISRO", "BARC", "CSIR"],
+   "answer": 2,
+   "explain": "The Bhabha Atomic Research Centre developed them; its total is now 79 varieties."
+  },
+  {
+   "headline": 3,
+   "q": "In PM Modi's 'Five-F' approach for textiles, what comes after 'Factory to Fashion'?",
+   "options": ["Farm to Fibre", "Fibre to Factory", "Fashion to Future", "Fashion to Foreign"],
+   "answer": 3,
+   "explain": "The chain is Farm to Fibre, Fibre to Factory, Factory to Fashion, Fashion to Foreign."
+  },
+  {
+   "headline": 4,
+   "q": "In which city is the Doha Forum held?",
+   "options": ["Riyadh", "Doha", "Dubai", "Muscat"],
+   "answer": 1,
+   "explain": "The Doha Forum takes place in Doha, the capital of Qatar."
+  },
+  {
+   "headline": 5,
+   "q": "Who is D. Gukesh playing in the 2026 World Chess Championship?",
+   "options": ["Magnus Carlsen", "Ding Liren", "Javokhir Sindarov", "Fabiano Caruana"],
+   "answer": 2,
+   "explain": "Uzbekistan's Javokhir Sindarov leads 5.5-3.5 after nine games."
+  },
+  {
+   "headline": 6,
+   "q": "Which medal did Suruchi Inder Singh win at the ISSF World Cup Final in Rome?",
+   "options": ["Gold", "Silver", "Bronze", "No medal"],
+   "answer": 2,
+   "explain": "She won bronze in women's 10m air pistol with 222.3."
+  },
+  {
+   "headline": 7,
+   "q": "Whom did Gagan Narang succeed as President of the Indian Olympic Association?",
+   "options": ["P.T. Usha", "Anju Bobby George", "Narinder Batra", "Abhinav Bindra"],
+   "answer": 0,
+   "explain": "Narang succeeds P.T. Usha and is the first Olympic medallist to head the IOA."
+  },
+  {
+   "headline": 8,
+   "q": "K. VijayRaghavan has become Foreign Secretary and Vice-President of which body?",
+   "options": ["Royal Society", "UNESCO", "Indian National Science Academy", "World Health Organization"],
+   "answer": 0,
+   "explain": "He is the first Indian to hold this post at the UK's Royal Society."
+  },
+  {
+   "headline": 9,
+   "q": "What benchmark rate is IREDA's USD 100 million ECB linked to?",
+   "options": ["LIBOR", "MIBOR", "Repo rate", "SOFR"],
+   "answer": 3,
+   "explain": "The loan is benchmarked to SOFR, the Secured Overnight Financing Rate."
+  },
+  {
+   "headline": 10,
+   "q": "Which company got the about ₹767 crore contract for Self-Propelled Mine Buriers?",
+   "options": ["HAL", "BEML", "BEL", "Bharat Forge"],
+   "answer": 1,
+   "explain": "BEML will make them at its Palakkad and Mysuru plants."
+  },
+  {
+   "headline": 11,
+   "q": "Nasha Mukti Sankalp Diwas will be observed on which day of every month?",
+   "options": ["1st", "15th", "10th", "26th"],
+   "answer": 2,
+   "explain": "It will be observed on the 10th of every month, starting 10 December 2026."
+  },
+  {
+   "headline": 12,
+   "q": "Which was the first bank in India to offer Apple Pay?",
+   "options": ["HSBC India", "Axis Bank", "HDFC Bank", "SBI"],
+   "answer": 1,
+   "explain": "Axis Bank introduced it in September 2026; HSBC India is second."
+  }
+ ],
+ "ai": [
+  {
+   "aud": "students",
+   "place": "Geneva · Switzerland",
+   "title": "WEF report: 'AI literacy' is now the skill employers want most.",
+   "summary": "The World Economic Forum's Future of Jobs Report 2027, released in December 2026, says 53% of employers named AI literacy as the top workplace skill, and 82% expect its use to grow by 2032. Next came AI, automation and data skills (52%), agility and resilience (46%), analytical thinking (45%) and creative thinking (42%). The survey covered over 1,500 employers in 55 economies.",
+   "gk": "AI literacy means understanding what AI can and cannot do and using it wisely and safely. The World Economic Forum is headquartered in Geneva and is known for its yearly Davos meeting.",
+   "source": "AffairsCloud, 5 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-5-december-2026/",
+   "quiz": {
+    "q": "According to the WEF report, which skill did the most employers rank first?",
+    "options": ["Programming", "AI literacy", "Public speaking", "Accounting"],
+    "answer": 1,
+    "explain": "53% of employers named AI literacy as the top workplace skill."
+   }
+  },
+  {
+   "aud": "students",
+   "place": "Texas · USA",
+   "title": "Parents in 8 US states sue Google over its Gemini AI in school products.",
+   "summary": "Parents from eight US states have filed a class-action case in a federal court in Texas asking that Google's Gemini AI be removed from its education products. Google had told schools that AI tools such as Gemini would be part of its school accounts, with Search and Gemini switched off for students until school administrators turn them on. Google said it gives schools control and will review the claims. Hundreds of Google employees have also signed a petition about the policy.",
+   "gk": "A class action is a lawsuit filed by a group of people with the same complaint. Google's products are used by over 150 million students and teachers worldwide, according to the complaint.",
+   "source": "Truthout (Stateline), 5 Dec 2026",
+   "url": "https://truthout.org/articles/parents-in-8-states-are-suing-google-over-ai-in-schools/",
+   "quiz": {
+    "q": "What do the parents want removed from Google's school products?",
+    "options": ["Gemini AI", "YouTube", "Google Maps", "Chromebooks"],
+    "answer": 0,
+    "explain": "The lawsuit asks for Gemini AI to be removed from Google's education products."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "Navi Mumbai · India",
+   "title": "Jio Platforms and Accenture form a USD 480 million AI joint venture.",
+   "summary": "Jio Platforms and Accenture have announced a 50:50 joint venture, each investing USD 240 million, to build AI-based autonomous solutions for businesses, starting with telecom, retail and energy. Products will be tested within Reliance group companies before going global, first to the USA and Europe. Senthil Ramani has been named CEO; operations are expected to start by mid-to-late 2027.",
+   "gk": "Jio Platforms was set up in 2019 and is headquartered in Navi Mumbai; its chairman is Mukesh Ambani. 'Autonomous' or agentic AI can carry out multi-step tasks on its own.",
+   "source": "AffairsCloud, 5 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-5-december-2026/",
+   "exam": "Jio Platforms–Accenture AI JV: USD 480 mn, 50:50 (USD 240 mn each); sectors telecom, retail, energy; CEO Senthil Ramani; ops by mid-late 2027; markets USA & Europe.",
+   "quiz": {
+    "q": "Who has been named CEO of the Jio Platforms–Accenture AI joint venture?",
+    "options": ["Akash Ambani", "Julie Sweet", "Senthil Ramani", "Rohit Bhagat"],
+    "answer": 2,
+    "explain": "Senthil Ramani, formerly of Accenture, will lead the new company."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "Washington · USA",
+   "title": "Microsoft and US teachers' unions agree an 'AI Safety and Privacy Standard for Schools'.",
+   "summary": "In an article in TIME, American Federation of Teachers president Randi Weingarten and Microsoft president Brad Smith described a national AI Safety and Privacy Standard for Schools agreed by Microsoft, the AFT and the United Federation of Teachers. Under it, a child's essays or homework cannot be used to train AI models, the school district decides how long student data is kept, and parents can see what an AI tool collects about their child. The protections are free for any US school district.",
+   "gk": "India's Digital Personal Data Protection Act, 2023 requires verifiable parental consent before processing children's data. The US student-privacy law FERPA dates from 1974.",
+   "source": "TIME, 3 Dec 2026",
+   "url": "https://time.com/article/2026/12/03/ai-is-in-the-classroom/",
+   "exam": "AI Safety & Privacy Standard for Schools (Microsoft + AFT + UFT, US): no training AI on student work; districts control data retention; parental visibility. India: DPDP Act 2023 needs parental consent for children's data.",
+   "quiz": {
+    "q": "Under the new US standard, what can student essays and homework NOT be used for?",
+    "options": ["Grading", "Training AI models", "Parent-teacher meetings", "School records"],
+    "answer": 1,
+    "explain": "The standard bars using a child's work to train AI models."
+   }
+  }
+ ],
+ "weather": {
+  "city": "Delhi-NCR",
+  "days": [
+   {"date": "2026-12-06", "condition": "Mist or shallow fog in the morning, moderate fog in places; then partly cloudy", "max": 24, "min": 11},
+   {"date": "2026-12-07", "condition": "Misty, foggy morning, then partly cloudy", "max": 23, "min": 10},
+   {"date": "2026-12-08", "condition": "Misty, foggy morning, then partly cloudy", "max": 23, "min": 10},
+   {"date": "2026-12-09", "condition": "Misty, foggy morning, then partly cloudy", "max": 23, "min": 10},
+   {"date": "2026-12-10", "condition": "Misty morning; a fresh western disturbance arrives in north-west India", "max": 23, "min": 10}
+  ],
+  "facts": [
+   {"label": "Sunrise", "value": "07:00"},
+   {"label": "Sunset", "value": "about 17:24"},
+   {"label": "Yesterday (5 Dec, Safdarjung) min", "value": "10.7 °C (1.2 °C above normal); max not yet available"},
+   {"label": "4 Dec (Safdarjung) max/min", "value": "25.0 °C / 10.2 °C"}
+  ],
+  "note": "Foggy, cool mornings with little change for two days, then nights 1-2 °C cooler. IMD's Delhi bulletin gives ranges (6 Dec max 23-25 °C, min 10-12 °C; 7-10 Dec max 22-24 °C, min 9-11 °C), so all figures shown are mid-points. IMD says a fresh, intense western disturbance is likely to affect north-west India from 10 December. Visibility at Safdarjung was 600-800 m on Saturday morning.",
+  "regions": [
+   {"icon": "smog", "alert": true, "name": "Delhi-NCR", "outlook": "Air stays 'very poor'; mist and shallow fog at many places each morning, moderate fog at a few places."},
+   {"icon": "snow", "alert": true, "name": "Jammu-Kashmir & Ladakh", "outlook": "Fresh snow in higher reaches; Gulmarg at -3 °C. Generally cloudy 6-9 Dec, then another western disturbance 10-12 Dec with possible moderate rain and snow. Mughal Road closed."},
+   {"icon": "snow", "alert": false, "name": "Himachal Pradesh, Uttarakhand & north-west India", "outlook": "A fresh, intense western disturbance is likely to affect the region from 10 Dec, bringing rain and snow to the hills and colder days after."},
+   {"icon": "fog", "alert": false, "name": "Punjab, Haryana & Uttar Pradesh plains", "outlook": "Misty, foggy mornings; little change in temperatures for two days, then a fall of 1-2 °C."}
+  ],
+  "source": "IMD Delhi daily weather report (4 Dec 2026, 20:45 IST); Safdarjung 5 Dec reading via The Patriot; J&K outlook via IBTimes (Met Department Srinagar)",
+  "url": "https://mausam.imd.gov.in/newdelhi/mcdata/delhi_forecast.pdf"
+ },
+ "aqi": {
+  "asOf": "Saturday 5 Dec 2026, CPCB readings reported by ETV Bharat at 11:10 am (Delhi = CPCB city figure 314). The 5 Dec 4 pm bulletin was not available at publishing time.",
+  "cities": [
+   {"name": "Ghaziabad", "aqi": 284, "home": true},
+   {"name": "Delhi", "aqi": 314},
+   {"name": "Noida", "aqi": 289}
+  ],
+  "note": "Delhi stayed 'very poor' (314) for the third day in a row; DTU touched 'severe' (407). Ghaziabad (284) and Noida (289) were 'poor', but Loni (362) and Dasna (341) in Ghaziabad were 'very poor'. Greater Noida was 249. Gurugram and Faridabad figures for 5 Dec could not be found, so they are left out today. Delhi's early warning system expects slight improvement from Monday. GRAP Stages I and II remain in force across Delhi-NCR.",
+  "source": "ETV Bharat (CPCB data), 5 Dec 2026",
+  "url": "https://www.etvbharat.com/en/bharat/delhi-ncr-air-pollution-remains-high-aqi-crosses-400-at-dtu-despite-grap-restrictions-enn26120501063"
+ }
+}
