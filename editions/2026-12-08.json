@@ -1,0 +1,481 @@
+{
+ "date": "2026-12-08",
+ "title": "Gukesh beats Sindarov in Game 11 to cut the lead to 6-5; the second India Biennale opens at Purana Qila; Adama Barrow re-elected Gambia's President for a third term",
+ "updatedAt": "2026-12-08T06:00:00+05:30",
+ "morning": {
+  "greeting": "Good morning!",
+  "line": "It's Tuesday, 8 December, SAARC Charter Day. Delhi-NCR wakes up to mist and moderate fog (about 10 °C); the air is 'poor', a little better than last week, but still keep outdoor play short.",
+  "thought": "A comeback starts with the very next move, not the last mistake. If yesterday went badly, make today's first step a good one.",
+  "day": {
+   "name": "SAARC Charter Day (8 December)",
+   "about": "On 8 December 1985, leaders of seven South Asian countries signed the SAARC Charter in Dhaka to set up the South Asian Association for Regional Cooperation. It now has eight members: Afghanistan (joined 2007), Bangladesh, Bhutan, India, the Maldives, Nepal, Pakistan and Sri Lanka. Its secretariat is in Kathmandu, Nepal."
+  },
+  "word": {
+   "word": "Biennial",
+   "meaning": "(adjective) happening once every two years.",
+   "example": "The India Biennale is a biennial art festival, so the next one will be held two years later."
+  },
+  "task": "Draw the map of South Asia and mark the eight SAARC countries with their capitals. Share it with your class in the assembly."
+ },
+ "headlines": [
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "Geneva · Switzerland",
+   "title": "World Chess Championship: Gukesh beats Sindarov with Black in Game 11 to cut the lead to 6-5.",
+   "summary": "India's D. Gukesh struck back on 7 December, winning Game 11 with the black pieces. Uzbekistan's Javokhir Sindarov gave up a pawn in the middlegame, and Gukesh kept his nerve and converted his advantage in a rook endgame. It was Sindarov's first loss of the match. Sindarov now leads 6-5 with three games left, and Gukesh has the white pieces in two of them. Game 12 is on 8 December at 7:30 pm IST; a player needs 7.5 points to win.",
+   "gk": "The match is being played at the Fondation Martin Bodmer in Cologny, near Geneva. If the score is 7-7 after 14 games, tiebreaks are played on 12 December. FIDE, the world chess body, was founded in 1924.",
+   "source": "ChessBase India, 7 Dec 2026",
+   "url": "https://chessbase.in/news/world-championship-2026-game-11-report"
+  },
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "New Delhi · India",
+   "title": "The second India Biennale of art, architecture and design opens at Purana Qila.",
+   "summary": "The second India Art, Architecture and Design Biennale (IAADB), organised by the Ministry of Culture, has the theme 'Tat Tvam Asi' ('You Are That'). It runs for 108 days, till 21 March 2027, across more than 20 venues, with Prime Minister Narendra Modi scheduled to inaugurate it at Purana Qila on 7 December. It includes a Student Biennale of 108 young artists chosen from over 850 entries. The Archaeological Survey of India has also opened 'Pratyagam', a gallery at Purana Qila for antiquities brought back to India.",
+   "gk": "A 'biennale' is an art event held every two years. Purana Qila (Old Fort) in Delhi was built in the 16th century, under Sher Shah Suri and Humayun. The ASI was founded in 1861.",
+   "source": "AffairsCloud & CrackTarget, 7 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-6-7-december-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "Guwahati · Assam",
+   "title": "Guwahati becomes the fourth airport in India's 'hub and spoke' international flight plan.",
+   "summary": "Civil Aviation Minister K. Ram Mohan Naidu and Assam Chief Minister Himanta Biswa Sarma launched the service on 6 December. Passengers from Guwahati finish check-in and immigration at Guwahati itself and then change to international flights at Delhi without going through the process again. Air India's flight from Guwahati connects to 14 international destinations. Varanasi, Amritsar and Ahmedabad joined the plan earlier in 2026, and about 26,000 passengers have used it so far.",
+   "gk": "In aviation, a 'hub' is a big airport where many routes meet, and 'spokes' are smaller airports that feed passengers into it. Guwahati's airport is named after Lokpriya Gopinath Bordoloi, Assam's first Chief Minister.",
+   "source": "CrackTarget, 7 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-7-december-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "Science/Environment",
+   "place": "Geneva · Global",
+   "title": "UN report: 15.6 million tonnes of battery waste in 2024, and 6.7 million tonnes went untracked.",
+   "summary": "The first 'Global Batteries Monitor 2026' by UNITAR, a UN training and research body, covers 193 countries. It says the world produced 15.6 million tonnes of battery waste in 2024. About 8.9 million tonnes (57%) was handled in safe, approved facilities, but 6.7 million tonnes could not be accounted for. Old batteries contain harmful metals such as lead, cadmium and mercury. The battery market is expected to grow from 25.8 million tonnes in 2024 to 38 million tonnes by 2030.",
+   "gk": "E-waste and old batteries should go to authorised recyclers, not household bins. India's Battery Waste Management Rules came in 2022 and make producers responsible for collecting used batteries.",
+   "source": "AffairsCloud, 7 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-6-7-december-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "Science/Environment",
+   "place": "Mumbai · India",
+   "title": "Seven new crop varieties developed by BARC are notified, taking its total to 79.",
+   "summary": "The Government of India has notified seven crop varieties developed by the Bhabha Atomic Research Centre (BARC) with farm universities. They include mungbean (moong) varieties that resist yellow mosaic virus, an iron- and zinc-rich wheat called CGT Kumud, a high-oil sesame variety and new rice and sorghum varieties. BARC creates such varieties using radiation-based 'mutation breeding'.",
+   "gk": "BARC, in Trombay, Mumbai, works under the Department of Atomic Energy and is named after Dr Homi J. Bhabha, father of India's nuclear programme. 'Biofortified' crops are bred to have more nutrients such as iron and zinc.",
+   "source": "AffairsCloud, 7 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-6-7-december-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "Banjul · The Gambia",
+   "title": "Adama Barrow re-elected President of The Gambia for a third term.",
+   "summary": "The Gambia's Independent Electoral Commission declared on 6 December that President Adama Barrow won about 39% of the vote, ahead of Ousainou Darboe of the United Democratic Party with about 34%. About 1.15 million people were registered to vote. Barrow first took office in 2017 after defeating long-time ruler Yahya Jammeh. Gambians vote in a special way: they drop a marble into a drum marked with their candidate's picture.",
+   "gk": "The Gambia is mainland Africa's smallest country, almost surrounded by Senegal and named after the Gambia River. Its capital is Banjul.",
+   "source": "Al Jazeera (AP), 6 Dec 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
+  },
+  {
+   "aud": "adults",
+   "cat": "Economy",
+   "place": "Paris · India",
+   "title": "OECD raises India's FY27 growth forecast to 7.5% from 7.1%.",
+   "summary": "In its December 2026 Economic Outlook, the OECD raised India's growth forecast for FY27 to 7.5% and for FY28 by 40 bps to 6.9%, with 7% expected in FY29. India grew 7.9% in Q2 FY27 (July-September) after 7.8% in Q1. The OECD sees the Centre's fiscal deficit at 4.7% of GDP in FY27 and the current account deficit at 0.9% of GDP. It projects world growth of 3.2% in 2026 and 3.3% in 2027.",
+   "gk": "The OECD (Organisation for Economic Co-operation and Development) was set up in 1961 and is headquartered in Paris; India is not a member but a 'key partner'.",
+   "source": "AffairsCloud, 7 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-6-7-december-2026/",
+   "exam": "OECD Dec 2026 Outlook: India FY27 7.5% (from 7.1%), FY28 6.9%, FY29 7%; Q2 FY27 GDP 7.9%; world 3.2% (2026), 3.3% (2027). OECD HQ Paris, est. 1961."
+  },
+  {
+   "aud": "adults",
+   "cat": "Schemes",
+   "place": "New Delhi · India",
+   "title": "Ayushman Bharat PM-JAY crosses 50 crore Ayushman Cards.",
+   "summary": "The Union Health Ministry said on 6 December that more than 50 crore Ayushman Cards have been made under Ayushman Bharat Pradhan Mantri Jan Arogya Yojana. The scheme gives health cover of up to ₹5 lakh per family per year for secondary and tertiary hospital care, with more than 1,900 treatment packages. It was extended to ASHA and Anganwadi workers in 2024 and to all senior citizens aged 70 and above through Ayushman Vay Vandana in October 2024.",
+   "gk": "AB PM-JAY was launched on 23 September 2018 at Ranchi and is run by the National Health Authority (NHA). Beneficiaries were first identified using SECC 2011 data.",
+   "source": "CrackTarget, 7 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-7-december-2026/",
+   "exam": "AB PM-JAY: 50 crore Ayushman Cards (6 Dec 2026); ₹5 lakh/family/year; implemented by NHA; launched 23 Sep 2018; Vay Vandana for 70+ (Oct 2024)."
+  },
+  {
+   "aud": "adults",
+   "cat": "Markets",
+   "place": "Mumbai · India",
+   "title": "FPIs invest ₹12,733 crore in Indian shares in the first four days of December.",
+   "summary": "Foreign portfolio investors (FPIs) made net investments of ₹12,733 crore in Indian equities from 1 to 4 December 2026, according to depository data. This follows a record ₹1.56 lakh crore inflow in November, after net outflows of ₹35,861 crore in September and ₹34,843 crore in October. Net FPI outflows for 2026 so far have narrowed to about ₹1.26 lakh crore.",
+   "gk": "FPIs buy shares and bonds without taking control of a company, unlike FDI. India's FPIs are regulated by SEBI under the SEBI (FPI) Regulations, 2019. CDSL and NSDL are India's two depositories.",
+   "source": "CrackTarget, 7 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-7-december-2026/",
+   "exam": "FPI net inflow 1-4 Dec 2026: ₹12,733 cr; Nov 2026 record ₹1.56 lakh cr; 2026 net outflow ~₹1.26 lakh cr. FPI regulator: SEBI."
+  },
+  {
+   "aud": "adults",
+   "cat": "International",
+   "place": "New Delhi · India",
+   "title": "India and Angola sign 4 MoUs and 3 agreements at the 2nd Joint Commission Meeting.",
+   "summary": "External Affairs Minister Dr S. Jaishankar and Angola's Minister of External Relations Tete António co-chaired the second India-Angola Joint Commission Meeting in New Delhi on 4 December. The agreements include an Air Services Agreement and two broadcasting pacts between Prasar Bharati and Angola's radio (RNA) and television (TPA). The four MoUs cover urban development, higher education and science, technical and vocational training, and tourism.",
+   "gk": "Angola is in south-west Africa; its capital is Luanda and its currency is the kwanza. It is a major oil producer and a supplier of crude oil to India.",
+   "source": "AffairsCloud, 7 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-6-7-december-2026/",
+   "exam": "India-Angola 2nd JCM (New Delhi, 4 Dec 2026): co-chairs S. Jaishankar & Tete António; 4 MoUs + 3 agreements (incl. Air Services Agreement). Angola capital Luanda, currency kwanza."
+  },
+  {
+   "aud": "adults",
+   "cat": "Skills",
+   "place": "New Delhi · India",
+   "title": "Skill Instructor Registry launched on the Skill India Digital Hub.",
+   "summary": "Jayant Chaudhary, Minister of State (Independent Charge) for Skill Development and Entrepreneurship, launched the Skill Instructor Registry (SIR) at Kaushal Bhawan, New Delhi, on 4 December. It gives every trainer a unique digital ID and a searchable profile, brings in data from the Directorate General of Training (DGT), lets outside professionals register as trainers and helps plan Training of Trainers programmes.",
+   "gk": "The Ministry of Skill Development and Entrepreneurship (MSDE) was created in 2014. The Skill India Mission was launched on 15 July 2015, which is also World Youth Skills Day.",
+   "source": "AffairsCloud, 7 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-6-7-december-2026/",
+   "exam": "Skill Instructor Registry (SIR): launched 4 Dec 2026 by Jayant Chaudhary (MoS-IC, MSDE) at Kaushal Bhawan; on Skill India Digital Hub (SIDH); unique digital IDs for trainers."
+  },
+  {
+   "aud": "adults",
+   "cat": "Governance",
+   "place": "New Delhi · India",
+   "title": "Panchayati Raj Ministry launches Panchayat Advancement Index 3.0 for FY26.",
+   "summary": "The Ministry of Panchayati Raj launched PAI 3.0 for 2025-26 at a two-day national workshop in New Delhi attended by more than 370 officials. It also launched a revamped PAI portal in 22 languages, a standard operating procedure, a Metadata Book on the Local Indicators Framework and a handbook called 'How to Know Your PAI Scores'.",
+   "gk": "The PAI (earlier called the Panchayat Development Index) scores gram panchayats on nine themes of Localised SDGs. Panchayati Raj got constitutional status through the 73rd Amendment (1992); National Panchayati Raj Day is 24 April.",
+   "source": "AffairsCloud, 7 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-6-7-december-2026/",
+   "exam": "PAI 3.0 (FY26) launched by MoPR; portal in 22 languages; based on 9 LSDG themes; first PAI baseline report (FY23) released April 2025. 73rd Amendment, 1992."
+  }
+ ],
+ "quiz": [
+  {
+   "headline": 1,
+   "q": "In Game 11, which colour pieces did Gukesh play with when he beat Sindarov?",
+   "options": [
+    "White",
+    "Black",
+    "He did not play",
+    "Both, in a rapid game"
+   ],
+   "answer": 1,
+   "explain": "Gukesh won Game 11 with the black pieces, cutting Sindarov's lead to 6-5."
+  },
+  {
+   "headline": 2,
+   "q": "What is the theme of the second India Biennale?",
+   "options": [
+    "Vasudhaiva Kutumbakam",
+    "Satyameva Jayate",
+    "Tat Tvam Asi",
+    "Sarve Bhavantu Sukhinah"
+   ],
+   "answer": 2,
+   "explain": "The theme is 'Tat Tvam Asi', meaning 'You Are That'."
+  },
+  {
+   "headline": 3,
+   "q": "Guwahati is the which-numbered airport to join the hub-and-spoke international flight plan?",
+   "options": [
+    "Fourth",
+    "First",
+    "Second",
+    "Tenth"
+   ],
+   "answer": 0,
+   "explain": "After Varanasi, Amritsar and Ahmedabad, Guwahati is the fourth."
+  },
+  {
+   "headline": 4,
+   "q": "How much battery waste did the world produce in 2024, according to UNITAR?",
+   "options": [
+    "6.7 million tonnes",
+    "25.8 million tonnes",
+    "38 million tonnes",
+    "15.6 million tonnes"
+   ],
+   "answer": 3,
+   "explain": "15.6 million tonnes, of which 6.7 million tonnes was unaccounted for."
+  },
+  {
+   "headline": 5,
+   "q": "BARC works under which department?",
+   "options": [
+    "Department of Space",
+    "Department of Atomic Energy",
+    "Department of Biotechnology",
+    "Department of Agriculture"
+   ],
+   "answer": 1,
+   "explain": "BARC is under the Department of Atomic Energy."
+  },
+  {
+   "headline": 6,
+   "q": "How do voters in The Gambia cast their vote?",
+   "options": [
+    "By show of hands",
+    "By dropping a marble into a drum",
+    "By SMS",
+    "By paper ballot only"
+   ],
+   "answer": 1,
+   "explain": "Voters drop a marble into a drum marked with the candidate's picture."
+  },
+  {
+   "headline": 7,
+   "q": "What is the OECD's new FY27 growth forecast for India?",
+   "options": [
+    "7.1%",
+    "6.9%",
+    "7.9%",
+    "7.5%"
+   ],
+   "answer": 3,
+   "explain": "The OECD raised it to 7.5% from 7.1%."
+  },
+  {
+   "headline": 8,
+   "q": "AB PM-JAY gives health cover of up to how much per family per year?",
+   "options": [
+    "₹5 lakh",
+    "₹1 lakh",
+    "₹10 lakh",
+    "₹2.5 lakh"
+   ],
+   "answer": 0,
+   "explain": "Cover is up to ₹5 lakh per family per year."
+  },
+  {
+   "headline": 9,
+   "q": "How much did FPIs invest in Indian equities in November 2026 (a record)?",
+   "options": [
+    "₹12,733 crore",
+    "₹34,843 crore",
+    "₹1.56 lakh crore",
+    "₹1.26 lakh crore"
+   ],
+   "answer": 2,
+   "explain": "November saw a record ₹1.56 lakh crore net inflow."
+  },
+  {
+   "headline": 10,
+   "q": "What is the capital of Angola?",
+   "options": [
+    "Lusaka",
+    "Luanda",
+    "Kinshasa",
+    "Maputo"
+   ],
+   "answer": 1,
+   "explain": "Luanda is Angola's capital."
+  },
+  {
+   "headline": 11,
+   "q": "On which platform is the Skill Instructor Registry hosted?",
+   "options": [
+    "DIKSHA",
+    "Skill India Digital Hub",
+    "iGOT Karmayogi",
+    "SWAYAM"
+   ],
+   "answer": 1,
+   "explain": "SIR is hosted on the Skill India Digital Hub (SIDH)."
+  },
+  {
+   "headline": 12,
+   "q": "In how many languages is the revamped PAI portal available?",
+   "options": [
+    "12",
+    "18",
+    "22",
+    "28"
+   ],
+   "answer": 2,
+   "explain": "The new portal supports 22 languages."
+  }
+ ],
+ "ai": [
+  {
+   "aud": "students",
+   "place": "New Delhi · India",
+   "title": "Education Ministry's free 'Exam Prep Karo' portal comes with an AI study helper, 'Ask PrepMitra'.",
+   "summary": "The Ministry of Education announced the free 'Exam Prep Karo' portal on 4 December. Class 9-10 students can take an NCERT aptitude test to help choose subjects, and Class 11-12 students get a JEE Main crash course made with IIT Kanpur. 'Ask PrepMitra', an AI study assistant, answers students' doubts, even from a photo of a question. Mock tests for JEE Main, NEET and UGC-NET come with performance analysis.",
+   "gk": "JEE Main and NEET are conducted by the National Testing Agency (NTA), set up in 2017. IIT Kanpur was founded in 1959.",
+   "source": "AffairsCloud, 7 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-6-7-december-2026/",
+   "quiz": {
+    "q": "What is the name of the AI study assistant on the 'Exam Prep Karo' portal?",
+    "options": [
+     "Ask PrepMitra",
+     "Ask Disha",
+     "Bharat GPT",
+     "Shiksha Bot"
+    ],
+    "answer": 0,
+    "explain": "The AI assistant is called 'Ask PrepMitra'."
+   }
+  },
+  {
+   "aud": "students",
+   "place": "Nieuwegein · Netherlands",
+   "title": "The Netherlands will make national rules for AI in classrooms instead of banning it.",
+   "summary": "Dutch Education State Secretary Judith Tielen said on 7 December that the Netherlands will agree national rules on AI use in schools next year, rather than ban it, even though a majority in Parliament voted in October for a ban on generative AI in primary schools. Schools, teachers' bodies and the government agree that AI must never take over students' own thinking and learning. Students will learn about AI in a safe setting, teachers will get more AI training, and schools should meet national standards by 2030.",
+   "gk": "The capital of the Netherlands is Amsterdam, but the government sits in The Hague. Generative AI tools create new text, pictures or sound.",
+   "source": "NL Times, 7 Dec 2026",
+   "url": "https://nltimes.nl/2026/12/07/netherlands-plans-national-ai-guidelines-classrooms-instead-ban",
+   "quiz": {
+    "q": "By which year should Dutch schools meet the new national AI standards?",
+    "options": [
+     "2027",
+     "2028",
+     "2030",
+     "2035"
+    ],
+    "answer": 2,
+    "explain": "Schools should meet the national standards by 2030."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "Tirupati · Andhra Pradesh",
+   "title": "PM flags AI voice and face cloning as a cybercrime threat at the DGsP/IGsP Conference.",
+   "summary": "At the 61st All-India Conference of Directors General and Inspectors General of Police, held at IISER Tirupati from 4 to 6 December, Prime Minister Narendra Modi asked police forces to prepare 10-year policing roadmaps. He flagged AI-enabled cloning of voices and faces (deepfakes) as a growing cybercrime concern that policing must prepare for.",
+   "gk": "The annual DGsP/IGsP Conference is organised by the Intelligence Bureau (IB). Deepfakes are fake videos, photos or audio made with AI to look real. Cyber fraud can be reported on helpline 1930 or cybercrime.gov.in.",
+   "source": "CrackTarget, 7 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-7-december-2026/",
+   "exam": "61st DGsP/IGsP Conference: IISER Tirupati, 4-6 Dec 2026; PM called for 10-year policing roadmaps; flagged AI voice/face cloning. Organised by IB. Cyber helpline 1930.",
+   "quiz": {
+    "q": "Where was the 61st DGsP/IGsP Conference held?",
+    "options": [
+     "IIT Madras",
+     "IISER Pune",
+     "IIM Ahmedabad",
+     "IISER Tirupati"
+    ],
+    "answer": 3,
+    "explain": "It was held at IISER Tirupati, 4-6 December 2026."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "Marshall, Texas · USA",
+   "title": "US parents sue Google to remove Gemini AI from its school products.",
+   "summary": "Parents from eight US states have filed a class-action case in federal court in Marshall, Texas, asking for an order to remove Google's Gemini AI from its education products; they are not seeking money. The case says over 150 million students worldwide use Google products in school and Chromebooks are in about 80% of US classrooms. New York and Los Angeles announced one-year pauses on student use of generative AI in September, and Chicago blocks such tools on student accounts. Google says its tools are designed to support classroom learning and it will review the claims.",
+   "gk": "A class action is a lawsuit filed by a few people on behalf of a larger group with the same complaint. Gemini is Google's family of AI models.",
+   "source": "CBS News Chicago (AP), 2 Dec 2026",
+   "url": "https://www.cbsnews.com/chicago/news/google-lawsuit-parents-ai-in-schools/",
+   "exam": "Parents from 8 US states sue Google (Marshall, Texas) to remove Gemini from education products; 150 mn+ students use Google products; Chromebooks ~80% of US classrooms.",
+   "quiz": {
+    "q": "Which Google AI do the parents want removed from school products?",
+    "options": [
+     "Bard",
+     "Gemini",
+     "Copilot",
+     "Siri"
+    ],
+    "answer": 1,
+    "explain": "The lawsuit targets Google's Gemini AI."
+   }
+  }
+ ],
+ "weather": {
+  "city": "Delhi-NCR",
+  "days": [
+   {
+    "date": "2026-12-08",
+    "condition": "Mist and shallow fog, moderate fog at a few places in the morning; then partly cloudy",
+    "max": 23,
+    "min": 10
+   },
+   {
+    "date": "2026-12-09",
+    "condition": "Foggy morning, then mainly clear; nights slightly warmer",
+    "max": 23,
+    "min": 11
+   },
+   {
+    "date": "2026-12-10",
+    "condition": "Partly cloudy; a fresh western disturbance reaches the hills",
+    "max": 23,
+    "min": 12
+   },
+   {
+    "date": "2026-12-11",
+    "condition": "Partly cloudy with morning fog",
+    "max": 23,
+    "min": 12
+   },
+   {
+    "date": "2026-12-12",
+    "condition": "Partly cloudy; another western disturbance likely",
+    "max": 23,
+    "min": 12
+   }
+  ],
+  "facts": [
+   {
+    "label": "Sunrise",
+    "value": "about 07:02"
+   },
+   {
+    "label": "Sunset",
+    "value": "about 17:24"
+   },
+   {
+    "label": "Yesterday (7 Dec) min",
+    "value": "12.3 °C (2.7 °C above normal); Palam 9.7 °C"
+   },
+   {
+    "label": "Yesterday (7 Dec) max",
+    "value": "about 23 °C (IMD forecast; observed figure not yet available)"
+   }
+  ],
+  "note": "Foggy mornings continue and no rain is expected in Delhi this week. IMD gives a range for 8 December (max 22-24 °C, min 9-11 °C), so mid-points are shown. Figures for 9-12 December are estimates: IMD says minimum temperatures in north-west India fall till 8 December and then rise by 2-3 °C on 9-10 December, and a fresh western disturbance brings rain and snow to the Himalayas from 10 December.",
+  "regions": [
+   {
+    "icon": "smog",
+    "alert": true,
+    "name": "Delhi-NCR",
+    "outlook": "Air 'poor' on Monday (AQI 258-277), better than the weekend's 'very poor', but Siri Fort and a few other stations stay 'very poor'. GRAP Stage II in force."
+   },
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Punjab, Haryana, Rajasthan & Uttar Pradesh",
+    "outlook": "Dense fog at night and early morning may cut visibility and slow trains and road travel, including Meerut, Agra, Kanpur, Prayagraj and Gorakhpur."
+   },
+   {
+    "icon": "snow",
+    "alert": true,
+    "name": "Jammu-Kashmir, Himachal Pradesh & Uttarakhand",
+    "outlook": "Fresh snow and rain from 10 December as a western disturbance arrives; heavy rain and thunderstorms possible in parts of Uttarakhand, snow above 2,800 m."
+   },
+   {
+    "icon": "rain",
+    "alert": true,
+    "name": "South-west Bay of Bengal",
+    "outlook": "A depression near Sri Lanka's south-east coast may strengthen; strong winds of 40-50 km/h (gusts 60 km/h) at sea, so fishermen are advised not to venture out."
+   }
+  ],
+  "source": "IMD forecasts via Down To Earth (7 Dec 2026), Asianet Newsable (6 Dec 2026) and PTI (ThePrint, 7 Dec 2026)",
+  "url": "https://www.downtoearth.org.in/climate-change/daily-weather-tracker-fresh-snowfall-forecast-in-himalayas-from-december-10-depression-forms-over-bay-of-bengal"
+ },
+ "aqi": {
+  "asOf": "Delhi: CPCB average on Monday morning, 7 Dec 2026 (258, via PTI; 277 at 7 am). Ghaziabad and Noida: latest daily figures found, for Saturday 5 Dec 2026. The 7 Dec 4 pm bulletin figures were not available at publishing time.",
+  "cities": [
+   {
+    "name": "Ghaziabad",
+    "aqi": 298,
+    "home": true
+   },
+   {
+    "name": "Delhi",
+    "aqi": 258
+   },
+   {
+    "name": "Noida",
+    "aqi": 286
+   }
+  ],
+  "note": "Delhi improved from 'very poor' to 'poor' on Monday morning (258), though seven stations were still 'very poor', with Siri Fort the worst at 372. Ghaziabad's latest available figure (5 Dec) was 298, at the top of 'poor', with Ved Vihar Loni at 384; Noida was 286 and Greater Noida 239. Gurugram and Faridabad figures could not be found, so they are left out today. GRAP Stage II remains in force across Delhi-NCR.",
+  "source": "ThePrint (PTI, CPCB data), 7 Dec 2026; Open Magazine, 7 Dec 2026; The Reader (Times of India), 6 Dec 2026",
+  "url": "https://theprint.in/india/air-quality-poor-in-city-8/3119479/"
+ }
+}
