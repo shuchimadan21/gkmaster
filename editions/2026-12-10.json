@@ -1,0 +1,491 @@
+{
+ "date": "2026-12-10",
+ "title": "Sindarov beats Gukesh in Game 12 to lead 7-5; Delhi breathes its cleanest December air in 11 years; PM Modi begins a four-nation visit, the first by an Indian PM to the Czech Republic",
+ "updatedAt": "2026-12-10T06:00:00+05:30",
+ "morning": {
+  "greeting": "Good morning!",
+  "line": "It's Wednesday, 10 December, Human Rights Day. Delhi-NCR has a foggy start (about 11 °C) and the air is 'moderate' after a very clean Monday, so enjoy it, but it may turn 'poor' again soon.",
+  "thought": "Rights and duties are two sides of one coin. When you stand up for someone else's dignity, you protect your own.",
+  "day": {
+   "name": "Human Rights Day (10 December)",
+   "about": "On 10 December 1948, the UN General Assembly, meeting in Paris, adopted the Universal Declaration of Human Rights (UDHR). It says all human beings are born free and equal in dignity and rights. In India, the National Human Rights Commission (NHRC) was set up on 12 October 1993 under the Protection of Human Rights Act, 1993."
+  },
+  "word": {
+   "word": "Moratorium",
+   "meaning": "(noun) a temporary stop or pause on an activity until rules or conditions are made clear.",
+   "example": "A teachers' union in the US has asked for a one-year moratorium on AI apps for students."
+  },
+  "task": "Write three fundamental rights from the Indian Constitution and, next to each, one fundamental duty that goes with it. Share the best pairs in the assembly."
+ },
+ "headlines": [
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "Geneva · Switzerland",
+   "title": "World Chess Championship: Sindarov beats Gukesh with a queen sacrifice in Game 12 to lead 7-5.",
+   "summary": "On 8 December, his 21st birthday, Uzbekistan's Javokhir Sindarov won Game 12 with the black pieces against India's D. Gukesh. The game began with the Petroff Defence, and Sindarov finished it with a stunning queen sacrifice; facing mate, Gukesh resigned. Sindarov now leads 7-5 with two games left and needs only half a point (a draw) to become World Champion. Gukesh must win both Game 13 (today, 10 December, 7:30 pm IST) and Game 14 (11 December) to force tiebreaks on 12 December.",
+   "gk": "The first player to reach 7.5 points out of 14 wins the title. The match has a prize fund of US $2.5 million. FIDE, the world chess body, was founded in 1924.",
+   "source": "ChessBase India, 8 Dec 2026",
+   "url": "https://chessbase.in/news/world-championship-2026-game-12-report"
+  },
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "New Delhi · India",
+   "title": "PM Modi begins a four-nation visit; it is the first ever visit by an Indian Prime Minister to the Czech Republic.",
+   "summary": "The Ministry of External Affairs announced on 8 December that Prime Minister Narendra Modi will visit the Czech Republic, Canada, the USA and Belgium from 10 to 17 December 2026. He will be in Prague on 10-11 December, where he is to meet President Petr Pavel and Prime Minister Andrej Babis. The two countries are working on an India-Czech Strategic Partnership on Innovation.",
+   "gk": "The Czech Republic is in central Europe; its capital is Prague and its currency is the Czech koruna. It was part of Czechoslovakia until 1993. Brussels, Belgium's capital, is the headquarters of the European Union.",
+   "source": "CrackTarget & NaukriWire, 9 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-9-december-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "New Delhi · India",
+   "title": "Wing Commander Khushboo Gupta becomes the first woman to command an IAF operational flying unit.",
+   "summary": "Wing Commander Khushboo Gupta will command a frontline helicopter unit of the Indian Air Force, the first time a woman has led an operational flying unit. She has flown more than 4,200 hours and was commissioned into the IAF in June 2007.",
+   "gk": "The Indian Air Force was set up on 8 October 1932, which is why Air Force Day is celebrated on 8 October. Its motto, 'Nabha Sparsham Deeptam' ('Touch the sky with glory'), comes from the Bhagavad Gita.",
+   "source": "NaukriWire, 9 Dec 2026",
+   "url": "https://naukriwire.in/9-december-2026-current-affairs/"
+  },
+  {
+   "aud": "students",
+   "cat": "Science/Environment",
+   "place": "New Delhi · India",
+   "title": "Delhi breathes its cleanest December air in 11 years, with an AQI of 130 on 8 December.",
+   "summary": "Delhi's 24-hour average Air Quality Index fell to 130 ('moderate') on Tuesday, 8 December, the lowest December reading in at least 11 years; the earlier record was 139 on 28 December 2024. Strong winds helped blow pollutants away: the AQI was 344 ('very poor') on 6 December and 194 on 7 December. On 9 December it was 163. Forecasters warn that slower winds may push the air back to 'poor' over the next few days.",
+   "gk": "AQI bands in India: 0-50 good, 51-100 satisfactory, 101-200 moderate, 201-300 poor, 301-400 very poor, 401-500 severe. PM2.5 means tiny particles smaller than 2.5 micrometres; India's 24-hour safe limit is 60 µg/m³.",
+   "source": "ETV Bharat & NewsDrum (PTI), 8-9 Dec 2026",
+   "url": "https://www.etvbharat.com/en/bharat/delhi-records-cleanest-december-air-in-11-years-experts-explain-what-led-to-improvement-what-lies-ahead-enn26120903419"
+  },
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "Abu Dhabi · UAE",
+   "title": "UN Water Conference 2026 meets in Abu Dhabi; Jal Shakti Minister C.R. Paatil leads India's team.",
+   "summary": "The UN Water Conference 2026 is being held in Abu Dhabi from 8 to 10 December, co-hosted by the United Arab Emirates and Senegal. Union Jal Shakti Minister C.R. Paatil leads the Indian delegation and spoke about India's water programmes such as Namami Gange, the Jal Jeevan Mission (tap water for every rural home) and Jal Sanchay Jan Bhagidari (rainwater harvesting with people's participation).",
+   "gk": "Abu Dhabi is the capital of the UAE; Dakar is the capital of Senegal. World Water Day is observed every year on 22 March.",
+   "source": "CrackTarget, 9 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-9-december-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "New Delhi · India",
+   "title": "Dr R.P. Singh elected President of Hockey India for 2026-2030.",
+   "summary": "Dr R.P. Singh won the Hockey India presidential election by 48 votes to 2, defeating Hitesh Sindwani. He succeeds Dilip Tirkey, the former India captain. Bhola Nath Singh was re-elected unopposed as Secretary General.",
+   "gk": "Hockey is often called India's national game. India has won eight Olympic gold medals in men's hockey, the most by any country. Hockey India was formed in 2009.",
+   "source": "NaukriWire, 9 Dec 2026",
+   "url": "https://naukriwire.in/9-december-2026-current-affairs/"
+  },
+  {
+   "aud": "adults",
+   "cat": "Economy",
+   "place": "New Delhi · India",
+   "title": "S&P Global Ratings raises India's FY28 growth forecast to 7.2%.",
+   "summary": "S&P Global Ratings raised its forecast for India's GDP growth in FY28 to 7.2% from 7%, and kept its FY27 forecast at 7%. India's economy grew 7.9% in the July-September 2026 quarter. The RBI's own projection for FY27 growth is 7.5%.",
+   "gk": "S&P Global is headquartered in New York. Along with Moody's and Fitch, it is one of the 'Big Three' global credit rating agencies.",
+   "source": "NaukriWire, 9 Dec 2026",
+   "url": "https://naukriwire.in/9-december-2026-current-affairs/",
+   "exam": "S&P: India FY28 GDP 7.2% (from 7%), FY27 7% (unchanged); Q2 FY27 (Jul-Sep) growth 7.9%; RBI FY27 projection 7.5%."
+  },
+  {
+   "aud": "adults",
+   "cat": "Banking",
+   "place": "Beijing · India",
+   "title": "AIIB commits $1.25 billion to seven Indian lenders for climate-friendly loans.",
+   "summary": "The Asian Infrastructure Investment Bank (AIIB) will lend $1.25 billion to seven Indian lenders under its India Climate Mitigation On-Lending Program, so they can fund climate-friendly projects. NaBFID gets $300 million; NABARD, IIFCL and Union Bank of India get $200 million each; RBL Bank $150 million; and AU Small Finance Bank and IDFC FIRST Bank $100 million each.",
+   "gk": "The AIIB is headquartered in Beijing and began operations in 2016. China is its largest shareholder and India the second largest. NaBFID (National Bank for Financing Infrastructure and Development) was set up in 2021.",
+   "source": "NaukriWire, 9 Dec 2026",
+   "url": "https://naukriwire.in/9-december-2026-current-affairs/",
+   "exam": "AIIB $1.25 bn, India Climate Mitigation On-Lending Program: NaBFID $300 mn; NABARD, IIFCL, Union Bank $200 mn each; RBL $150 mn; AU SFB, IDFC FIRST $100 mn each. AIIB HQ Beijing."
+  },
+  {
+   "aud": "adults",
+   "cat": "Markets",
+   "place": "Mumbai · Maharashtra",
+   "title": "SEBI and Meta launch a 'Scam Alert' on WhatsApp to warn investors about fraud messages.",
+   "summary": "SEBI Chairman Tuhin Kanta Pandey launched the 'Scam Alert' feature, made with Meta, at SEBI Bhavan in Mumbai. It flags suspicious investment messages that WhatsApp users receive from unknown numbers, to protect people from fake stock tips and trading scams.",
+   "gk": "SEBI (Securities and Exchange Board of India) was set up in 1988 and got statutory powers under the SEBI Act, 1992. Its headquarters is in Mumbai. Cyber fraud can be reported on helpline 1930.",
+   "source": "CrackTarget, 9 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-9-december-2026/",
+   "exam": "SEBI + Meta 'Scam Alert' on WhatsApp, launched by SEBI Chairman Tuhin Kanta Pandey at SEBI Bhavan, Mumbai. SEBI est. 1988; statutory 1992."
+  },
+  {
+   "aud": "adults",
+   "cat": "Skills",
+   "place": "New Delhi · India",
+   "title": "PM-SETU crosses ₹5,400 crore in approved plans to upgrade ITIs.",
+   "summary": "The 7th National Steering Committee of PM-SETU approved eight Strategic Investment Plans worth ₹1,769.18 crore for ITI clusters in Tamil Nadu, Maharashtra, Uttarakhand, West Bengal, Chhattisgarh and Jharkhand. This takes total approved plans under the scheme past ₹5,400 crore. The meeting was chaired by MSDE Secretary Debashree Mukherjee.",
+   "gk": "ITIs (Industrial Training Institutes) give job-oriented vocational training. PM-SETU is run by the Ministry of Skill Development and Entrepreneurship (MSDE) to upgrade government ITIs.",
+   "source": "CrackTarget & ExamAtlas, 9 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-9-december-2026/",
+   "exam": "PM-SETU 7th NSC: 8 SIPs worth ₹1,769.18 cr (TN, Maharashtra, Uttarakhand, WB, Chhattisgarh, Jharkhand); total approved > ₹5,400 cr; MSDE Secretary Debashree Mukherjee."
+  },
+  {
+   "aud": "adults",
+   "cat": "Health",
+   "place": "New Delhi · India",
+   "title": "Health Minister J.P. Nadda launches 'Swasthya Sangam' registry for allied and healthcare professionals.",
+   "summary": "Union Health Minister J.P. Nadda launched the Swasthya Sangam digital registration system at Kartavya Bhavan, New Delhi, on 7 December. It covers 57 allied and healthcare professions in 10 categories and aims to register more than 40 lakh professionals.",
+   "gk": "It works under the National Commission for Allied and Healthcare Professions (NCAHP) Act, 2021. Allied health professionals include lab technicians, physiotherapists, radiographers and optometrists.",
+   "source": "NaukriWire, 9 Dec 2026",
+   "url": "https://naukriwire.in/9-december-2026-current-affairs/",
+   "exam": "Swasthya Sangam: launched 7 Dec 2026 by J.P. Nadda at Kartavya Bhavan; NCAHP Act 2021; 57 professions in 10 categories; target 40 lakh+ professionals."
+  },
+  {
+   "aud": "adults",
+   "cat": "Defence",
+   "place": "Stockholm · India",
+   "title": "SIPRI Top 100 arms companies: HAL ranks 48th, BEL 62nd and MDL 96th.",
+   "summary": "In the SIPRI Top 100 list of arms-producing companies for 2025, Hindustan Aeronautics Limited (HAL) is 48th with arms revenue of $4.01 billion, Bharat Electronics Limited (BEL) is 62nd with $2.7 billion (up 11%) and Mazagon Dock Shipbuilders (MDL) is 96th. Their combined arms revenue was about $8 billion, up 7.7%. The total for all top 100 companies was $766 billion.",
+   "gk": "SIPRI (Stockholm International Peace Research Institute) was set up in 1966 in Sweden. HAL is headquartered in Bengaluru, BEL in Bengaluru and MDL in Mumbai.",
+   "source": "NaukriWire, 9 Dec 2026",
+   "url": "https://naukriwire.in/9-december-2026-current-affairs/",
+   "exam": "SIPRI Top 100 (2025): HAL 48th ($4.01 bn), BEL 62nd ($2.7 bn, +11%), MDL 96th; Indian total ~$8 bn (+7.7%); global $766 bn. SIPRI est. 1966, Stockholm."
+  }
+ ],
+ "quiz": [
+  {
+   "headline": 1,
+   "q": "How did Sindarov win Game 12 against Gukesh?",
+   "options": [
+    "By a queen sacrifice",
+    "On time",
+    "Gukesh fell ill",
+    "By a stalemate"
+   ],
+   "answer": 0,
+   "explain": "Sindarov finished the game with a queen sacrifice; Gukesh resigned."
+  },
+  {
+   "headline": 2,
+   "q": "Which country is PM Modi visiting for the first time ever by an Indian Prime Minister?",
+   "options": [
+    "Canada",
+    "Belgium",
+    "Czech Republic",
+    "USA"
+   ],
+   "answer": 2,
+   "explain": "His Prague visit on 10-11 December is the first by an Indian PM to the Czech Republic."
+  },
+  {
+   "headline": 3,
+   "q": "Wing Commander Khushboo Gupta will command which kind of IAF unit?",
+   "options": [
+    "A fighter jet squadron",
+    "A frontline helicopter unit",
+    "A transport aircraft unit",
+    "A missile unit"
+   ],
+   "answer": 1,
+   "explain": "She will command a frontline helicopter unit."
+  },
+  {
+   "headline": 4,
+   "q": "What was Delhi's average AQI on 8 December, its cleanest December day in 11 years?",
+   "options": [
+    "344",
+    "194",
+    "163",
+    "130"
+   ],
+   "answer": 3,
+   "explain": "It was 130, in the 'moderate' band."
+  },
+  {
+   "headline": 5,
+   "q": "Which two countries are co-hosting the UN Water Conference 2026?",
+   "options": [
+    "UAE and Senegal",
+    "India and UAE",
+    "Egypt and Kenya",
+    "Saudi Arabia and Senegal"
+   ],
+   "answer": 0,
+   "explain": "The UAE and Senegal are the co-hosts."
+  },
+  {
+   "headline": 6,
+   "q": "Whom did Dr R.P. Singh succeed as Hockey India President?",
+   "options": [
+    "Bhola Nath Singh",
+    "Hitesh Sindwani",
+    "Dilip Tirkey",
+    "Narinder Batra"
+   ],
+   "answer": 2,
+   "explain": "He succeeds former India captain Dilip Tirkey."
+  },
+  {
+   "headline": 7,
+   "q": "What is S&P's new FY28 growth forecast for India?",
+   "options": [
+    "7%",
+    "7.2%",
+    "7.5%",
+    "7.9%"
+   ],
+   "answer": 1,
+   "explain": "S&P raised its FY28 forecast to 7.2% from 7%."
+  },
+  {
+   "headline": 8,
+   "q": "Where is the AIIB headquartered?",
+   "options": [
+    "Manila",
+    "Shanghai",
+    "Beijing",
+    "New Delhi"
+   ],
+   "answer": 2,
+   "explain": "The AIIB is headquartered in Beijing."
+  },
+  {
+   "headline": 9,
+   "q": "SEBI launched the 'Scam Alert' on which app, with Meta?",
+   "options": [
+    "Instagram",
+    "WhatsApp",
+    "Facebook",
+    "Threads"
+   ],
+   "answer": 1,
+   "explain": "The Scam Alert works on WhatsApp."
+  },
+  {
+   "headline": 10,
+   "q": "PM-SETU is run by which ministry?",
+   "options": [
+    "Ministry of Education",
+    "Ministry of Labour",
+    "Ministry of MSME",
+    "Ministry of Skill Development and Entrepreneurship"
+   ],
+   "answer": 3,
+   "explain": "PM-SETU is run by MSDE."
+  },
+  {
+   "headline": 11,
+   "q": "Swasthya Sangam works under which Act?",
+   "options": [
+    "NCAHP Act, 2021",
+    "NMC Act, 2019",
+    "Clinical Establishments Act, 2010",
+    "Mental Healthcare Act, 2017"
+   ],
+   "answer": 0,
+   "explain": "It is based on the National Commission for Allied and Healthcare Professions Act, 2021."
+  },
+  {
+   "headline": 12,
+   "q": "What was HAL's rank in the SIPRI Top 100 list?",
+   "options": [
+    "62nd",
+    "96th",
+    "48th",
+    "24th"
+   ],
+   "answer": 2,
+   "explain": "HAL ranked 48th with $4.01 billion in arms revenue."
+  }
+ ],
+ "ai": [
+  {
+   "aud": "students",
+   "place": "Rupnagar · Punjab",
+   "title": "IIT Ropar is running 'DeployAI 2026', a hands-on winter school on building real-world AI systems.",
+   "summary": "IIT Ropar's School of Artificial Intelligence and Data Engineering is holding the DeployAI 2026 Winter School from 7 to 22 December, both on campus and online. Students, research scholars, teachers and industry professionals learn machine learning, deep learning, large language models and how to build and launch AI apps, with guided labs and a final capstone project. Speakers come from IITs, Microsoft, Google and Samsung India.",
+   "gk": "IIT Ropar is in Rupnagar, Punjab, and was set up in 2008. A 'large language model' (LLM) is the kind of AI behind chatbots such as ChatGPT and Gemini.",
+   "source": "IIT Ropar (sAIDE); reported by Indian Express, 8 Dec 2026",
+   "url": "https://saide.iitrpr.ac.in/events/deployai-2026-winter-school-20261207",
+   "quiz": {
+    "q": "In which state is IIT Ropar located?",
+    "options": [
+     "Haryana",
+     "Himachal Pradesh",
+     "Punjab",
+     "Uttarakhand"
+    ],
+    "answer": 2,
+    "explain": "IIT Ropar is in Rupnagar, Punjab."
+   }
+  },
+  {
+   "aud": "students",
+   "place": "Boston · USA",
+   "title": "Massachusetts teachers' union asks for a one-year pause on AI apps for students.",
+   "summary": "The Massachusetts Teachers Association, which represents about 117,000 educators in the US state, has called for a one-year statewide pause on AI platforms that students use directly, so that stronger rules can be made. It is worried about students' mental health, thinking skills, privacy and the bond between teachers and students. In a poll of 600 voters, about 70% said they would want their state representative to back such a pause.",
+   "gk": "A 'moratorium' is a temporary stop on an activity. Massachusetts is a state in the north-east USA; its capital is Boston.",
+   "source": "Boston.com, 8 Dec 2026",
+   "url": "https://www.boston.com/news/local-news/2026/12/08/mass-teachers-association-calls-for-ai-moratorium-in-schools/",
+   "quiz": {
+    "q": "For how long does the Massachusetts Teachers Association want AI apps for students paused?",
+    "options": [
+     "One month",
+     "Six months",
+     "Two years",
+     "One year"
+    ],
+    "answer": 3,
+    "explain": "It wants a one-year statewide moratorium."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "New Delhi · India",
+   "title": "BHASHINI and LIC sign an MoU for multilingual, voice-first AI in insurance.",
+   "summary": "The Digital India BHASHINI Division (under Digital India Corporation, MeitY) and Life Insurance Corporation of India exchanged an MoU on 7 December to use BHASHINI's language AI in LIC's services, through the National Hub for Language Technology. LIC CEO R. Doraiswamy was present. The aim is to let customers deal with LIC in their own Indian language, including by voice.",
+   "gk": "BHASHINI (BHASHa INterface for India) is India's AI-led language translation platform, launched in 2022 under the National Language Translation Mission. LIC was set up in 1956 and is headquartered in Mumbai.",
+   "source": "CrackTarget & PIB, 8-9 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-9-december-2026/",
+   "exam": "BHASHINI (Digital India Corporation, MeitY) - LIC MoU on multilingual voice-first AI, exchanged 7 Dec 2026; via National Hub for Language Technology; LIC CEO R. Doraiswamy. LIC est. 1956.",
+   "quiz": {
+    "q": "BHASHINI works under which ministry?",
+    "options": [
+     "Ministry of Education",
+     "MeitY",
+     "Ministry of Culture",
+     "Ministry of Finance"
+    ],
+    "answer": 1,
+    "explain": "BHASHINI is under Digital India Corporation, Ministry of Electronics and IT (MeitY)."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "London · UK",
+   "title": "UK government seeks views on closing gaps in its laws on AI chatbots and illegal content.",
+   "summary": "The UK government has opened a consultation asking for views on how to close gaps in the law so that AI chatbots are covered by rules against illegal content. It was one of the top AI policy stories of 9 December. Many countries, including India, are now working out how existing online safety and IT laws should apply to AI tools.",
+   "gk": "The UK's main law on harmful online content is the Online Safety Act, 2023, enforced by Ofcom. In India, online platforms are governed by the IT Act, 2000 and the IT Rules, 2021.",
+   "source": "GOV.UK, via Journal of the AI Universe daily digest, 9 Dec 2026",
+   "url": "https://aiuniversejournal.org/issues/2026-12-09/",
+   "exam": "UK consultation (9 Dec 2026) on closing legal gaps for AI chatbots & illegal content. UK Online Safety Act 2023 (regulator Ofcom); India: IT Act 2000, IT Rules 2021.",
+   "quiz": {
+    "q": "Which UK body enforces the Online Safety Act, 2023?",
+    "options": [
+     "Ofcom",
+     "Ofsted",
+     "BBC Trust",
+     "Bank of England"
+    ],
+    "answer": 0,
+    "explain": "Ofcom is the UK's communications regulator and enforces the Online Safety Act."
+   }
+  }
+ ],
+ "weather": {
+  "city": "Delhi-NCR",
+  "days": [
+   {
+    "date": "2026-12-10",
+    "condition": "Mist and moderate fog in the morning at a few places, then partly cloudy",
+    "max": 25,
+    "min": 11
+   },
+   {
+    "date": "2026-12-11",
+    "condition": "Partly cloudy; very light rain or drizzle possible in the evening or night",
+    "max": 25,
+    "min": 12
+   },
+   {
+    "date": "2026-12-12",
+    "condition": "Dense fog in the morning, then partly cloudy",
+    "max": 23,
+    "min": 12
+   },
+   {
+    "date": "2026-12-13",
+    "condition": "Morning fog, then mainly clear; turning colder",
+    "max": 22,
+    "min": 11
+   },
+   {
+    "date": "2026-12-14",
+    "condition": "Mainly clear; colder nights",
+    "max": 22,
+    "min": 9
+   }
+  ],
+  "facts": [
+   {
+    "label": "Sunrise",
+    "value": "about 07:04"
+   },
+   {
+    "label": "Sunset",
+    "value": "about 17:24"
+   },
+   {
+    "label": "Min on 8 Dec (latest found)",
+    "value": "9.2 °C at Safdarjung (0.4 °C below normal)"
+   },
+   {
+    "label": "Max on 8 Dec (latest found)",
+    "value": "25.5 °C (0.7 °C above normal)"
+   }
+  ],
+  "note": "A strong western disturbance reaches north-west India from the night of 9 December, bringing isolated light rain to Delhi, Haryana and Chandigarh on 10-11 December and dense fog on 11-12 December. Nights stay a little warmer till 11 December and then turn 3-5 °C colder. IMD gives ranges for 10-11 December (max 24-26 °C, min 10-13 °C), so mid-points are shown; 12-14 December are estimates from IMD's minimum-temperature ranges, and their maximums are estimated. Observed figures for 9 December were not yet available.",
+  "regions": [
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Delhi, Haryana, Chandigarh & Punjab",
+    "outlook": "Dense fog likely on 11-12 December; drive slowly and allow extra time for trains and flights."
+   },
+   {
+    "icon": "snow",
+    "alert": true,
+    "name": "Jammu-Kashmir & Himachal Pradesh",
+    "outlook": "Widespread rain and snow on 10-11 December, heavy at places; severe cold-day conditions in parts of Himachal."
+   },
+   {
+    "icon": "rain",
+    "alert": false,
+    "name": "Uttarakhand & North-East",
+    "outlook": "Isolated to scattered rain this week; isolated heavy rain in Arunachal Pradesh on 13-14 December."
+   },
+   {
+    "icon": "storm",
+    "alert": true,
+    "name": "Equatorial Indian Ocean & Maldives",
+    "outlook": "A deep depression south of Sri Lanka was expected to become a cyclonic storm and move away from India; gale winds and very rough seas, so fishermen should not go out."
+   },
+   {
+    "icon": "sun",
+    "alert": false,
+    "name": "West, Central & South India",
+    "outlook": "No significant weather expected this week."
+   }
+  ],
+  "source": "IMD press release (8 Dec 2026) and IMD/IITM forecasts via TheNewsMill and ETV Bharat (9 Dec 2026)",
+  "url": "https://internal.imd.gov.in/press_release/20261208_pr_5558.pdf"
+ },
+ "aqi": {
+  "asOf": "CPCB daily average for Wednesday, 9 December 2026 (as reported by ETV Bharat). Today's 4 pm bulletin will come out later.",
+  "cities": [
+   {
+    "name": "Ghaziabad",
+    "aqi": 115,
+    "home": true
+   },
+   {
+    "name": "Delhi",
+    "aqi": 163
+   },
+   {
+    "name": "Noida",
+    "aqi": 149
+   },
+   {
+    "name": "Gurugram",
+    "aqi": 149
+   }
+  ],
+  "note": "Air across NCR stayed 'moderate' on 9 December after strong winds cleaned it: Ghaziabad 115, Greater Noida 117, Noida and Gurugram 149, Delhi 163. Delhi's 130 on 8 December was its best December air in 11 years. But slower winds are expected, and the early warning system says Delhi may slip back to 'poor' on 10-11 December. A Faridabad figure from the same bulletin could not be found, so it is left out. GRAP Stage II was still in force across Delhi-NCR as of 9 December morning (Business Standard).",
+  "source": "ETV Bharat (CPCB data), 9 Dec 2026; Business Standard, 9 Dec 2026",
+  "url": "https://www.etvbharat.com/en/bharat/delhi-records-cleanest-december-air-in-11-years-experts-explain-what-led-to-improvement-what-lies-ahead-enn26120903419"
+ }
+}
