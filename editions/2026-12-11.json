@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-11",
+ "title": "Sindarov beats Gukesh to become World Chess Champion; Gadi Eisenkot replaces Netanyahu as Israel's PM; PM Modi makes first-ever Indian PM visit to the Czech Republic",
+ "updatedAt": "2026-12-11T06:00:00+05:30",
+ "morning": {
+  "greeting": "Good morning!",
+  "line": "It's Friday, 11 December, International Mountain Day. Delhi-NCR wakes up to a mild, hazy morning with the air back in the 'poor' range; light drizzle is possible this evening and dense fog may follow over the weekend.",
+  "thought": "Losing a title is not losing yourself. A champion is someone who keeps learning from every game, win or lose.",
+  "day": {
+   "name": "International Mountain Day (11 December)",
+   "about": "The UN General Assembly declared 11 December as International Mountain Day, first observed in 2003, to remind us that mountains give much of the world's fresh water and are home to many plants and animals. India's Himalayas feed rivers such as the Ganga, Yamuna and Brahmaputra. On this day in 1946, the UN also set up UNICEF to help children."
+  },
+  "word": {
+   "word": "Coalition",
+   "meaning": "(noun) a group of parties or people who join together for a shared purpose, especially to form a government.",
+   "example": "Gadi Eisenkot's coalition won a confidence vote in Israel's parliament."
+  },
+  "task": "On a map of India, mark five mountain ranges (for example the Himalayas, Aravallis, Vindhyas, Western Ghats and Eastern Ghats) and write one river that starts in each region."
+ },
+ "headlines": [
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "Geneva · Switzerland",
+   "title": "Javokhir Sindarov of Uzbekistan beats D. Gukesh to become the new World Chess Champion.",
+   "summary": "On Thursday, 10 December, Game 13 of the World Chess Championship ended in a draw after more than five hours and 69 moves. Gukesh, playing Black, pressed for a win in a long endgame, but Sindarov defended well. The draw gave Sindarov an unbeatable 7.5-5.5 lead, so he takes the title from India's Gukesh. Sindarov turned 21 on 8 December; Gukesh is 20. Sindarov said it was 'an incredible match', and Gukesh called his two years as champion a very challenging time.",
+   "gk": "AFP calls Sindarov the 19th world champion in a line going back to 1886. The match was played at the Fondation Martin Bodmer in Cologny, near Geneva, and had a prize fund of US $2.5 million. Gukesh won the title in December 2024, beating Ding Liren of China.",
+   "source": "AFP via Yahoo News, 10 Dec 2026",
+   "url": "https://sg.news.yahoo.com/uzbekistans-sindarov-wins-world-chess-215901475.html"
+  },
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "Prague · Czech Republic",
+   "title": "PM Modi arrives in Prague, the first visit by an Indian Prime Minister to the Czech Republic since 1993.",
+   "summary": "Prime Minister Narendra Modi reached Prague on 10 December and was given a guard of honour. He was received by Deputy Prime Minister and Foreign Minister Petr Macinka, and is holding talks with President Petr Pavel and Prime Minister Andrej Babis on trade, defence, science and innovation. At his hotel, a Czech orchestra welcomed him by playing 'Yeh Dosti' from the film Sholay. Prague is the first stop of a four-nation tour: Canada next (11-12 December), then the G20 summit in Miami, USA (14-15 December), and Brussels, Belgium (16-17 December).",
+   "gk": "The Czech Republic became an independent country on 1 January 1993 when Czechoslovakia split peacefully into two. Its capital is Prague and its currency is the Czech koruna. India and the Czech Republic adopted a Strategic Partnership on Innovation in 2024.",
+   "source": "The Tribune (ANI) & Business Today, 10 Dec 2026",
+   "url": "https://www.tribuneindia.com/news/world/pm-modi-accorded-static-guard-of-honour-during-historic-czech-republic-visit"
+  },
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "Israel",
+   "title": "Gadi Eisenkot becomes Israel's new Prime Minister, ending Benjamin Netanyahu's long rule.",
+   "summary": "On 10 December, Israel's parliament, the Knesset, approved Gadi Eisenkot's government by 58 votes to 50, with 11 members abstaining. Eisenkot, 66, is a former army chief and leader of the Yashar party. His government does not have a full majority of 61 seats; it took office because some Arab-led parties backed it from outside or abstained. Netanyahu, Israel's longest-serving prime minister, now becomes an opposition leader. Yair Lapid is the new foreign minister.",
+   "gk": "The Knesset has 120 members, so 61 is a majority. Israel's currency is the shekel, and its Prime Minister must win a confidence vote in the Knesset to take office. The election that led to this change was held on 27 October 2026.",
+   "source": "Al Jazeera, 10 Dec 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+  },
+  {
+   "aud": "students",
+   "cat": "Science/Environment",
+   "place": "Kutch · Gujarat",
+   "title": "Scientists find a new extinct flower, 'Umarsaria asahnii', trapped in ancient amber from Gujarat.",
+   "summary": "Scientists at the Birbal Sahni Institute of Palaeosciences (BSIP), Lucknow, have described a new genus and species of extinct flower preserved in amber from the Umarsar lignite mines of Kutch, Gujarat. The amber is from the Middle Eocene period. The team, led by Dr Hukam Singh, used high-resolution X-ray micro-CT scanning to see the tiny flower in 3D without breaking the amber. Finds like this help us understand how flowering plants evolved.",
+   "gk": "Amber is fossilised tree resin; it can trap insects and plant parts for millions of years. The Eocene epoch lasted from about 56 to 34 million years ago. BSIP is an autonomous institute under the Department of Science and Technology and is named after palaeobotanist Birbal Sahni.",
+   "source": "CrackTarget, 10 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-10-december-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "New Delhi · India",
+   "title": "Delhi's air turns 'poor' again; a full ban on construction and demolition runs till 20 January.",
+   "summary": "After its cleanest December day in 11 years (AQI 130 on 8 December), Delhi's average AQI rose to 171 on 9 December and 237 ('poor') on 10 December, with Mundka the worst at 327. Delhi's winter plan has a complete ban on construction and demolition from 10 December to 20 January, except essential and emergency works. GRAP Stage II is in force across Delhi-NCR. Forecasters expect 'poor' air on 11 December, a short 'moderate' spell on 12-13 December, and 'poor' again after that.",
+   "gk": "GRAP (Graded Response Action Plan) has four stages: I 'poor', II 'very poor', III 'severe' and IV 'severe plus'. It is enforced by the Commission for Air Quality Management (CAQM). Vehicles were the biggest single source of Delhi's PM2.5 on 10 December (about 25%).",
+   "source": "The Patriot & Business Standard, 10 Dec 2026",
+   "url": "https://thepatriot.in/delhi-ncr/delhis-air-quality-turns-poor-again-mundka-records-highest-aqi-at-327-93118"
+  },
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "Hyderabad · Telangana",
+   "title": "Khelo India Youth Games 2026 begin today in Telangana, with softball making its debut.",
+   "summary": "The 8th Khelo India Youth Games run from 11 to 22 December 2026, the first time Telangana is hosting them. Close to 6,000 young athletes and 1,800 support staff will take part in 27 competitive sports. Hyderabad hosts 22 sports at venues such as the LB Stadium and Gachibowli, while Khammam, Hanumankonda, Karimnagar, Nizamabad and Mahbubnagar host one sport each. Softball makes its competitive debut, and sailing is a demonstration sport.",
+   "gk": "Khelo India was launched by the Ministry of Youth Affairs and Sports in 2018. The Games include traditional Indian sports such as gatka, kalarippayattu, thang-ta, mallakhamb and yogasana. Telangana was formed on 2 June 2014.",
+   "source": "Telangana Today & The Daily Pioneer, 9 Nov-10 Dec 2026",
+   "url": "https://telanganatoday.com/telangana-to-host-khelo-india-youth-games-from-december-11-27-sports-on-schedule"
+  },
+  {
+   "aud": "adults",
+   "cat": "Schemes",
+   "place": "New Delhi · India",
+   "title": "Cabinet approves Sagarmala 2.0 with an outlay of ₹8,872.85 crore for ten years.",
+   "summary": "The Union Cabinet approved Sagarmala 2.0 with a budget of ₹8,872.85 crore for FY 2026-27 to FY 2035-36. It will give financial help to States, UTs, Major Ports and other agencies for port-led development, under five pillars that include island development in the Andaman and Nicobar Islands and Lakshadweep. It is aligned with Maritime India Vision 2030 and Maritime Amrit Kaal Vision 2047.",
+   "gk": "The original Sagarmala Programme was approved in 2015 and is run by the Ministry of Ports, Shipping and Waterways.",
+   "source": "CrackTarget (Cabinet decision), 10 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-10-december-2026/",
+   "exam": "Sagarmala 2.0: ₹8,872.85 crore; 10 years (FY 2026-27 to 2035-36); five pillars incl. A&N and Lakshadweep island development; aligned with Maritime India Vision 2030 and Maritime Amrit Kaal Vision 2047."
+  },
+  {
+   "aud": "adults",
+   "cat": "Schemes",
+   "place": "New Delhi · India",
+   "title": "Cabinet clears ₹30,000 crore for North-East schemes; PM-DevINE 2.0 created by merging three schemes.",
+   "summary": "The Cabinet approved the continuation of the Ministry of Development of North Eastern Region's (MDoNER) central sector schemes for the 16th Finance Commission cycle, FY 2026-27 to 2030-31, with a total outlay of ₹30,000 crore. PM-DevINE, NESIDS (Roads) and NESIDS-OTRI have been merged into one scheme called PM-DevINE 2.0. The schemes are 100% centrally funded and cover all eight North-Eastern States.",
+   "gk": "The eight North-Eastern States are Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Tripura and Sikkim. PM-DevINE means Prime Minister's Development Initiative for North East Region.",
+   "source": "CrackTarget (Cabinet decision), 10 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-10-december-2026/",
+   "exam": "MDoNER schemes FY27-FY31 (16th FC cycle): ₹30,000 crore; PM-DevINE + NESIDS (Roads) + NESIDS-OTRI merged into PM-DevINE 2.0; 100% centrally funded; all 8 NE States."
+  },
+  {
+   "aud": "adults",
+   "cat": "Economy",
+   "place": "New Delhi · India",
+   "title": "MSP for copra raised for the 2027 season: milling copra ₹12,428 and ball copra ₹12,917 per quintal.",
+   "summary": "The Cabinet Committee on Economic Affairs (CCEA) fixed the Minimum Support Price for copra for the 2027 season. Milling copra (FAQ) gets ₹12,428 per quintal, up ₹401, and ball copra gets ₹12,917 per quintal, up ₹417 over last season. The MSP for milling copra was ₹5,250 per quintal in 2014.",
+   "gk": "Copra is dried coconut kernel, used to make coconut oil. Kerala, Karnataka and Tamil Nadu are major coconut producers. MSPs are recommended by the Commission for Agricultural Costs and Prices (CACP).",
+   "source": "CrackTarget (CCEA decision), 10 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-10-december-2026/",
+   "exam": "Copra MSP 2027 season: milling ₹12,428/qtl (+₹401), ball ₹12,917/qtl (+₹417); approved by CCEA; MSP recommended by CACP."
+  },
+  {
+   "aud": "adults",
+   "cat": "Banking",
+   "place": "Mumbai · Maharashtra",
+   "title": "RBI grants 'Qualified Central Counterparty' status to AMC Repo Clearing Limited to deepen the corporate bond market.",
+   "summary": "The Reserve Bank of India gave Qualified Central Counterparty (QCCP) status to AMC Repo Clearing Limited (ARCL). This lowers the capital banks must keep aside when they trade corporate bonds through ARCL, and should bring in more participants, including foreign banks.",
+   "gk": "ARCL was set up in April 2021 by 37 asset management companies (AMCs). It is headquartered in Mumbai and is regulated jointly by RBI and SEBI. A central counterparty stands between buyer and seller so that a trade is completed even if one side fails.",
+   "source": "AffairsCloud, 10 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-10-december-2026/",
+   "exam": "RBI: QCCP status to AMC Repo Clearing Ltd (ARCL); set up April 2021 by 37 AMCs; HQ Mumbai; regulated by RBI & SEBI; authorised under PSS Act, 2007."
+  },
+  {
+   "aud": "adults",
+   "cat": "International",
+   "place": "New York · USA",
+   "title": "India joins the new UN 'Group of Friends for the Freedom of Navigation' as a founding core member.",
+   "summary": "India joined the UN Group of Friends for the Freedom of Navigation at its launch at UN Headquarters in New York. The group, co-chaired by Greece and Bahrain, aims to promote maritime security and the safety of seafarers. It was announced through the 'Joint Manama Declaration' and has 22 founding core members, including India, France, Japan, Singapore and the UK. India's Deputy Permanent Representative Yojna Patel attended.",
+   "gk": "The group is guided by UNCLOS, the UN Convention on the Law of the Sea (1982). Manama is the capital of Bahrain and Athens is the capital of Greece.",
+   "source": "AffairsCloud, 10 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-10-december-2026/",
+   "exam": "UN Group of Friends for Freedom of Navigation: co-chairs Greece & Bahrain; 'Joint Manama Declaration'; 22 founding core members incl. India; guided by UNCLOS; India represented by Dy PR Yojna Patel."
+  },
+  {
+   "aud": "adults",
+   "cat": "Defence",
+   "place": "Bengaluru · Karnataka",
+   "title": "Bharat Forge-led consortium emerges as frontrunner to build prototypes of India's AMCA stealth fighter.",
+   "summary": "A consortium of Bharat Forge (50%), BEML (30%) and Data Patterns (20%) has emerged as the frontrunner for the Advanced Medium Combat Aircraft (AMCA) project, estimated at ₹15,000 crore. The partner would build five prototypes with the Aeronautical Development Agency (ADA) of DRDO. The formal contract has not yet been awarded.",
+   "gk": "AMCA is India's planned fifth-generation, twin-engine stealth fighter for the IAF. The Cabinet Committee on Security approved the programme in 2024. ADA, set up in 1984 and based in Bengaluru, also developed the LCA Tejas.",
+   "source": "AffairsCloud, 10 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-10-december-2026/",
+   "exam": "AMCA: Bharat Forge 50% + BEML 30% + Data Patterns 20% consortium frontrunner; ~₹15,000 crore; 5 prototypes with ADA (DRDO); CCS approved programme 2024; contract yet to be awarded."
+  }
+ ],
+ "quiz": [
+  {
+   "headline": 1,
+   "q": "What was the final score of the 2026 World Chess Championship match?",
+   "options": [
+    "7-6",
+    "8-5",
+    "7.5-5.5",
+    "6.5-6.5"
+   ],
+   "answer": 2,
+   "explain": "The Game 13 draw gave Sindarov 7.5 points to Gukesh's 5.5."
+  },
+  {
+   "headline": 2,
+   "q": "Which song did a Czech orchestra play to welcome PM Modi in Prague?",
+   "options": [
+    "Vande Mataram",
+    "Yeh Dosti",
+    "Jai Ho",
+    "Saare Jahan Se Achha"
+   ],
+   "answer": 1,
+   "explain": "The orchestra played 'Yeh Dosti' from the 1975 film Sholay."
+  },
+  {
+   "headline": 3,
+   "q": "What is the name of Israel's parliament?",
+   "options": [
+    "Duma",
+    "Majlis",
+    "Bundestag",
+    "Knesset"
+   ],
+   "answer": 3,
+   "explain": "Israel's 120-member parliament is called the Knesset."
+  },
+  {
+   "headline": 4,
+   "q": "In what material was the extinct flower 'Umarsaria asahnii' preserved?",
+   "options": [
+    "Amber",
+    "Ice",
+    "Volcanic ash",
+    "Coal"
+   ],
+   "answer": 0,
+   "explain": "It was found inside Middle Eocene amber from Kutch, Gujarat."
+  },
+  {
+   "headline": 5,
+   "q": "Till when does Delhi's full construction and demolition ban last?",
+   "options": [
+    "31 December",
+    "15 January",
+    "20 January",
+    "26 January"
+   ],
+   "answer": 2,
+   "explain": "The ban runs from 10 December to 20 January, except essential works."
+  },
+  {
+   "headline": 6,
+   "q": "Which sport makes its competitive debut at the Khelo India Youth Games 2026?",
+   "options": [
+    "Sailing",
+    "Softball",
+    "Golf",
+    "Squash"
+   ],
+   "answer": 1,
+   "explain": "Softball debuts as a competitive sport; sailing is only a demonstration sport."
+  },
+  {
+   "headline": 7,
+   "q": "What is the outlay approved for Sagarmala 2.0?",
+   "options": [
+    "₹5,451 crore",
+    "₹11,000 crore",
+    "₹30,000 crore",
+    "₹8,872.85 crore"
+   ],
+   "answer": 3,
+   "explain": "Sagarmala 2.0 has an outlay of ₹8,872.85 crore over ten years."
+  },
+  {
+   "headline": 8,
+   "q": "Which schemes were merged to form PM-DevINE 2.0?",
+   "options": [
+    "PM-DevINE, NESIDS (Roads) and NESIDS-OTRI",
+    "PMGSY, PMAY and PM-KISAN",
+    "Jal Jeevan Mission and Swachh Bharat",
+    "Sagarmala and Bharatmala"
+   ],
+   "answer": 0,
+   "explain": "PM-DevINE, NESIDS (Roads) and NESIDS-OTRI were merged into PM-DevINE 2.0."
+  },
+  {
+   "headline": 9,
+   "q": "What is the 2027 season MSP for ball copra?",
+   "options": [
+    "₹12,428 per quintal",
+    "₹12,917 per quintal",
+    "₹11,582 per quintal",
+    "₹5,250 per quintal"
+   ],
+   "answer": 1,
+   "explain": "Ball copra: ₹12,917 per quintal; milling copra: ₹12,428 per quintal."
+  },
+  {
+   "headline": 10,
+   "q": "Which institution received QCCP status from the RBI?",
+   "options": [
+    "NSDL",
+    "CCIL",
+    "AMC Repo Clearing Limited",
+    "NPCI"
+   ],
+   "answer": 2,
+   "explain": "RBI gave Qualified Central Counterparty status to AMC Repo Clearing Limited (ARCL)."
+  },
+  {
+   "headline": 11,
+   "q": "Which two countries co-chair the UN Group of Friends for the Freedom of Navigation?",
+   "options": [
+    "Greece and Bahrain",
+    "India and Japan",
+    "France and UAE",
+    "UK and Singapore"
+   ],
+   "answer": 0,
+   "explain": "The group was launched under the co-chairmanship of Greece and Bahrain."
+  },
+  {
+   "headline": 12,
+   "q": "What share does Bharat Forge hold in the AMCA consortium?",
+   "options": [
+    "30%",
+    "20%",
+    "50%",
+    "100%"
+   ],
+   "answer": 2,
+   "explain": "Bharat Forge 50%, BEML 30%, Data Patterns 20%."
+  }
+ ],
+ "ai": [
+  {
+   "aud": "students",
+   "place": "New Delhi · India",
+   "title": "AI-Ready Education Conclave in Delhi: young AI prodigy Raul John Aju says India should lead in AI education.",
+   "summary": "Leaders from more than 100 institutions, including JNU, Delhi University, Ashoka, Amity, Bennett and Sharda, met at Digit's AI-Ready Education Conclave in New Delhi on 10 December. They discussed fair exams and assessment in the age of generative AI and training teachers to use AI. In a chat at the event, teenage AI developer Raul John Aju said learning should be personalised and that AI can help teachers see each student's strengths and gaps. He said his learning app ThinkCraft crossed 50,000 users within a few months.",
+   "gk": "Generative AI means AI that can create new text, pictures or code, such as chatbots. Under NEP 2020, AI is being brought into school courses; CBSE already offers Artificial Intelligence as a skill subject.",
+   "source": "Digit, 10 Dec 2026",
+   "url": "https://www.digit.in/news/general/india-should-lead-in-ai-education-ai-prodigy-raul-joh-aju-at-digit-ai-education-conclave.html",
+   "quiz": {
+    "q": "According to Raul John Aju, how can AI help teachers?",
+    "options": [
+     "By replacing them",
+     "By seeing each student's strengths and gaps",
+     "By setting harder exams",
+     "By marking attendance only"
+    ],
+    "answer": 1,
+    "explain": "He said AI can help teachers understand where each student is strong or needs help."
+   }
+  },
+  {
+   "aud": "students",
+   "place": "Mumbai · Maharashtra",
+   "title": "AI robot rescue challenge at IIT Bombay's Techfest; new AI contests open for school and college students.",
+   "summary": "A 'SparkX' hackathon by STEMLearn.AI will be held at IIT Bombay's Techfest from 16 to 18 December, with an AI-powered robotics simulation challenge to design an autonomous disaster response and rescue robot. Students in Classes 11-12 and college can also join GITAM's National AI Challenge 2026, which offers free hands-on AI workshops and prizes worth ₹20 lakh. STEMLearn.AI has also signed an MoU with AICTE's NEAT cell to expand AI and robotics programmes.",
+   "gk": "Techfest is IIT Bombay's annual science and technology festival, started in 1998. AICTE (All India Council for Technical Education) regulates technical education in India.",
+   "source": "The Hindu 'News from the world of Education' (via The Reader), 10 Dec 2026",
+   "url": "https://thereader.ai/news/science/news-from-the-world-of-education-december-10-2026-6b1aa6656ec5a2fbedb487d4",
+   "quiz": {
+    "q": "What will the AI challenge at IIT Bombay's Techfest ask students to design?",
+    "options": [
+     "A chess engine",
+     "A weather app",
+     "A disaster response and rescue robot",
+     "A music generator"
+    ],
+    "answer": 2,
+    "explain": "The SparkX challenge is about an autonomous disaster response and rescue robot."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "New Delhi · India",
+   "title": "Principal Scientific Adviser's group discusses a National Framework for Neurotechnology, linking brain science with AI.",
+   "summary": "The Technology Advisory Group under the Empowered Technology Group held its sixth meeting on 9 December, chaired by Principal Scientific Adviser Prof. Ajay Kumar Sood. It discussed a National Framework for Neurotechnology. Prof. Sood said the field brings together neuroscience, engineering, AI, computing and data science, with uses in healthcare, education and assistive technologies.",
+   "gk": "The Principal Scientific Adviser (PSA) advises the Prime Minister and Cabinet on science and technology; the office was created in 1999 and Dr A.P.J. Abdul Kalam was the first PSA.",
+   "source": "CrackTarget, 10 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-10-december-2026/",
+   "exam": "TAG under Empowered Technology Group, 6th meeting 9 Dec 2026; chaired by PSA Prof. Ajay Kumar Sood; National Framework for Neurotechnology (neuroscience + AI + computing; uses in health, education, assistive tech).",
+   "quiz": {
+    "q": "Who chaired the meeting that discussed a National Framework for Neurotechnology?",
+    "options": [
+     "Ashwini Vaishnaw",
+     "V.K. Saraswat",
+     "S. Somanath",
+     "Prof. Ajay Kumar Sood"
+    ],
+    "answer": 3,
+    "explain": "It was chaired by Principal Scientific Adviser Prof. Ajay Kumar Sood."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "Washington · USA",
+   "title": "More than 50 US education groups ask Google to let schools switch off AI Overviews in Search.",
+   "summary": "On 10 December, over 50 groups of school leaders, teachers' unions, parents and ed-tech bodies, led by the nonprofit ISTE, wrote to Google asking that school districts be allowed to turn off AI Overviews in Google Search. In November Google had said that schools which disable its AI features would not be able to use Search, which takes effect in early 2027. A petition by more than 500 Google employees also asks for an opt-out. Google says it is building these tools together with educators.",
+   "gk": "AI Overviews are AI-written summaries shown at the top of Google search results. ISTE stands for International Society for Technology in Education.",
+   "source": "AI Brief (citing Chalkbeat), 10 Dec 2026",
+   "url": "https://dailyaibrief.com/news/education-groups-google-ai-overviews-schools-letter-zJMVxxMh",
+   "exam": "Letter led by ISTE (CEO Richard Culatta), 50+ US education groups, 10 Dec 2026: let schools disable Google AI Overviews; 500+ Google employees' petition for opt-out.",
+   "quiz": {
+    "q": "Which nonprofit led the letter asking Google to let schools turn off AI Overviews?",
+    "options": [
+     "ISTE",
+     "UNESCO",
+     "OpenAI",
+     "Common Crawl"
+    ],
+    "answer": 0,
+    "explain": "The letter was led by ISTE, the International Society for Technology in Education."
+   }
+  }
+ ],
+ "weather": {
+  "city": "Delhi-NCR",
+  "days": [
+   {
+    "date": "2026-12-11",
+    "condition": "Hazy and partly cloudy; very light rain or drizzle possible in the evening or night",
+    "max": 24,
+    "min": 12
+   },
+   {
+    "date": "2026-12-12",
+    "condition": "Mist or fog in the morning (dense in places), then partly cloudy",
+    "max": 23,
+    "min": 12
+   },
+   {
+    "date": "2026-12-13",
+    "condition": "Morning mist and fog, then mainly clear",
+    "max": 22,
+    "min": 11
+   },
+   {
+    "date": "2026-12-14",
+    "condition": "Mainly clear with morning mist or shallow fog; colder night",
+    "max": 22,
+    "min": 9
+   },
+   {
+    "date": "2026-12-15",
+    "condition": "Mainly clear; cold morning with mist",
+    "max": 22,
+    "min": 9
+   }
+  ],
+  "facts": [
+   {
+    "label": "Sunrise",
+    "value": "about 07:05"
+   },
+   {
+    "label": "Sunset",
+    "value": "about 17:24"
+   },
+   {
+    "label": "Min on 10 Dec (morning report)",
+    "value": "about 14.2 °C (ANI)"
+   },
+   {
+    "label": "Max on 10 Dec",
+    "value": "observed figure not found; IMD forecast was 24-26 °C"
+   }
+  ],
+  "note": "A fresh western disturbance brings very light rain or drizzle to parts of Delhi on Friday evening or night, followed by dense fog at isolated places in Delhi, Haryana and Chandigarh from 11 to 13 December. Nights then turn colder, with minimums near 8-10 °C by 14 December. IMD gives only minimum-temperature ranges (11-13 °C on 11-12 Dec, 10-12 °C on 13 Dec, 8-10 °C on 14 Dec), so mid-points are shown; all maximums and the 15 December figures are estimates.",
+  "regions": [
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Delhi, Haryana & Chandigarh",
+    "outlook": "Dense fog at isolated places from 11 to 13 December; drive slowly and allow extra time for trains and flights."
+   },
+   {
+    "icon": "rain",
+    "alert": false,
+    "name": "Delhi-NCR",
+    "outlook": "Very light rain or drizzle possible in isolated parts on Friday evening or night as a western disturbance passes."
+   },
+   {
+    "icon": "snow",
+    "alert": true,
+    "name": "Jammu-Kashmir & Himachal Pradesh",
+    "outlook": "Rain and snow from the western disturbance around 10-11 December (IMD outlook of 8 December); check road advisories before hill travel."
+   },
+   {
+    "icon": "smog",
+    "alert": false,
+    "name": "Delhi-NCR air",
+    "outlook": "Air quality 'poor' on 11 December, likely 'moderate' on 12-13 December as winds pick up, then 'poor' again."
+   }
+  ],
+  "source": "IMD forecasts via ANI (The News Mill), IANS (Telangana Today) and The Patriot, 10 Dec 2026; IMD press release, 8 Dec 2026",
+  "url": "https://telanganatoday.com/delhi-aqi-remains-poor-at-260-as-imd-forecasts-light-rain-on-december-11"
+ },
+ "aqi": {
+  "asOf": "Ghaziabad, Noida, Gurugram and Faridabad: AQI.in readings at 7:30 am on Thursday, 10 December (via Business Standard). Delhi: average AQI for Thursday, 10 December, reported that evening. CPCB's own 4 pm figures for the NCR cities could not be found.",
+  "cities": [
+   {
+    "name": "Ghaziabad",
+    "aqi": 302,
+    "home": true
+   },
+   {
+    "name": "Delhi",
+    "aqi": 237
+   },
+   {
+    "name": "Noida",
+    "aqi": 284
+   },
+   {
+    "name": "Gurugram",
+    "aqi": 316
+   },
+   {
+    "name": "Faridabad",
+    "aqi": 321
+   }
+  ],
+  "note": "The air got worse again on Thursday after the clean spell of 8-9 December. Delhi's average AQI rose to 237 ('poor'), with Mundka the worst at 327. Early on Thursday morning Ghaziabad read 302 ('very poor'), Noida 284, Gurugram 316 and Faridabad 321 on AQI.in; morning readings are often higher than the day's average, and AQI.in figures are not the official CPCB bulletin. GRAP Stage II is in force across Delhi-NCR, and Delhi has banned construction and demolition from 10 December to 20 January. Forecast: 'poor' today, 'moderate' on 12-13 December, then 'poor' again. Children with asthma should avoid hard outdoor exercise in the early morning.",
+  "source": "The Patriot (Delhi average), Business Standard (NCR readings, GRAP), 10 Dec 2026",
+  "url": "https://www.business-standard.com/india-news/delhi-s-pollution-remains-severe-as-aqi-rises-with-several-areas-above-400-126121000064_1.html"
+ }
+}
