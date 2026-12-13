@@ -1,0 +1,501 @@
+{
+ "date": "2026-12-13",
+ "title": "India and Canada conclude free trade talks; 30-year India-Bangladesh Ganga Water Treaty expires; Dholavira named a UN Best Tourism Village",
+ "updatedAt": "2026-12-13T06:00:00+05:30",
+ "morning": {
+  "greeting": "Good morning!",
+  "line": "It's Sunday, 13 December. Delhi-NCR wakes up to a foggy, clear morning, and nights will keep getting colder this week, so keep a warm layer handy.",
+  "thought": "A treaty, a trade deal or a friendship lasts only as long as both sides keep talking. Keep the conversation going, even when it is hard.",
+  "day": {
+   "name": "This day in history: Parliament attack, 13 December 2001",
+   "about": "On 13 December 2001, terrorists attacked India's Parliament House in New Delhi. Security personnel, including Delhi Police and CRPF staff and a Parliament watch-and-ward employee, gave their lives to stop the attackers before they could reach the chambers. Every year on this day, the nation pays tribute to their courage. Tomorrow, 14 December, is National Energy Conservation Day."
+  },
+  "word": {
+   "word": "Tariff",
+   "meaning": "(noun) a tax that a government charges on goods coming into or going out of the country.",
+   "example": "The India-Canada deal will cut or remove tariffs on more than 95% of trade."
+  },
+  "task": "On a map of India, mark Dholavira (Gujarat), the Farakka Barrage (West Bengal) and the Drang Drung glacier (Ladakh). Write one line about why each was in the news."
+ },
+ "headlines": [
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "Ottawa · Canada",
+   "title": "India and Canada finish talks on a free trade deal that will cut tariffs on over 95% of their trade.",
+   "summary": "On Saturday, 12 December, Canadian Prime Minister Mark Carney announced in Ottawa, during PM Narendra Modi's visit, that negotiations on a Comprehensive Economic Partnership Agreement (CEPA) have been concluded. Taxes (tariffs) on more than 95% of trade between the two countries will be cut or removed. Talks formally began on 2 March 2026 and finished after seven rounds. Trade ministers Piyush Goyal and Maninder Sidhu exchanged a political declaration, and both sides will work towards signing the deal in 2027. On Friday, PM Modi addressed a large gathering of the Indian community at the Rogers Centre stadium in Toronto.",
+   "gk": "India-Canada trade in goods and services was about CA$30.3 billion in 2025; the target is CA$70 billion by 2030. Ottawa is Canada's capital and the Canadian dollar is its currency. A CEPA covers goods, services and investment, so it is wider than a simple free trade agreement.",
+   "source": "Reuters via Yahoo News, 12 Dec 2026; GSM Global News; DW live blog",
+   "url": "https://www.yahoo.com/news/articles/canada-concludes-trade-deal-talks-221202860.html"
+  },
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "Farakka · India-Bangladesh",
+   "title": "The 30-year India-Bangladesh Ganga Water Treaty expires with no new deal agreed.",
+   "summary": "The treaty that decides how India and Bangladesh share the Ganga's water in the dry season ran out on 12 December 2026, exactly 30 years after it was signed. The two countries have not yet agreed on a renewal, and The Hindu reports that the deadlock continues. The treaty mainly covers the water flowing at the Farakka Barrage in West Bengal during the lean months, when the river has the least water.",
+   "gk": "The Ganga Water Treaty was signed on 12 December 1996 by Indian PM H.D. Deve Gowda and Bangladesh PM Sheikh Hasina. The Farakka Barrage is in Murshidabad district, West Bengal. In Bangladesh the Ganga is called the Padma.",
+   "source": "The Hindu, 12 Dec 2026; DW live blog via Yahoo News",
+   "url": "https://www.thehindu.com/news/national/india-bangladesh-ganga-treaty-expires-deadlock-continues/article71804891.ece"
+  },
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "Kutch · Gujarat",
+   "title": "Harappan city Dholavira is named a 'Best Tourism Village 2026' by UN Tourism.",
+   "summary": "Dholavira in Gujarat's Kutch district was named one of the Best Tourism Villages of 2026 by UN Tourism at an event in Buenos Aires, Argentina, on 10 December. This year 49 villages from 26 countries were chosen out of 268 applications. Ahobilam in Andhra Pradesh was picked for the Upgrade Programme, which helps villages improve. PM Modi welcomed the honour on 12 December, and the Tourism Ministry said rural tourism can create local jobs.",
+   "gk": "Dholavira was a city of the Harappan (Indus Valley) Civilisation and became a UNESCO World Heritage Site in 2021. Dhordo, also in Kutch, won the same village award in 2023. UN Tourism (formerly UNWTO) is headquartered in Madrid, Spain.",
+   "source": "Indian Opinion (citing Times Now), 12 Dec 2026; CrackTarget current affairs",
+   "url": "https://indianopinion.org/dholavira-named-un-tourisms-best-tourism-village-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "Leh · Ladakh",
+   "title": "Snow cancels all Leh flights; Keylong in Himachal freezes at minus 9.2°C.",
+   "summary": "All scheduled passenger flights to and from Leh were cancelled on Friday, 11 December, because of snowfall and bad weather; only one military charter flight operated. Snow also blocked the Leh-Nubra, Leh-Tangtse and Leh-Padum-Darcha roads. The Srinagar-Leh highway reopened for one-way traffic on Saturday after three days, but hundreds of truck drivers were still stranded. In Himachal Pradesh, Keylong recorded minus 9.2°C, and IMD warned of a cold wave and dense fog.",
+   "gk": "Ladakh became a Union Territory on 31 October 2019. Leh's Kushok Bakula Rimpochee Airport is one of the highest commercial airports in the world, at about 3,256 m. A 'cold wave' is declared when the minimum temperature falls well below normal for that place.",
+   "source": "Indian Opinion, 12 Dec 2026",
+   "url": "https://indianopinion.org/snowfall-cancels-leh-flights-disrupts-ladakh-road-connectivity/"
+  },
+  {
+   "aud": "students",
+   "cat": "Science/Environment",
+   "place": "Zanskar · Ladakh",
+   "title": "Ladakh's Drang Drung glacier loses a record 90.2 million tonnes of ice in one year.",
+   "summary": "Researchers from IIT Indore found that the Drang Drung glacier in Zanskar, Ladakh, lost about 90.2 million tonnes of ice in 2025-26, the biggest yearly loss on record. Parts of the glacier became up to 10 metres thinner. The loss equals about 1.34% of the glacier's total ice. Together with Himachal's Chhota Shigri glacier, nearly 120 million tonnes of ice was lost. A lake at the glacier's snout is growing, and experts want regular monitoring.",
+   "gk": "Drang Drung feeds the Stod River, a tributary of the Zanskar. Himalayan glaciers are called the 'Third Pole' because they hold more ice than anywhere outside the polar regions. Melting glaciers can form lakes that may burst and cause floods (GLOFs).",
+   "source": "Indian Opinion (citing Greater Kashmir and others), 11 Dec 2026",
+   "url": "https://indianopinion.org/drang-drung-glacier-loses-record-90-2-million-tonnes-of-ice/"
+  },
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "Hyderabad · Telangana",
+   "title": "Khelo India Youth Games 2026 begin in Hyderabad with nearly 6,000 young athletes.",
+   "summary": "The Khelo India Youth Games 2026 opened on 11 December at the Lal Bahadur Shastri Stadium in Hyderabad. About 5,914 athletes and 1,774 support staff are expected to take part in 29 sports over 12 days. The games give young sportspersons from every state a national stage to show their talent.",
+   "gk": "Khelo India is the Union Sports Ministry's programme to build a sports culture. Its first edition, the Khelo India School Games, was held in New Delhi in 2018. Hyderabad is the capital of Telangana.",
+   "source": "CrackTarget current affairs, 12 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-12-december-2026/"
+  },
+  {
+   "aud": "adults",
+   "cat": "Economy",
+   "place": "New Delhi · India",
+   "title": "Reliance to pay ₹16,371 crore to settle the 13-year KG Basin gas dispute with the Centre.",
+   "summary": "The Supreme Court was told on 11 December that Reliance Industries and the government have settled the dispute over gas that allegedly migrated from ONGC's block into Reliance's KG-D6 block. RIL will pay ₹16,371 crore in two equal instalments, in December 2026 and April 2027. The settlement came through mediation by former Supreme Court judge Justice Ranjana Prakash Desai. Petroleum Minister Hardeep Singh Puri welcomed it.",
+   "gk": "The Krishna-Godavari (KG) Basin lies off the coast of Andhra Pradesh. Mediation is a form of Alternative Dispute Resolution (ADR); India passed the Mediation Act in 2023.",
+   "source": "CrackTarget current affairs, 12 Dec 2026; The Hindu; Indian Express",
+   "url": "https://indianexpress.com/article/legal-news/reliance-kg-basin-gas-dispute-settlement-rs-16371-crore-11001282/",
+   "exam": "RIL-Centre KG-D6 gas migration settlement: ₹16,371 cr in 2 instalments (Dec 2026, Apr 2027); mediator Justice Ranjana Prakash Desai; SC informed 11 Dec 2026."
+  },
+  {
+   "aud": "adults",
+   "cat": "Banking & PSUs",
+   "place": "New Delhi · India",
+   "title": "IRFC becomes the first Railway PSU to get Maharatna status.",
+   "summary": "The Department of Public Enterprises granted Maharatna status to Indian Railway Finance Corporation (IRFC) by an order on 11 December, making it India's 15th Maharatna CPSE. IRFC had become a Navratna only in March 2025, so it moved up in about 21 months. In 2025-26 it posted record revenue from operations of ₹27,284 crore, a net profit of ₹7,009 crore and zero NPAs.",
+   "gk": "IRFC is the dedicated financing arm of Indian Railways and was set up in 1986. Maharatna status gives a CPSE's board more freedom to take investment decisions without government approval. The three tiers are Maharatna, Navratna and Miniratna.",
+   "source": "CrackTarget current affairs, 12 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-12-december-2026/",
+   "exam": "IRFC = 15th Maharatna and first Railway PSU (DPE order 11 Dec 2026); Navratna since Mar 2025; FY26 PAT ₹7,009 cr, zero NPA."
+  },
+  {
+   "aud": "adults",
+   "cat": "Banking",
+   "place": "Mumbai · India",
+   "title": "NABARD and AIIB sign a US$200 million loan for India's green energy transition.",
+   "summary": "NABARD signed a US$200 million loan agreement with the Asian Infrastructure Investment Bank (AIIB). The money will support renewable energy, energy storage, power transmission and distribution, smart metering, and electric and hydrogen transport.",
+   "gk": "NABARD (National Bank for Agriculture and Rural Development) was set up on 12 July 1982 and is headquartered in Mumbai. AIIB is headquartered in Beijing and began operations in 2016; India is its second-largest shareholder after China.",
+   "source": "Topprs daily current affairs notes, 12 Dec 2026",
+   "url": "https://www.topprs.in/2026/12/daily-current-affairs-notes-12-december.html",
+   "exam": "NABARD-AIIB: US$200 mn green-transition loan (RE, storage, T&D, smart meters, EV & hydrogen transport). NABARD est. 1982, Mumbai; AIIB HQ Beijing."
+  },
+  {
+   "aud": "adults",
+   "cat": "Trade",
+   "place": "Jerusalem · Israel",
+   "title": "India and Israel complete the third round of free trade agreement talks.",
+   "summary": "The Commerce Ministry announced on 11 December that the third round of India-Israel FTA negotiations was held in Jerusalem from 6 to 9 December. The talks are based on terms of reference signed in November 2025; the first two rounds were held in New Delhi in February and July 2026. Trade in goods between the two countries was US$3.93 billion in 2025-26.",
+   "gk": "India and Israel established full diplomatic relations in 1992. Israel's currency is the new shekel. Recent Indian trade deals include ones with the UK (CETA) and the EFTA countries (TEPA).",
+   "source": "CrackTarget current affairs, 12 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-12-december-2026/",
+   "exam": "India-Israel FTA round 3: Jerusalem, 6-9 Dec 2026; ToR Nov 2025; bilateral merchandise trade US$3.93 bn (2025-26)."
+  },
+  {
+   "aud": "adults",
+   "cat": "Schemes",
+   "place": "Kolkata · West Bengal",
+   "title": "Jalvahak scheme widened: 35% cost incentive now also for barge operators on national waterways.",
+   "summary": "The Inland Waterways Authority of India (IWAI) explained the expanded Jalvahak Scheme to barge owners in Kolkata on 10 December. The 35% incentive on actual operating cost, earlier given to cargo owners, now also goes to vessel operators. It covers National Waterways 1, 2 and 16, the Indo-Bangladesh Protocol route, and Indian-flagged ships carrying export cargo to Bangladesh. The meeting was chaired by IWAI Chairman Sushil Kumar Lohani.",
+   "gk": "NW-1 is the Ganga-Bhagirathi-Hooghly system (Haldia to Prayagraj), NW-2 is the Brahmaputra and NW-16 is the Barak river. IWAI was set up in 1986, is headquartered in Noida, and works under the Ministry of Ports, Shipping and Waterways.",
+   "source": "CrackTarget current affairs, 12 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-12-december-2026/",
+   "exam": "Jalvahak: 35% incentive on operating expenditure, now for vessel operators too; NW-1, 2, 16 + IBP route; IWAI chief Sushil Kumar Lohani."
+  },
+  {
+   "aud": "adults",
+   "cat": "Social Justice",
+   "place": "New Delhi · India",
+   "title": "Centre and Delhi government launch push for a 'beggary-free Delhi' under the SMILE scheme.",
+   "summary": "A programme titled 'Advancing to a Bhiksha Vritti Mukt Delhi' was held on 12 December at the Dr. Ambedkar International Centre, New Delhi. It was organised by the Ministry of Social Justice and Empowerment with Delhi's Social Welfare Department, under the SMILE scheme's sub-scheme for people engaged in begging. Union Minister Dr. Virendra Kumar was chief guest and Delhi Chief Minister Rekha Gupta was special guest.",
+   "gk": "SMILE stands for Support for Marginalized Individuals for Livelihood and Enterprise. It has two sub-schemes: one for the welfare of transgender persons and one for the rehabilitation of people engaged in begging. The aim is a 'Bhiksha Vritti Mukt Bharat' (beggary-free India).",
+   "source": "CrackTarget current affairs, 12 Dec 2026; Topprs",
+   "url": "https://cracktarget.com/current-affairs-12-december-2026/",
+   "exam": "SMILE (MoSJE): 'Bhiksha Vritti Mukt Delhi' programme, 12 Dec 2026; Minister Dr Virendra Kumar; Delhi CM Rekha Gupta."
+  }
+ ],
+ "quiz": [
+  {
+   "headline": 1,
+   "q": "What share of India-Canada trade will see tariffs cut or removed under the new deal?",
+   "options": [
+    "About 50%",
+    "About 75%",
+    "More than 95%",
+    "Exactly 60%"
+   ],
+   "answer": 2,
+   "explain": "Carney said tariffs on more than 95% of trade will be cut or eliminated."
+  },
+  {
+   "headline": 2,
+   "q": "In which year was the India-Bangladesh Ganga Water Treaty signed?",
+   "options": [
+    "1996",
+    "1971",
+    "1974",
+    "2011"
+   ],
+   "answer": 0,
+   "explain": "It was signed on 12 December 1996 for 30 years."
+  },
+  {
+   "headline": 3,
+   "q": "Dholavira, named a Best Tourism Village 2026, belongs to which ancient civilisation?",
+   "options": [
+    "Vedic",
+    "Mauryan",
+    "Gupta",
+    "Harappan (Indus Valley)"
+   ],
+   "answer": 3,
+   "explain": "Dholavira was a Harappan city and became a UNESCO World Heritage Site in 2021."
+  },
+  {
+   "headline": 4,
+   "q": "Which place in Himachal Pradesh recorded minus 9.2°C?",
+   "options": [
+    "Shimla",
+    "Keylong",
+    "Manali",
+    "Dharamshala"
+   ],
+   "answer": 1,
+   "explain": "Keylong, in Lahaul-Spiti, recorded minus 9.2°C."
+  },
+  {
+   "headline": 5,
+   "q": "Which institute's researchers reported the record ice loss at Drang Drung glacier?",
+   "options": [
+    "IIT Bombay",
+    "IISc Bengaluru",
+    "IIT Indore",
+    "ISRO"
+   ],
+   "answer": 2,
+   "explain": "IIT Indore researchers estimated a loss of 90.2 million tonnes in 2025-26."
+  },
+  {
+   "headline": 6,
+   "q": "Which city is hosting the Khelo India Youth Games 2026?",
+   "options": [
+    "Hyderabad",
+    "Bhopal",
+    "Patna",
+    "Guwahati"
+   ],
+   "answer": 0,
+   "explain": "The Games opened on 11 December at LB Stadium, Hyderabad."
+  },
+  {
+   "headline": 7,
+   "q": "How much will Reliance pay to settle the KG Basin gas dispute?",
+   "options": [
+    "₹6,371 crore",
+    "₹10,000 crore",
+    "₹21,000 crore",
+    "₹16,371 crore"
+   ],
+   "answer": 3,
+   "explain": "RIL will pay ₹16,371 crore in two equal instalments."
+  },
+  {
+   "headline": 8,
+   "q": "IRFC is now India's ____ Maharatna CPSE.",
+   "options": [
+    "10th",
+    "15th",
+    "12th",
+    "20th"
+   ],
+   "answer": 1,
+   "explain": "IRFC became the 15th Maharatna and the first Railway PSU with this status."
+  },
+  {
+   "headline": 9,
+   "q": "Where is the Asian Infrastructure Investment Bank (AIIB) headquartered?",
+   "options": [
+    "Manila",
+    "Singapore",
+    "Beijing",
+    "Tokyo"
+   ],
+   "answer": 2,
+   "explain": "AIIB is based in Beijing; ADB is based in Manila."
+  },
+  {
+   "headline": 10,
+   "q": "Where was the third round of India-Israel FTA talks held?",
+   "options": [
+    "Jerusalem",
+    "New Delhi",
+    "Tel Aviv",
+    "Mumbai"
+   ],
+   "answer": 0,
+   "explain": "Round 3 was held in Jerusalem from 6 to 9 December."
+  },
+  {
+   "headline": 11,
+   "q": "Under the expanded Jalvahak scheme, what incentive is given on operating expenditure?",
+   "options": [
+    "10%",
+    "20%",
+    "50%",
+    "35%"
+   ],
+   "answer": 3,
+   "explain": "A 35% incentive on actual operating cost, now also for vessel operators."
+  },
+  {
+   "headline": 12,
+   "q": "What does SMILE stand for?",
+   "options": [
+    "Scheme for Minorities' Income and Literacy Enhancement",
+    "Support for Marginalized Individuals for Livelihood and Enterprise",
+    "Social Mission for Inclusive Livelihood and Employment",
+    "Skilling Mission for Inclusive Learning and Earning"
+   ],
+   "answer": 1,
+   "explain": "SMILE = Support for Marginalized Individuals for Livelihood and Enterprise."
+  }
+ ],
+ "ai": [
+  {
+   "aud": "students",
+   "place": "New Delhi · India",
+   "title": "AI-Ready Education Conclave: young innovator says India should lead the world in AI education.",
+   "summary": "Digit held the AI-Ready Education Conclave 2026 at The Lalit, New Delhi, on 10 December, with leaders from over 100 schools, colleges and universities such as JNU, Delhi University and Ashoka University. Teenage AI innovator Raul John Aju said AI can help teachers understand each student's strengths and weaknesses, and that exams do not always show what a child has really learned. He said his learning-games app ThinkCraft crossed 50,000 users in two to three months, and urged students to use AI as a helper, not something to depend on completely.",
+   "gk": "The theme was 'Shaping the future of education with AI'. Other topics were honest assessment in the age of generative AI and training teachers in AI.",
+   "source": "Digit, 10 Dec 2026",
+   "url": "https://www.digit.in/news/general/india-should-lead-in-ai-education-ai-prodigy-raul-joh-aju-at-digit-ai-education-conclave.html",
+   "quiz": {
+    "q": "What did Raul John Aju say students should treat AI as?",
+    "options": [
+     "A replacement for teachers",
+     "A collaborative helper",
+     "A way to skip exams",
+     "A toy"
+    ],
+    "answer": 1,
+    "explain": "He said AI should be used as a collaborative tool, not depended on completely."
+   }
+  },
+  {
+   "aud": "students",
+   "place": "New Delhi · India",
+   "title": "Delhi High Court questions a judge after a court order is found with leftover AI-style placeholder text.",
+   "summary": "On 10 December, Justice Girish Kathpalia of the Delhi High Court asked an Additional Sessions Judge to explain an order that appeared to have been drafted with AI help, because paragraph 8 still had unfinished placeholder text in square brackets. The judge must send comments in a sealed cover within a week, and the trial has been paused. The case will be heard again on 20 January 2027. The lesson for students: always read and check anything an AI tool writes for you before you hand it in.",
+   "gk": "Under the Constitution, every state's High Court supervises the courts below it. The Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023 replaced the Code of Criminal Procedure from 1 July 2024.",
+   "source": "Bar and Bench, 10 Dec 2026; LiveLaw",
+   "url": "https://www.barandbench.com/news/delhi-high-court-seeks-explanation-from-sessions-judge-over-ai-prompt-in-order",
+   "quiz": {
+    "q": "Why did the Delhi High Court suspect the order was AI-drafted?",
+    "options": [
+     "It was in a foreign language",
+     "It was signed by a robot",
+     "It contained unfinished placeholder text",
+     "It was too short"
+    ],
+    "answer": 2,
+    "explain": "Paragraph 8 still had placeholder text in square brackets."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "Munich · Europe",
+   "title": "India ranks 18th in the world in AI-in-medicine patents, says European Patent Office study.",
+   "summary": "An EPO study based on its PATSTAT data, reported on 10 December, ranks India 18th worldwide in AI-driven medical patenting with 478 international patent families. India-based inventors worked on 339 foreign-owned inventions, against 53 cases of Indian firms using foreign inventors, making India the largest relative exporter of inventive talent in this field. Worldwide, such filings grew 22% a year from 2015 to 2024, diagnostics made up 57% of 2024 filings, and the US led with a 36% share.",
+   "gk": "The European Patent Office is headquartered in Munich, Germany. In India, patents are granted under the Patents Act, 1970, by the Controller General of Patents, Designs and Trade Marks.",
+   "source": "The Hindu via AF.net, 10 Dec 2026",
+   "url": "https://af.net/realtime/india-ranks-18th-in-ai-medical-patents-as-inventors-power-foreign-ip-epo/",
+   "exam": "EPO AI-in-medicine patents: India 18th (478 patent families); US leads (36%); diagnostics 57% of 2024 filings; filings +22%/yr (2015-24).",
+   "quiz": {
+    "q": "What is India's global rank in AI-in-medicine patenting in the EPO study?",
+    "options": [
+     "5th",
+     "9th",
+     "25th",
+     "18th"
+    ],
+    "answer": 3,
+    "explain": "India ranks 18th with 478 international patent families."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "Patna · Bihar",
+   "title": "Bihar makes AI training compulsory for 5.24 lakh government school teachers by 31 December.",
+   "summary": "Bihar's Education Department has told about 5.24 lakh teachers in 76,054 government schools to register on the iGOT Karmayogi portal (deadline 10 December) and complete at least one AI course by 31 December 2026. The order was issued on 4 December by Additional Chief Secretary C.K. Anil, and District Education Officers will track progress. Courses include 'Getting Started with ChatGPT for Educators' and 'Ethical Use of Artificial Intelligence'.",
+   "gk": "iGOT Karmayogi is the online learning platform of Mission Karmayogi, the National Programme for Civil Services Capacity Building launched in 2020.",
+   "source": "Global Education News, 5 Dec 2026",
+   "url": "https://globaleducationnews.org/ai-enters-government-classrooms-bihar-sets-training-deadline-for-5-24-lakh-teachers/",
+   "exam": "Bihar: mandatory AI course for ~5.24 lakh teachers (76,054 govt schools) on iGOT Karmayogi by 31 Dec 2026; order by ACS C.K. Anil.",
+   "quiz": {
+    "q": "On which portal must Bihar's teachers complete their AI course?",
+    "options": [
+     "iGOT Karmayogi",
+     "DIKSHA",
+     "SWAYAM",
+     "NISHTHA"
+    ],
+    "answer": 0,
+    "explain": "Teachers must register and finish a course on iGOT Karmayogi."
+   }
+  }
+ ],
+ "weather": {
+  "city": "Delhi-NCR",
+  "days": [
+   {
+    "date": "2026-12-13",
+    "condition": "Mainly clear; mist or shallow fog in the morning, moderate fog in a few places",
+    "max": 22,
+    "min": 9
+   },
+   {
+    "date": "2026-12-14",
+    "condition": "Mainly clear; shallow to moderate fog in the morning; colder night",
+    "max": 22,
+    "min": 8
+   },
+   {
+    "date": "2026-12-15",
+    "condition": "Mainly clear; shallow to moderate fog in the morning",
+    "max": 22,
+    "min": 8
+   },
+   {
+    "date": "2026-12-16",
+    "condition": "Mainly clear; mist or shallow fog in the morning",
+    "max": 23,
+    "min": 8
+   },
+   {
+    "date": "2026-12-17",
+    "condition": "Mainly clear; mist or shallow fog in the morning",
+    "max": 23,
+    "min": 8
+   }
+  ],
+  "facts": [
+   {
+    "label": "Sunrise",
+    "value": "about 07:05 (IMD gives 07:06 for 14 Dec)"
+   },
+   {
+    "label": "Sunset",
+    "value": "17:26 (IMD)"
+   },
+   {
+    "label": "Max on 12 Dec (Safdarjung)",
+    "value": "23.3 °C (IMD)"
+   },
+   {
+    "label": "Min on 12 Dec (Safdarjung)",
+    "value": "15.2 °C (IMD), 6.6 °C above normal"
+   }
+  ],
+  "note": "Skies clear after Saturday's drizzle and nights turn much colder: IMD expects minimums to fall 4-5 °C over the next few days, to about 7-9 °C, with fog every morning and no rain. IMD's forecast (issued 12 Dec, 8:45 pm) gives ranges only, so the mid-points are shown for all five days.",
+  "regions": [
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Punjab & Uttar Pradesh",
+    "outlook": "Dense to very dense fog in isolated places on 13 December; dense fog continues on 14 December."
+   },
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Delhi, Haryana & Chandigarh",
+    "outlook": "Dense fog likely in isolated places from 13 to 16 December; allow extra time for trains and flights."
+   },
+   {
+    "icon": "snow",
+    "alert": true,
+    "name": "Himachal Pradesh & Uttarakhand",
+    "outlook": "Cold wave in isolated pockets of Himachal (13-14 Dec) and Uttarakhand (14-15 Dec); rain or snow in the hills from 16 December."
+   },
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Rajasthan",
+    "outlook": "Cold wave likely in isolated pockets on 15-16 December, with dense fog in places on 13 December."
+   },
+   {
+    "icon": "storm",
+    "alert": true,
+    "name": "Assam & Meghalaya",
+    "outlook": "Thunderstorms with hail possible in isolated places on 13-14 December."
+   },
+   {
+    "icon": "snow",
+    "alert": false,
+    "name": "Jammu & Kashmir & Ladakh",
+    "outlook": "Light rain or snow likely on 16 and 18 December as weak western disturbances arrive."
+   }
+  ],
+  "source": "IMD Delhi daily forecast, issued 12 Dec 2026 (20:45 IST); IMD all-India bulletin, 12 Dec 2026 (13:25 IST)",
+  "url": "https://mausam.imd.gov.in/newdelhi/mcdata/delhi_forecast.pdf"
+ },
+ "aqi": {
+  "asOf": "Delhi: 303 on Saturday, 12 December (The Week; reading time not stated). Ghaziabad, Noida, Gurugram and Faridabad: no 12 December figures were found, so these are the latest available — Friday, 11 December readings from CPCB's Sameer app (via ETV Bharat) for Ghaziabad, Noida and Gurugram, and an AQI.in reading from 10 December for Faridabad.",
+  "cities": [
+   {
+    "name": "Ghaziabad",
+    "aqi": 209,
+    "home": true
+   },
+   {
+    "name": "Delhi",
+    "aqi": 303
+   },
+   {
+    "name": "Noida",
+    "aqi": 208
+   },
+   {
+    "name": "Gurugram",
+    "aqi": 233
+   },
+   {
+    "name": "Faridabad",
+    "aqi": 321
+   }
+  ],
+  "note": "Delhi's air slipped into 'very poor' on Saturday (303, up from 294), even after light drizzle. Newer figures for the NCR cities were not available this morning, so Ghaziabad (209), Noida (208) and Gurugram (233) are Friday's 'poor' readings and may have worsened since. GRAP Stage II was last reported in force across Delhi-NCR; no change has been announced. Colder, foggy, still mornings in the coming days can trap pollution, so children with asthma should avoid hard outdoor exercise early in the day.",
+  "source": "The Week, 12 Dec 2026; ETV Bharat (Sameer app data), 11 Dec 2026; Business Standard, 10 Dec 2026",
+  "url": "https://www.theweek.in/news/india/2026/12/12/delhi-ncr-weather-update-imd-predicts-more-showers-today-overall-aqi-dips-to-very-poor.html"
+ }
+}
