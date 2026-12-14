@@ -1,0 +1,501 @@
+{
+ "date": "2026-12-14",
+ "title": "President clears laws to enlarge Lok Sabha and enable delimitation; PM Modi heads to G20 summit in Miami; Delhi University moves to best-of-three CUET formula",
+ "updatedAt": "2026-12-14T06:00:00+05:30",
+ "morning": {
+  "greeting": "Good morning!",
+  "line": "It's Monday, 14 December, a fresh school week. Delhi-NCR starts the day under fog and a sharp chill, so leave a little early and wrap up warm.",
+  "thought": "Small savings add up. Switching off one fan or one light may look tiny, but a habit repeated by a whole school can power a village.",
+  "day": {
+   "name": "National Energy Conservation Day (14 December)",
+   "about": "India observes National Energy Conservation Day every year on 14 December to remind people to use energy wisely and avoid waste. It is led by the Bureau of Energy Efficiency (BEE) under the Ministry of Power, which was set up under the Energy Conservation Act, 2001. Saving electricity also cuts pollution and saves money."
+  },
+  "word": {
+   "word": "Delimitation",
+   "meaning": "(noun) the act of fixing or redrawing the boundaries of election constituencies, usually based on population.",
+   "example": "The new laws enable fresh delimitation of Lok Sabha and Assembly constituencies."
+  },
+  "task": "Do an 'energy audit' of your classroom: count the lights and fans, note how many are on when not needed, and suggest three ways your class can save electricity this week."
+ },
+ "headlines": [
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "New Delhi · India",
+   "title": "President gives assent to laws that will enlarge the Lok Sabha and state assemblies by 50% and enable delimitation.",
+   "summary": "President Droupadi Murmu gave her assent on 12 December to a package of three laws passed by Parliament. They provide for a 50% increase in the number of seats in the Lok Sabha and in state legislative assemblies, help bring in one-third reservation for women, and allow fresh delimitation (redrawing) of parliamentary and Assembly constituencies. Rules, notifications and administrative preparation are still needed before the changes are rolled out.",
+   "gk": "Assent means the President's formal approval; a Bill becomes an Act only after it. Delimitation in India is carried out by a Delimitation Commission. One-third reservation for women in the Lok Sabha and assemblies was first provided by the Nari Shakti Vandan Adhiniyam, 2023, to take effect after delimitation.",
+   "source": "Indian Opinion (citing Telangana Today and Jagran Josh), 13 Dec 2026",
+   "url": "https://indianopinion.org/president-assents-to-laws-expanding-parliament-and-enabling-delimitation/"
+  },
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "Miami · USA",
+   "title": "PM Modi leaves Canada for the G20 Leaders' Summit in Miami, with an India-US trade deal on the agenda.",
+   "summary": "Prime Minister Narendra Modi left Ottawa for Miami in the United States on 13 December, the third stop of his four-nation tour. He will attend the 21st G20 Leaders' Summit on 14 and 15 December and is expected to hold talks with US President Donald Trump and other leaders on the sidelines. A proposed India-US trade agreement is in focus. Belgium will be his next stop after the US. In Canada, he held talks with Prime Minister Mark Carney.",
+   "gk": "The G20 (Group of Twenty) was formed in 1999 and brings together major economies. India hosted the G20 summit in New Delhi in September 2023, where the African Union became a permanent member. Brussels, Belgium's capital, is the headquarters of the European Union.",
+   "source": "UNI, 13 Dec 2026",
+   "url": "https://www.uniindia.com/national/external-canada-modi-departure/276411"
+  },
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "Delhi · India",
+   "title": "Delhi University switches to a 'best of three' CUET formula for undergraduate admissions from 2027-28.",
+   "summary": "Delhi University's Executive Council has approved a best-of-three formula for CUET-based undergraduate admissions from the 2027-28 session, replacing the best-of-four system that needed a language paper. All 37 CUET subjects will be treated equally, but students must still have passed at least one language in Class 12. Mathematics will become compulsory for BCom (Honours) and for BA combinations with Economics from 2029-30, and overall postgraduate intake will rise by 10%.",
+   "gk": "CUET (Common University Entrance Test) is conducted by the National Testing Agency (NTA) and was introduced for central universities in 2022. Delhi University was founded in 1922.",
+   "source": "Indian Opinion (citing The Hindu, Indian Express, Hindustan Times), 13 Dec 2026",
+   "url": "https://indianopinion.org/delhi-university-adopts-best-of-three-cuet-formula-from-2027-28/"
+  },
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "New Delhi · India",
+   "title": "Messaging apps must link every account to the user's SIM card from 1 January 2027.",
+   "summary": "Under a Department of Telecommunications (DoT) directive set out in a PIB release on 12 December, messaging app providers in India must link accounts to the SIM card they were registered with from 1 January 2027, and must have the system ready by 31 December 2026. New accounts will need an active linked SIM. For existing accounts, apps will check whether the registered SIM is in the phone; users who fail the check will get help before phased restrictions or logout. Web and desktop use will continue if linked to a SIM-bound phone. The aim is to stop misuse of mobile numbers and cybercrime.",
+   "gk": "DoT works under the Ministry of Communications. Cyber fraud can be reported on the national helpline 1930 or at cybercrime.gov.in. The Sanchar Saathi portal lets citizens check and block mobile connections taken in their name.",
+   "source": "Indian Opinion (citing PIB, Fonearena, Pragativadi), 13 Dec 2026",
+   "url": "https://indianopinion.org/messaging-apps-must-bind-accounts-to-sims-from-1-january/"
+  },
+  {
+   "aud": "students",
+   "cat": "Science/Environment",
+   "place": "North India",
+   "title": "IMD warns of 'cold day' conditions and dense fog across Delhi, Punjab and Haryana; cold wave ahead for Rajasthan.",
+   "summary": "In its bulletin of 13 December, the India Meteorological Department (IMD) forecast cold-day conditions in Punjab, Haryana, Chandigarh and Delhi on 13-14 December, with very dense fog on these two days and dense fog again from 15 to 17 December. Minimum temperatures in northwest India are expected to fall by 3-4°C until 15 December. A cold wave is likely in parts of Himachal Pradesh (13-14 Dec), Uttarakhand (14-15 Dec) and Rajasthan (15-16 Dec). Dense fog is also likely in Uttar Pradesh, Bihar, Odisha and the Northeast.",
+   "gk": "A 'cold day' is declared when the day's maximum temperature stays well below normal, so even the afternoon feels cold. Fog forms when moist air near the ground cools and water vapour condenses into tiny droplets. IMD was set up in 1875 and works under the Ministry of Earth Sciences.",
+   "source": "The Week, 13 Dec 2026; India.com, 13 Dec 2026 (both citing the IMD bulletin)",
+   "url": "https://www.theweek.in/news/india/2026/12/13/cold-wave-awaits-northwest-india-dense-fog-in-northeast-what-imd-weather-bulletin.html"
+  },
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "Visakhapatnam · Andhra Pradesh",
+   "title": "Sri Lanka chase 341 to beat India by six wickets in the first ODI despite centuries from Rohit and Kohli.",
+   "summary": "In the first one-day international at Visakhapatnam on 13 December, India scored 340 with centuries from Rohit Sharma and Virat Kohli. Sri Lanka chased the target easily, reaching 345 for four in 42.1 overs with 47 balls to spare. Captain Kusal Mendis hit 123 off 95 balls, and Pavan Rathnayake also scored a century. India captain Shubman Gill said the team failed to build a big finish in the last 10 overs.",
+   "gk": "In an ODI each team bats for up to 50 overs. Visakhapatnam (Vizag) is a port city on the Bay of Bengal in Andhra Pradesh. Sri Lanka won the ODI World Cup in 1996.",
+   "source": "UNI, 13 Dec 2026",
+   "url": "https://www.uniindia.com/sports/sports-first-odi-sri-lanka-vs-india-lose/276387"
+  },
+  {
+   "aud": "adults",
+   "cat": "Economy",
+   "place": "Manila · Philippines",
+   "title": "ADB raises India's FY27 GDP growth forecast to 7.1%.",
+   "summary": "In its Asian Development Outlook for December 2026, the Asian Development Bank raised India's growth forecast for FY27 by 10 basis points to 7.1%, from 7%. The FY28 forecast stays at 7.1%. It raised its FY27 retail inflation estimate to 5.2% (from 5%) and put FY28 inflation at 4.3%. Risks named include energy prices, trade policy uncertainty and a stronger-than-expected El Niño.",
+   "gk": "ADB was set up in 1966 and is headquartered in Manila, Philippines. Its flagship report is the Asian Development Outlook. 100 basis points = 1 percentage point.",
+   "source": "AffairsCloud current affairs, 11 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-11-december-2026/",
+   "exam": "ADB ADO Dec 2026: India FY27 GDP 7.1% (up 10 bps), FY28 7.1%; FY27 CPI 5.2%, FY28 4.3%; South Asia 6.4% (CY26, CY27)."
+  },
+  {
+   "aud": "adults",
+   "cat": "Schemes",
+   "place": "New Delhi · India",
+   "title": "Cabinet approves Sagarmala 2.0 with ₹8,872.85 crore for 10 years.",
+   "summary": "The Union Cabinet approved the second edition of the Sagarmala scheme with an outlay of ₹8,872.85 crore for FY27 to FY36. It will fund state governments, Union Territories, major ports and other agencies to strengthen ports, coastal connectivity and port-led development, in line with Maritime India Vision 2030 and Maritime Amrit Kaal Vision 2047. Projects will be chosen in challenge mode, with funding of up to 50% of cost (up to 100% for island development). Its five pillars are port-led development, island development, coastal community development and coastal shipping, port modernisation, and port connectivity.",
+   "gk": "The original Sagarmala Programme was launched in 2015 under what is now the Ministry of Ports, Shipping and Waterways.",
+   "source": "AffairsCloud current affairs, 11 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-11-december-2026/",
+   "exam": "Sagarmala 2.0: ₹8,872.85 cr, FY27-FY36; challenge mode; up to 50% funding (100% for islands); 5 pillars."
+  },
+  {
+   "aud": "adults",
+   "cat": "Appointments",
+   "place": "New Delhi · India",
+   "title": "Deputy NSA Pavan Kapoor appointed India's next Foreign Secretary.",
+   "summary": "The Appointments Committee of the Cabinet has named Deputy National Security Adviser Pavan Kapoor as the next Foreign Secretary. He will succeed Vikram Misri, who has held the post since 15 July 2024, and take charge on 30 December 2026, with service till 29 December 2028 or until further orders. Kapoor, a 1990-batch IFS officer, has served as India's ambassador to Israel, the UAE and Russia.",
+   "gk": "The Foreign Secretary is the senior-most civil servant in the Ministry of External Affairs. The Appointments Committee of the Cabinet (ACC) is chaired by the Prime Minister.",
+   "source": "AffairsCloud current affairs, 11 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-11-december-2026/",
+   "exam": "Pavan Kapoor (IFS 1990) = next Foreign Secretary from 30 Dec 2026, succeeds Vikram Misri; ex-Ambassador to Israel, UAE, Russia."
+  },
+  {
+   "aud": "adults",
+   "cat": "Banking",
+   "place": "New Delhi · India",
+   "title": "NaBFID and World Bank's MIGA team up to raise up to US$1 billion for clean energy.",
+   "summary": "On 8 December, the National Bank for Financing Infrastructure and Development (NaBFID) partnered with the Multilateral Investment Guarantee Agency (MIGA) to mobilise up to US$1 billion (about ₹9,254 crore) for clean energy. MIGA will guarantee loans for up to 15 years from Citi (US$400 million), HSBC (US$300 million), J.P. Morgan (US$200 million) and MUFG Bank (US$100 million). The money is expected to support 2.4 GW of solar power and 2.0 GWh of battery energy storage.",
+   "gk": "NaBFID was set up under the NaBFID Act, 2021, and works under the Department of Financial Services, Ministry of Finance. MIGA, founded in 1988, is a World Bank Group member headquartered in Washington, D.C.",
+   "source": "AffairsCloud current affairs, 11 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-11-december-2026/",
+   "exam": "NaBFID-MIGA: up to US$1 bn clean energy; guarantees up to 15 yrs; Citi 400, HSBC 300, JP Morgan 200, MUFG 100 (US$ mn); 2.4 GW solar + 2.0 GWh BESS."
+  },
+  {
+   "aud": "adults",
+   "cat": "Awards",
+   "place": "Manila · Philippines",
+   "title": "Wockhardt Foundation's Dr Huzaifa Khorakiwala receives the Gusi Peace Prize 2026.",
+   "summary": "Dr Huzaifa Khorakiwala, CEO of the Wockhardt Foundation, received the Gusi Peace Prize 2026 in the Humanitarianism category at a ceremony in Manila. Seventeen people and organisations from 14 countries and territories were honoured; the other Indian winner was Mahavir International. His foundation's Mobile 1000 programme has served over 40 million patients in 12 years through 210 mobile clinics in 21 states.",
+   "gk": "The Gusi Peace Prize is presented by the Gusi Peace Prize Foundation in the Philippines and is sometimes called Asia's 'Nobel Peace Prize'. Manila is the capital of the Philippines.",
+   "source": "AffairsCloud current affairs, 11 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-11-december-2026/",
+   "exam": "Gusi Peace Prize 2026 (Manila): Dr Huzaifa Khorakiwala (Humanitarianism) & Mahavir International from India; 17 honourees, 14 countries."
+  },
+  {
+   "aud": "adults",
+   "cat": "Polity",
+   "place": "Bhopal · Madhya Pradesh",
+   "title": "Madhya Pradesh to implement its Uniform Civil Code from 1 January 2027.",
+   "summary": "Chief Minister Mohan Yadav said the state's Uniform Civil Code will come into force on 1 January 2027, after President Droupadi Murmu gave assent to the 2026 Bill passed by the Assembly on 21 July. It will take effect once the state notifies it. The law bans polygamy, triple talaq and nikah halala, and makes registration of marriages, divorces and live-in relationships compulsory; marriages must be registered within 60 days. The state cabinet may approve draft rules at a meeting in Chitrakoot on 21 December.",
+   "gk": "Article 44 (a Directive Principle) asks the State to try to secure a Uniform Civil Code for citizens. Uttarakhand became the first state to implement a UCC, on 27 January 2025. Goa follows a civil code dating from Portuguese rule.",
+   "source": "Indian Opinion (citing Mid-day, Deccan Chronicle), 12-13 Dec 2026",
+   "url": "https://indianopinion.org/madhya-pradesh-ucc-gets-assent-january-1-start-possible/",
+   "exam": "MP UCC: in force from 1 Jan 2027 (CM Mohan Yadav); Bill passed 21 Jul 2026, Presidential assent; marriage registration within 60 days. UCC = Article 44 (DPSP)."
+  }
+ ],
+ "quiz": [
+  {
+   "headline": 1,
+   "q": "By how much will the strength of the Lok Sabha and state assemblies increase under the new laws?",
+   "options": [
+    "25%",
+    "33%",
+    "50%",
+    "100%"
+   ],
+   "answer": 2,
+   "explain": "The laws provide for a 50% increase in seats."
+  },
+  {
+   "headline": 2,
+   "q": "Which city is hosting the G20 Leaders' Summit that PM Modi is attending on 14-15 December?",
+   "options": [
+    "Miami",
+    "Ottawa",
+    "Brussels",
+    "New York"
+   ],
+   "answer": 0,
+   "explain": "Modi flew from Ottawa to Miami for the 21st G20 summit."
+  },
+  {
+   "headline": 3,
+   "q": "From 2027-28, Delhi University will calculate CUET merit using the best of how many subjects?",
+   "options": [
+    "Two",
+    "Four",
+    "Five",
+    "Three"
+   ],
+   "answer": 3,
+   "explain": "DU replaced best-of-four with best-of-three."
+  },
+  {
+   "headline": 4,
+   "q": "From which date must messaging app accounts be linked to the user's SIM card?",
+   "options": [
+    "15 August 2026",
+    "1 January 2027",
+    "26 January 2027",
+    "1 April 2027"
+   ],
+   "answer": 1,
+   "explain": "The DoT directive applies from 1 January 2027."
+  },
+  {
+   "headline": 5,
+   "q": "A 'cold day' is declared when ______.",
+   "options": [
+    "It snows in the plains",
+    "The minimum temperature is above normal",
+    "The maximum (day) temperature stays well below normal",
+    "There is heavy rain"
+   ],
+   "answer": 2,
+   "explain": "On a cold day even the afternoon temperature is well below normal."
+  },
+  {
+   "headline": 6,
+   "q": "Who captained Sri Lanka and scored 123 in the first ODI at Visakhapatnam?",
+   "options": [
+    "Kusal Mendis",
+    "Pavan Rathnayake",
+    "Wanindu Hasaranga",
+    "Charith Asalanka"
+   ],
+   "answer": 0,
+   "explain": "Captain Kusal Mendis made 123 off 95 balls."
+  },
+  {
+   "headline": 7,
+   "q": "What is ADB's revised FY27 GDP growth forecast for India?",
+   "options": [
+    "6.5%",
+    "7.1%",
+    "7.5%",
+    "6.8%"
+   ],
+   "answer": 1,
+   "explain": "ADB raised it by 10 basis points to 7.1%."
+  },
+  {
+   "headline": 8,
+   "q": "What is the outlay of Sagarmala 2.0?",
+   "options": [
+    "₹5,000 crore",
+    "₹12,000 crore",
+    "₹8,872.85 crore",
+    "₹30,000 crore"
+   ],
+   "answer": 2,
+   "explain": "₹8,872.85 crore for 10 years, FY27-FY36."
+  },
+  {
+   "headline": 9,
+   "q": "Whom will Pavan Kapoor succeed as Foreign Secretary?",
+   "options": [
+    "S. Jaishankar",
+    "Harsh Vardhan Shringla",
+    "Ajit Doval",
+    "Vikram Misri"
+   ],
+   "answer": 3,
+   "explain": "Vikram Misri has been Foreign Secretary since July 2024."
+  },
+  {
+   "headline": 10,
+   "q": "MIGA, which partnered with NaBFID, is a member of which group?",
+   "options": [
+    "World Bank Group",
+    "Asian Development Bank",
+    "IMF",
+    "New Development Bank"
+   ],
+   "answer": 0,
+   "explain": "MIGA is part of the World Bank Group."
+  },
+  {
+   "headline": 11,
+   "q": "In which category did Dr Huzaifa Khorakiwala win the Gusi Peace Prize 2026?",
+   "options": [
+    "Literature",
+    "Humanitarianism",
+    "Science",
+    "Sports"
+   ],
+   "answer": 1,
+   "explain": "He was honoured for humanitarian service."
+  },
+  {
+   "headline": 12,
+   "q": "Which Article of the Constitution deals with a Uniform Civil Code?",
+   "options": [
+    "Article 21",
+    "Article 370",
+    "Article 32",
+    "Article 44"
+   ],
+   "answer": 3,
+   "explain": "Article 44 is a Directive Principle on the UCC."
+  }
+ ],
+ "ai": [
+  {
+   "aud": "students",
+   "place": "USA · Global",
+   "title": "Google will switch off Search and Gemini AI for school students' accounts unless schools turn them on.",
+   "summary": "From early 2027, Google will turn off Search, the Gemini chatbot, Gemini Notebook and Gemini in Classroom for school-managed student accounts unless a school administrator switches them on. Google says it cannot turn off only the AI Overviews while keeping Search, so schools face a hard choice. Large districts such as Los Angeles and New York City are using outside filters to block AI summaries but keep Search, and some districts have built their own tools. More than 50 education groups have written to Google asking for Search without AI tools.",
+   "gk": "Gemini is Google's family of AI models and its chatbot. 'K-12' is the US term for school from kindergarten to Class 12.",
+   "source": "Michigan Advance (The Conversation), 12 Dec 2026; Education Week, 10 Dec 2026",
+   "url": "https://michiganadvance.com/2026/12/12/no-ai-no-search-googles-announcement-gives-school-districts-a-tough-choice/",
+   "quiz": {
+    "q": "Which Google tools will be off by default for school student accounts from early 2027?",
+    "options": [
+     "Only YouTube",
+     "Search and Gemini AI tools",
+     "Gmail and Drive",
+     "Google Maps"
+    ],
+    "answer": 1,
+    "explain": "Search, Gemini, Gemini Notebook and Gemini in Classroom will be off unless admins enable them."
+   }
+  },
+  {
+   "aud": "students",
+   "place": "Ahmedabad · Gujarat",
+   "title": "Gujarat CM: students must learn AI skills along with earning degrees.",
+   "summary": "Gujarat Chief Minister Bhupendra Patel said students must gain skills in modern technologies like Artificial Intelligence along with their academic degrees and cultural values. He spoke on 8 December while opening the new K.M.P. International School campus at Isanpur (Mota), Ahmedabad, built at a cost of about ₹16.16 crore and following the CBSE curriculum. Minister of State for Education Rivaba Jadeja said the school would combine value-based and skill-based learning.",
+   "gk": "CBSE has asked its schools to introduce Computational Thinking and AI for Classes 3 to 8 from the 2026-27 session. Gandhinagar is Gujarat's capital.",
+   "source": "The Hawk (IANS), 8 Dec 2026; Millennium Post, 9 Dec 2026",
+   "url": "https://www.thehawk.in/news/states-and-uts/gujarat/students-must-learn-ai-skills-not-just-earn-academic-degrees-gujarat-cm",
+   "quiz": {
+    "q": "Under CBSE's direction, Computational Thinking and AI are being introduced for which classes from 2026-27?",
+    "options": [
+     "Classes 9-12",
+     "Classes 1-2",
+     "Classes 3-8",
+     "Only Class 11"
+    ],
+    "answer": 2,
+    "explain": "CBSE directed schools to introduce CT and AI for Classes 3 to 8."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "Boston · USA",
+   "title": "'Teach both, test both': economist argues banning AI in schools isn't the answer.",
+   "summary": "In a Boston Globe column on 13 December, economist Daniel Susskind compared today's fear of AI in classrooms with the 1986 protest by US maths teachers against calculators. He suggests a 'teach both, test both' approach, like the calculator and non-calculator papers used in England since the 1980s, so students learn skills both with and without AI. He criticises New York City's ban on generative AI in public schools up to Class 8, and argues AI tutors could give the one-on-one help that research by Benjamin Bloom showed works best.",
+   "gk": "Benjamin Bloom's '2 sigma problem' (1984) found that one-on-one tutored students did far better than those taught in regular classes. Bloom is also known for Bloom's Taxonomy of learning objectives.",
+   "source": "The Boston Globe (opinion), 13 Dec 2026",
+   "url": "https://bostonglobe.com/2026/12/13/opinion/ai-education-teaching-math-tutor",
+   "exam": "Assessment idea: 'teach both, test both' (with and without AI), modelled on calculator/non-calculator papers; Bloom's 2-sigma tutoring research.",
+   "quiz": {
+    "q": "Daniel Susskind compares today's AI debate in schools with teachers' past protests against which tool?",
+    "options": [
+     "Television",
+     "Ballpoint pens",
+     "Internet",
+     "Calculators"
+    ],
+    "answer": 3,
+    "explain": "He recalls the 1986 Washington protest by maths teachers against calculators."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "Hyderabad · Telangana",
+   "title": "Telangana's SHAKTI department and Meta to train 1 lakh women in AI skills.",
+   "summary": "Telangana's SHAKTI department signed an MoU with Meta at the Invest Telangana Global summit to train one lakh women in artificial intelligence skills. Separately, SEBI and Meta launched 'Scam Alert', an optional WhatsApp feature that warns users when a message from an unknown number may be linked to a scam.",
+   "gk": "Meta owns Facebook, Instagram and WhatsApp. SEBI (Securities and Exchange Board of India) was set up in 1988 and became a statutory body in 1992; it is headquartered in Mumbai.",
+   "source": "AffairsCloud current affairs, 11 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-11-december-2026/",
+   "exam": "Telangana SHAKTI-Meta MoU: AI skilling for 1 lakh women; SEBI-Meta 'Scam Alert' on WhatsApp.",
+   "quiz": {
+    "q": "How many women will be trained in AI skills under the Telangana SHAKTI-Meta MoU?",
+    "options": [
+     "1 lakh",
+     "10,000",
+     "5 lakh",
+     "1 crore"
+    ],
+    "answer": 0,
+    "explain": "The MoU aims to train one lakh women in AI skills."
+   }
+  }
+ ],
+ "weather": {
+  "city": "Delhi-NCR",
+  "days": [
+   {
+    "date": "2026-12-14",
+    "condition": "Dense to very dense fog in the morning; mainly clear later; cold day possible",
+    "max": 22,
+    "min": 8
+   },
+   {
+    "date": "2026-12-15",
+    "condition": "Dense fog in the morning, then mainly clear",
+    "max": 22,
+    "min": 8
+   },
+   {
+    "date": "2026-12-16",
+    "condition": "Dense fog in the morning, then mainly clear",
+    "max": 23,
+    "min": 8
+   },
+   {
+    "date": "2026-12-17",
+    "condition": "Dense fog in the morning, then mainly clear",
+    "max": 23,
+    "min": 8
+   },
+   {
+    "date": "2026-12-18",
+    "condition": "Mist or shallow fog in the morning; mainly clear (estimated)",
+    "max": 23,
+    "min": 8
+   }
+  ],
+  "facts": [
+   {
+    "label": "Sunrise",
+    "value": "about 07:06 (IMD)"
+   },
+   {
+    "label": "Sunset",
+    "value": "about 17:26 (IMD)"
+   },
+   {
+    "label": "Max on 12 Dec (Safdarjung)",
+    "value": "23.3 °C, 0.3 °C above normal"
+   },
+   {
+    "label": "Min on 12 Dec (Safdarjung)",
+    "value": "15.2 °C, 6.6 °C above normal"
+   }
+  ],
+  "note": "Nights are turning much colder: IMD expects minimums in northwest India to drop 3-4 °C until 15 December, with very dense fog on 13-14 December and dense fog again on 15-17 December. IMD also flags 'cold day' conditions in Delhi on 13-14 December, so today's afternoon may stay colder than the figure shown. Temperatures for 14-17 December are mid-points of IMD's ranges from its 12 December forecast; 18 December is estimated. Sunday's (13 Dec) observed readings were not available this morning, so 12 December figures are shown.",
+  "regions": [
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Delhi, Punjab, Haryana & Chandigarh",
+    "outlook": "Cold-day conditions on 13-14 December; very dense fog on 13-14 December and dense fog from 15 to 17 December."
+   },
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Uttar Pradesh & Bihar",
+    "outlook": "Dense fog likely in east and west UP on 14-16 December and in Bihar on 14-15 December."
+   },
+   {
+    "icon": "snow",
+    "alert": true,
+    "name": "Himachal Pradesh & Uttarakhand",
+    "outlook": "Cold wave in isolated pockets (Himachal 13-14 Dec, Uttarakhand 14-15 Dec); rain or snow in the hills from 16 December."
+   },
+   {
+    "icon": "sun",
+    "alert": true,
+    "name": "Rajasthan",
+    "outlook": "Mostly dry, but a cold wave is likely in isolated pockets on 15-16 December."
+   },
+   {
+    "icon": "storm",
+    "alert": true,
+    "name": "Northeast India",
+    "outlook": "Rain in Arunachal Pradesh with isolated heavy falls on 13-14 December; isolated hail possible; dense fog in Assam and Meghalaya on 14-17 December."
+   },
+   {
+    "icon": "snow",
+    "alert": false,
+    "name": "Jammu & Kashmir & Ladakh",
+    "outlook": "Light rain or snow likely on 16 and 18-19 December."
+   }
+  ],
+  "source": "IMD all-India bulletin of 13 Dec 2026 (via The Week and India.com); IMD Delhi forecast issued 12 Dec 2026; The Tribune, 13 Dec 2026",
+  "url": "https://www.theweek.in/news/india/2026/12/13/cold-wave-awaits-northwest-india-dense-fog-in-northeast-what-imd-weather-bulletin.html"
+ },
+ "aqi": {
+  "asOf": "Delhi, Noida, Gurugram and Faridabad: Sunday morning, 13 December (NewsBytes, citing CPCB for Delhi). Delhi's 24-hour average in CPCB's 4 pm bulletin on Saturday, 12 December, was 257. Ghaziabad: no 12-13 December figure was found, so its latest available CPCB (Sameer app) reading, from Friday 11 December, is shown.",
+  "cities": [
+   {
+    "name": "Ghaziabad",
+    "aqi": 209,
+    "home": true
+   },
+   {
+    "name": "Delhi",
+    "aqi": 155
+   },
+   {
+    "name": "Noida",
+    "aqi": 263
+   },
+   {
+    "name": "Gurugram",
+    "aqi": 254
+   },
+   {
+    "name": "Faridabad",
+    "aqi": 146
+   }
+  ],
+  "note": "Delhi's air improved sharply to 'moderate' (155) on Sunday morning, but hotspots such as Sonia Vihar and Siri Fort were still at 381, and Noida (263) and Gurugram (254) stayed 'poor'. The Air Quality Early Warning System expects 'very poor' air again over the next few days as foggy, still and colder mornings trap pollution. Ghaziabad's 209 is two days old and may have changed. GRAP Stage II was last reported in force across Delhi-NCR; no change was found in this morning's reports. Children with asthma should avoid hard outdoor exercise early in the day.",
+  "source": "NewsBytes, 13 Dec 2026 (CPCB data); The Tribune, 13 Dec 2026; ETV Bharat (Sameer app), 11 Dec 2026",
+  "url": "https://www.newsbytesapp.com/news/india/delhi-s-air-quality-sees-notable-improvement/story"
+ }
+}
