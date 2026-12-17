@@ -1,0 +1,501 @@
+{
+ "date": "2026-12-17",
+ "title": "India and EU sign free trade agreement in Brussels; PM Modi sets 100 GW nuclear target at G20; Pathirana goes for record ₹28 crore at IPL 2027 auction",
+ "updatedAt": "2026-12-17T06:00:00+05:30",
+ "morning": {
+  "greeting": "Good morning!",
+  "line": "It's Thursday, 17 December. Delhi-NCR wakes up to foggy, chilly air again, so wrap up warm and let the fog lift before outdoor games.",
+  "thought": "A trade deal is really a promise to trust each other. In class too, keeping small promises (to finish work, to help a friend) is how big trust is built.",
+  "day": {
+   "name": "This day in history: the first powered aeroplane flight (17 December 1903)",
+   "about": "On 17 December 1903, brothers Orville and Wilbur Wright made the first controlled, powered flight of an aeroplane at Kitty Hawk, North Carolina, USA. Orville flew the 'Wright Flyer' for about 12 seconds and around 37 metres. Within a few decades, air travel connected the whole world."
+  },
+  "word": {
+   "word": "Tariff",
+   "meaning": "(noun) a tax or duty charged by a government on goods coming into (or going out of) a country.",
+   "example": "Under the new India-EU trade deal, tariffs on many Indian exports will be removed."
+  },
+  "task": "Look at five things in your home (clothes, phone, toys, food). Find out from the label where each was made, and mark those countries on a world map. Which of them are in the European Union?"
+ },
+ "headlines": [
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "Brussels · Belgium",
+   "title": "India and the European Union sign their long-awaited free trade agreement.",
+   "summary": "India and the European Union (EU) signed a free trade agreement (FTA) in Brussels on 16 December, in the presence of PM Narendra Modi, European Council President António Costa and European Commission President Ursula von der Leyen. Commerce Minister Piyush Goyal and EU Trade Commissioner Maroš Šefčovič signed it. The EU will remove duties on most Indian exports, such as textiles, leather, footwear, gems and jewellery, while India will cut duties on European cars (from up to 110% to 10%, within a quota) and wines. The deal is expected to come into force in 2027 after approvals on both sides.",
+   "gk": "A free trade agreement lowers or removes customs duties (tariffs) between partners. The EU has 27 member countries and its headquarters is in Brussels, Belgium. Together, India and the EU form a market of nearly 2 billion people.",
+   "source": "Business Standard and Pratidin Time, 16 Dec 2026",
+   "url": "https://www.business-standard.com/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601414_1.html"
+  },
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "Arunachal Pradesh · India",
+   "title": "Central teams to visit Arunachal Pradesh to consult people on a big project on the Siang river.",
+   "summary": "The Union Home Ministry said two inter-ministerial teams will visit Siang and Upper Siang districts of Arunachal Pradesh for ground-level talks with local people on a proposed multipurpose project on the Siang river. The project is meant to produce hydropower and also respond to strategic and security worries about a mega-dam being built across the border. The teams include officers from the Home, Power and Jal Shakti ministries, the Central Electricity Authority and the Geological Survey of India, along with experts from IIT Delhi and IIT Roorkee.",
+   "gk": "The Siang is the name of the Yarlung Tsangpo after it enters India in Arunachal Pradesh; downstream in Assam it becomes the Brahmaputra. A multipurpose project serves several aims, such as power, irrigation and flood control.",
+   "source": "CrackTarget current affairs, 16 Dec 2026 (MHA; The Hindu)",
+   "url": "https://cracktarget.com/current-affairs-16-december-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "Russia · Ukraine",
+   "title": "Russia and Ukraine free 500 prisoners of war each in the biggest swap of the war.",
+   "summary": "On 15 December, Russia and Ukraine each released 500 prisoners of war, the start of an exchange expected to run over several days. The swap was arranged with the help of the United States and the United Arab Emirates and is described as the largest of the war. Speaking by video at the G20 summit, Russian President Vladimir Putin said he was open to a settlement on certain conditions.",
+   "gk": "A prisoner of war (POW) is a soldier captured by the enemy during a war. Their treatment is protected by the Third Geneva Convention (1949). Ukraine's capital is Kyiv; Russia's is Moscow.",
+   "source": "Havana Times international briefs (from Democracy Now), 16 Dec 2026",
+   "url": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-16-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "Miami · USA",
+   "title": "At the G20, PM Modi sets a target of 100 GW of nuclear power for India by 2047.",
+   "summary": "Speaking at a G20 session on energy in Miami on 15 December, PM Modi said non-fossil sources now make up about 55% of India's installed power capacity, with 55 GW added in the past year. He set a target of 100 GW of nuclear power by 2047. He also proposed a G20 Clean Cooking Partnership, citing India's 10.5 crore Ujjwala LPG connections, and an AI Compute Access Partnership.",
+   "gk": "The G20 is a group of 19 countries plus the European Union and the African Union. 1 gigawatt (GW) = 1,000 megawatts. 2047 marks 100 years of India's independence.",
+   "source": "CrackTarget current affairs, 16 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-16-december-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "Science/Environment",
+   "place": "Hyderabad · India",
+   "title": "India's first commercial-scale rare earth magnet plant opens near Hyderabad.",
+   "summary": "A factory making powerful rare earth magnets was inaugurated on 14 December at IDA Bollaram on the outskirts of Hyderabad. Run by Midwest Energy, it makes sintered neodymium-iron-boron (NdFeB) magnets and starts with a capacity of 500 tonnes a year. Such magnets are used in electric vehicles, wind turbines and aerospace. India now imports most of them, so the plant helps reduce dependence on other countries.",
+   "gk": "Neodymium (Nd) is a rare earth element. Rare earths are a group of 17 elements: the 15 lanthanides plus scandium and yttrium. China is the world's biggest producer of rare earth magnets.",
+   "source": "Kuwait Times (AFP), 14 Dec 2026",
+   "url": "https://kuwaittimes.com/article/55543/business/india-opens-first-commercial-scale-rare-earth-magnet-plant/"
+  },
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "Goa · India",
+   "title": "IPL 2027 auction: Matheesha Pathirana becomes the most expensive auction buy at ₹28 crore.",
+   "summary": "At the IPL 2027 player auction in Goa, Mumbai Indians bought Sri Lankan fast bowler Matheesha Pathirana for ₹28 crore, a record for an IPL auction. Delhi Capitals bought England pacer Sonny Baker for ₹24 crore, and Lucknow Super Giants paid ₹19.75 crore for uncapped Indian wicketkeeper-batter Siddharth Joon, whose base price was ₹30 lakh. In all, 68 players were sold for ₹223.25 crore.",
+   "gk": "The Indian Premier League (IPL) began in 2008 and is run by the BCCI. An 'uncapped' player is one who has not played an international match for his country.",
+   "source": "Free Press Journal and The Open Press, 16 Dec 2026",
+   "url": "https://www.freepressjournal.in/sports/ipl-auction-2027-from-matheesha-pathirana-to-siddharth-joon-top-5-most-expensive-players-sold"
+  },
+  {
+   "aud": "adults",
+   "cat": "Economy",
+   "place": "New Delhi · India",
+   "title": "Unemployment rate eases to 4.7% in November 2026: PLFS monthly bulletin.",
+   "summary": "The National Statistics Office (NSO) said on 15 December that the unemployment rate for people aged 15 and above fell to 4.7% in November from 4.9% in October. Urban unemployment fell by 0.4 percentage point to 6.3%. The Labour Force Participation Rate (LFPR) was 56.3%, the female LFPR 36.1% and the Worker Population Ratio 53.7%.",
+   "gk": "The Periodic Labour Force Survey (PLFS) is conducted by the NSO under the Ministry of Statistics and Programme Implementation (MoSPI). Monthly estimates use the Current Weekly Status (CWS) approach.",
+   "source": "CrackTarget current affairs, 16 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-16-december-2026/",
+   "exam": "PLFS Nov 2026: UR 4.7% (Oct 4.9%), urban UR 6.3%, LFPR 56.3%, female LFPR 36.1%, WPR 53.7%. Released by NSO, MoSPI."
+  },
+  {
+   "aud": "adults",
+   "cat": "Banking",
+   "place": "New Delhi · India",
+   "title": "CCI approves Bank of America group's stake of up to 49.9% in Jio Credit.",
+   "summary": "The Competition Commission of India (CCI) approved NB Holdings Corporation, a Bank of America group entity, acquiring up to 49.90% of Jio Credit Limited on a fully diluted basis through subscription to its securities. Jio Credit is a non-banking financial company (NBFC) in the Jio Financial Services group. The Hindu put the deal at about ₹18,268 crore.",
+   "gk": "CCI was set up under the Competition Act, 2002 and approves large mergers and acquisitions ('combinations'). NBFCs are regulated by the Reserve Bank of India.",
+   "source": "CrackTarget current affairs, 16 Dec 2026 (citing The Hindu)",
+   "url": "https://cracktarget.com/current-affairs-16-december-2026/",
+   "exam": "CCI nod: NB Holdings (Bank of America group) to acquire up to 49.90% of Jio Credit Ltd (NBFC, Jio Financial Services); ~₹18,268 crore."
+  },
+  {
+   "aud": "adults",
+   "cat": "Markets",
+   "place": "Mumbai · India",
+   "title": "SEBI proposes uniform dormancy rules for demat and trading accounts.",
+   "summary": "In a consultation paper, SEBI proposed extending the period after which a demat account is treated as dormant from 12 to 24 months, matching trading accounts. It also proposed freezing debit transactions after five years of no activity, and closing zero-balance demat accounts without a linked trading account after seven years. These are proposals open for public comment, not final rules.",
+   "gk": "SEBI (Securities and Exchange Board of India) was set up in 1988 and got statutory powers in 1992; its headquarters is in Mumbai. India's two depositories are NSDL and CDSL.",
+   "source": "CrackTarget current affairs, 16 Dec 2026 (citing The Hindu)",
+   "url": "https://cracktarget.com/current-affairs-16-december-2026/",
+   "exam": "SEBI draft: demat dormancy 12 → 24 months; freeze debits after 5 years inactivity; close zero-balance demat (no trading a/c) after 7 years."
+  },
+  {
+   "aud": "adults",
+   "cat": "Economy",
+   "place": "New Delhi · India",
+   "title": "Government and ADB sign loans worth $516.83 million for Karnataka roads and Tripura renewable energy.",
+   "summary": "The Department of Economic Affairs and the Asian Development Bank's India Resident Mission signed two loans on 15 December. $341.33 million is for the Karnataka Rural Roads Improvement Project, covering over 5,000 km across all 31 districts, and $175.5 million is for the Transforming Renewable Energy Acceleration in Tripura Programme.",
+   "gk": "The Asian Development Bank (ADB) was founded in 1966 and is headquartered in Manila, Philippines. The Department of Economic Affairs is part of the Ministry of Finance.",
+   "source": "CrackTarget current affairs, 16 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-16-december-2026/",
+   "exam": "ADB loans $516.83 mn: $341.33 mn Karnataka Rural Roads Improvement Project; $175.5 mn Tripura renewable energy programme."
+  },
+  {
+   "aud": "adults",
+   "cat": "Bilateral",
+   "place": "New Delhi · India",
+   "title": "India and Qatar conclude negotiations on a Bilateral Investment Agreement.",
+   "summary": "At the second meeting of the India-Qatar Joint Task Force on Investment in New Delhi on 15 December, Finance Minister Nirmala Sitharaman and Qatar's Minister of State for Foreign Trade Affairs, Ahmed bin Mohammed Al-Sayed, welcomed the conclusion of talks on a Bilateral Investment Agreement. The two countries aim to double bilateral trade by 2030. The task force first met on 6 June 2024.",
+   "gk": "A Bilateral Investment Agreement (or Treaty) protects investors of one country in the other. Qatar's capital is Doha and its currency is the Qatari riyal.",
+   "source": "CrackTarget current affairs, 16 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-16-december-2026/",
+   "exam": "India-Qatar JTFI (2nd meeting, New Delhi, 15 Dec 2026): BIA negotiations concluded; co-chairs Nirmala Sitharaman & Ahmed bin Mohammed Al-Sayed; goal: double trade by 2030."
+  },
+  {
+   "aud": "adults",
+   "cat": "Schemes",
+   "place": "New Delhi · India",
+   "title": "IIM Mumbai study finds PM Vishwakarma training useful for nearly 99% of beneficiaries.",
+   "summary": "The MSME Ministry shared an IIM Mumbai evaluation of the PM Vishwakarma scheme, carried out from November 2025 to March 2026 across all States and UTs with feedback from 773 stakeholders. Nearly 99% of beneficiaries found the training useful, 93% reported a moderate to significant rise in income, and over 97% of loans were used for livelihood purposes.",
+   "gk": "PM Vishwakarma supports artisans and craftspeople in 18 traditional trades. Its outlay is ₹13,000 crore for 2023-24 to 2027-28, with a target of 30 lakh artisans. It is run by the Ministry of MSME.",
+   "source": "CrackTarget current affairs, 16 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-16-december-2026/",
+   "exam": "PM Vishwakarma: 18 trades, ₹13,000 cr (FY24-FY28), 30 lakh artisans; IIM Mumbai study: 99% found training useful, 93% income rise."
+  }
+ ],
+ "quiz": [
+  {
+   "headline": 1,
+   "q": "Which two signed the India-EU free trade agreement in Brussels?",
+   "options": [
+    "Nirmala Sitharaman and Ursula von der Leyen",
+    "Piyush Goyal and Maroš Šefčovič",
+    "S. Jaishankar and António Costa",
+    "Narendra Modi and Bart De Wever"
+   ],
+   "answer": 1,
+   "explain": "Commerce Minister Piyush Goyal and EU Trade Commissioner Maroš Šefčovič signed it."
+  },
+  {
+   "headline": 2,
+   "q": "The Siang river is known by which name downstream in Assam?",
+   "options": [
+    "Ganga",
+    "Teesta",
+    "Brahmaputra",
+    "Barak"
+   ],
+   "answer": 2,
+   "explain": "The Siang becomes the Brahmaputra in Assam."
+  },
+  {
+   "headline": 3,
+   "q": "How many prisoners of war did Russia and Ukraine EACH release on 15 December?",
+   "options": [
+    "50",
+    "100",
+    "250",
+    "500"
+   ],
+   "answer": 3,
+   "explain": "Each side freed 500 POWs."
+  },
+  {
+   "headline": 4,
+   "q": "What nuclear power target for 2047 did PM Modi mention at the G20?",
+   "options": [
+    "100 GW",
+    "50 GW",
+    "20 GW",
+    "500 GW"
+   ],
+   "answer": 0,
+   "explain": "He set a target of 100 GW of nuclear power by 2047."
+  },
+  {
+   "headline": 5,
+   "q": "Which element gives NdFeB magnets the 'Nd' in their name?",
+   "options": [
+    "Nickel",
+    "Neodymium",
+    "Nitrogen",
+    "Niobium"
+   ],
+   "answer": 1,
+   "explain": "Nd is neodymium, a rare earth element."
+  },
+  {
+   "headline": 6,
+   "q": "Which team bought Matheesha Pathirana for ₹28 crore?",
+   "options": [
+    "Delhi Capitals",
+    "Chennai Super Kings",
+    "Lucknow Super Giants",
+    "Mumbai Indians"
+   ],
+   "answer": 3,
+   "explain": "Mumbai Indians bought him for a record ₹28 crore."
+  },
+  {
+   "headline": 7,
+   "q": "What was India's unemployment rate (15+) in November 2026 as per PLFS?",
+   "options": [
+    "4.9%",
+    "4.7%",
+    "6.3%",
+    "5.1%"
+   ],
+   "answer": 1,
+   "explain": "It fell to 4.7% from 4.9% in October."
+  },
+  {
+   "headline": 8,
+   "q": "Up to what stake in Jio Credit did CCI allow a Bank of America group entity to buy?",
+   "options": [
+    "26%",
+    "74%",
+    "49.90%",
+    "51%"
+   ],
+   "answer": 2,
+   "explain": "CCI approved up to 49.90% (fully diluted)."
+  },
+  {
+   "headline": 9,
+   "q": "SEBI has proposed extending demat-account dormancy from 12 months to:",
+   "options": [
+    "24 months",
+    "18 months",
+    "36 months",
+    "60 months"
+   ],
+   "answer": 0,
+   "explain": "The proposal matches trading accounts at 24 months."
+  },
+  {
+   "headline": 10,
+   "q": "The ADB loan of $341.33 million is for rural roads in which state?",
+   "options": [
+    "Tripura",
+    "Odisha",
+    "Rajasthan",
+    "Karnataka"
+   ],
+   "answer": 3,
+   "explain": "It funds the Karnataka Rural Roads Improvement Project."
+  },
+  {
+   "headline": 11,
+   "q": "Who co-chaired the India-Qatar Joint Task Force on Investment for India?",
+   "options": [
+    "Piyush Goyal",
+    "Nirmala Sitharaman",
+    "S. Jaishankar",
+    "Ashwini Vaishnaw"
+   ],
+   "answer": 1,
+   "explain": "Finance Minister Nirmala Sitharaman co-chaired it."
+  },
+  {
+   "headline": 12,
+   "q": "How many traditional trades are covered under PM Vishwakarma?",
+   "options": [
+    "12",
+    "15",
+    "18",
+    "21"
+   ],
+   "answer": 2,
+   "explain": "The scheme covers artisans in 18 trades."
+  }
+ ],
+ "ai": [
+  {
+   "aud": "students",
+   "place": "Pune · India",
+   "title": "Kohler opens its first AI lab in India at MIT World Peace University, Pune.",
+   "summary": "Kohler has set up its first artificial intelligence lab in India at MIT World Peace University in Pune. The lab will let students work on augmented reality (AR), virtual reality (VR) and agentic AI, so they get hands-on practice with new technology while still in college.",
+   "gk": "Agentic AI means AI systems that can plan and carry out tasks step by step on their own, not just answer questions. AR adds digital images to the real world; VR creates a fully virtual world.",
+   "source": "The Hindu education roundup (via KhanList), 16 Dec 2026",
+   "url": "https://khanlist.com/story/news-from-the-world-of-education-december-16-2026-731364a8",
+   "quiz": {
+    "q": "What kind of AI will students work on at the new Kohler lab, besides AR and VR?",
+    "options": [
+     "Agentic AI",
+     "Quantum AI",
+     "Weather AI",
+     "Robotic surgery"
+    ],
+    "answer": 0,
+    "explain": "The lab covers augmented reality, virtual reality and agentic AI."
+   }
+  },
+  {
+   "aud": "students",
+   "place": "Dehradun · India",
+   "title": "Google Cloud names UPES Dehradun an 'Agent of Change' for building an AI-first campus.",
+   "summary": "Google Cloud has named UPES in Dehradun, Uttarakhand, an 'Agent of Change' for 2026. The award recognises the university's work to build an 'AI-first and agentic campus', where AI tools are used across teaching, learning and campus services.",
+   "gk": "Dehradun is the capital of Uttarakhand. Cloud computing means using computing power and storage over the internet instead of on your own computer.",
+   "source": "The Hindu education roundup (via KhanList), 16 Dec 2026",
+   "url": "https://khanlist.com/story/news-from-the-world-of-education-december-16-2026-731364a8",
+   "quiz": {
+    "q": "Which company named UPES Dehradun an 'Agent of Change' for 2026?",
+    "options": [
+     "Microsoft",
+     "Intel",
+     "Google Cloud",
+     "Samsung"
+    ],
+    "answer": 2,
+    "explain": "Google Cloud gave UPES the recognition."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "India",
+   "title": "Samsung India and Intel India team up to build AI skills.",
+   "summary": "Samsung India has partnered with Intel India to build artificial intelligence skills. The programme combines Intel's Digital Readiness Micro-Learning Programmes with Samsung's Galaxy Book AI PCs, so learners can practise AI skills on AI-ready laptops.",
+   "gk": "An 'AI PC' has a built-in neural processing unit (NPU) to run AI tasks on the device itself. India's national programme for AI is the IndiaAI Mission (approved 2024).",
+   "source": "The Hindu education roundup (via KhanList), 16 Dec 2026",
+   "url": "https://khanlist.com/story/news-from-the-world-of-education-december-16-2026-731364a8",
+   "exam": "Samsung India + Intel India AI skilling: Intel's Digital Readiness Micro-Learning Programmes + Samsung Galaxy Book AI PCs.",
+   "quiz": {
+    "q": "Samsung's partnership for AI skilling in India is with which company?",
+    "options": [
+     "Nvidia",
+     "Qualcomm",
+     "AMD",
+     "Intel"
+    ],
+    "answer": 3,
+    "explain": "Samsung India partnered with Intel India."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "London · United Kingdom",
+   "title": "UK PM warns of an AI catastrophe within months and calls for global safeguards.",
+   "summary": "UK Prime Minister Andy Burnham warned that a catastrophic event involving AI tools could be only weeks or months away and called for global safeguards. US President Donald Trump said he was 'totally against' broad global AI regulation, showing the split among major powers on how to govern AI.",
+   "gk": "The first global AI Safety Summit was held at Bletchley Park, UK, in 2023. India hosted the AI Impact Summit in New Delhi in February 2026.",
+   "source": "Havana Times international briefs (from Democracy Now), 16 Dec 2026",
+   "url": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-16-2026/",
+   "exam": "AI governance: UK PM Andy Burnham urges global safeguards; US opposes broad global AI regulation. Summits: Bletchley Park (2023), India AI Impact Summit (Feb 2026).",
+   "quiz": {
+    "q": "Who is the UK Prime Minister who warned about an AI catastrophe?",
+    "options": [
+     "Keir Starmer",
+     "Andy Burnham",
+     "Rishi Sunak",
+     "Sadiq Khan"
+    ],
+    "answer": 1,
+    "explain": "UK PM Andy Burnham issued the warning."
+   }
+  }
+ ],
+ "weather": {
+  "city": "Delhi-NCR",
+  "days": [
+   {
+    "date": "2026-12-17",
+    "condition": "Shallow to moderate fog in the morning, then mainly clear",
+    "max": 22,
+    "min": 8
+   },
+   {
+    "date": "2026-12-18",
+    "condition": "Shallow to moderate fog in the morning; partly cloudy",
+    "max": 21,
+    "min": 8
+   },
+   {
+    "date": "2026-12-19",
+    "condition": "Shallow fog in the morning; partly cloudy",
+    "max": 22,
+    "min": 9
+   },
+   {
+    "date": "2026-12-20",
+    "condition": "Shallow fog in the morning; partly cloudy",
+    "max": 22,
+    "min": 9
+   },
+   {
+    "date": "2026-12-21",
+    "condition": "Shallow fog in the morning; partly cloudy",
+    "max": 23,
+    "min": 9
+   }
+  ],
+  "facts": [
+   {
+    "label": "Sunrise",
+    "value": "07:07 (IMD)"
+   },
+   {
+    "label": "Sunset",
+    "value": "about 17:27 (IMD)"
+   },
+   {
+    "label": "Max on 15 Dec (Safdarjung)",
+    "value": "21.8 °C, 1.2 °C below normal"
+   },
+   {
+    "label": "Min on 15 Dec (Safdarjung)",
+    "value": "6.7 °C, 1.9 °C below normal"
+   }
+  ],
+  "note": "IMD expects no rain in Delhi this week. Nights should warm slightly by 2-3 °C over the next few days, but mornings stay foggy, so take care on the road to school. Temperatures shown are mid-points of IMD's ranges from its Delhi forecast issued on the evening of 15 December. Wednesday's (16 Dec) observed readings were not available this morning, so 15 December figures are shown.",
+  "regions": [
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Punjab, Haryana & Chandigarh",
+    "outlook": "Cold wave and cold-day conditions in parts of Punjab; very dense fog likely in parts of Punjab, and fog in Haryana and Chandigarh."
+   },
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Uttar Pradesh & Bihar",
+    "outlook": "Dense to very dense fog in many districts, including Agra, Meerut, Ghaziabad, Kanpur and Varanasi in UP and Patna in Bihar."
+   },
+   {
+    "icon": "sun",
+    "alert": true,
+    "name": "Rajasthan",
+    "outlook": "Mostly dry, with a cold wave in Sikar, Churu and Jhunjhunu, where minimums are near 5 °C."
+   },
+   {
+    "icon": "snow",
+    "alert": true,
+    "name": "Jammu & Kashmir, Himachal & Uttarakhand",
+    "outlook": "A new western disturbance from 18 December; rain and high-altitude snow may increase on 20-21 December. Cold-day conditions in parts of Himachal till 19 December."
+   },
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Northeast India",
+    "outlook": "Dense fog in Assam, Meghalaya, Nagaland, Manipur, Mizoram and Tripura until about 18 December."
+   },
+   {
+    "icon": "rain",
+    "alert": false,
+    "name": "Tamil Nadu",
+    "outlook": "Rain with thunderstorms in places."
+   }
+  ],
+  "source": "IMD Delhi forecast issued 15 Dec 2026 (20:45 IST); The Week and Dynamite News, 16 Dec 2026, citing IMD",
+  "url": "https://www.theweek.in/news/india/2026/12/16/imd-weather-alert-cold-wave-in-delhi-rain-and-snow-likely-in-hill-states.html"
+ },
+ "aqi": {
+  "asOf": "Delhi: CPCB 24-hour average at 4 pm on Wednesday, 16 December (287). Ghaziabad, Noida, Gurugram and Faridabad: Wednesday morning (16 December) readings from AQI.in, because no CPCB figures for these cities could be found this morning.",
+  "cities": [
+   {
+    "name": "Ghaziabad",
+    "aqi": 440,
+    "home": true
+   },
+   {
+    "name": "Delhi",
+    "aqi": 287
+   },
+   {
+    "name": "Noida",
+    "aqi": 436
+   },
+   {
+    "name": "Gurugram",
+    "aqi": 412
+   },
+   {
+    "name": "Faridabad",
+    "aqi": 472
+   }
+  ],
+  "note": "Delhi's air slipped back to 'poor' (287) on Wednesday, with 27 of 58 stations 'very poor', and IMD's early warning system expects 'very poor' air today (Thursday) before some relief as northwesterly winds pick up. The NCR city figures come from AQI.in, whose scale reads higher than CPCB's (at 7:30 am Wednesday it showed Delhi at 402 when CPCB showed 263), so treat them as a rough guide, not CPCB values. No change in the GRAP stage was reported this week; Stage II was the last stage reported in force across Delhi-NCR. Children with asthma should avoid hard outdoor exercise in the early morning.",
+  "source": "The Tribune (PTI), 16 Dec 2026; Business Standard, 16 Dec 2026 (AQI.in data)",
+  "url": "https://www.tribuneindia.com/news/delhi/delhi-aqi-rises-to-287-27-monitoring-stations-record-very-poor-air-quality/"
+ }
+}
