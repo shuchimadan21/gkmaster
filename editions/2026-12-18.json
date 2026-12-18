@@ -1,0 +1,501 @@
+{
+ "date": "2026-12-18",
+ "title": "ISRO tests Gaganyaan's main parachutes; India and Belgium become strategic partners; Philippine Senate removes VP Sara Duterte",
+ "updatedAt": "2026-12-18T06:15:00+05:30",
+ "morning": {
+  "greeting": "Good morning!",
+  "line": "It's Friday, 18 December, the last school day of the week. Delhi-NCR starts with mist and patches of fog again, so travel carefully and keep a warm layer handy.",
+  "thought": "A parachute works only when it opens step by step. Big goals are the same: open them in small stages, and the landing will be safe and steady.",
+  "day": {
+   "name": "Minorities Rights Day (India) and International Migrants Day",
+   "about": "India observes Minorities Rights Day on 18 December to promote the rights of religious and linguistic minorities guaranteed by the Constitution (Articles 29 and 30). The same day, the United Nations marks International Migrants Day, remembering the millions of people who move to other places or countries for work, study or safety."
+  },
+  "word": {
+   "word": "Valour",
+   "meaning": "(noun) great courage in the face of danger, especially in battle.",
+   "example": "On Vijay Diwas, the nation remembered the valour of the soldiers of 1971."
+  },
+  "task": "Ask an elder at home if anyone in your family or neighbourhood moved from another state or country. Write five lines on why they moved and what they miss about their old home."
+ },
+ "headlines": [
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "New Delhi · India",
+   "title": "India marks the 55th Vijay Diwas, remembering the 1971 war victory.",
+   "summary": "On 16 December, India observed the 55th Vijay Diwas to honour the soldiers who won the 1971 India-Pakistan war. President Droupadi Murmu and PM Narendra Modi paid tribute to the armed forces. The war lasted 13 days (3 to 16 December 1971) and ended when about 93,000 Pakistani soldiers surrendered in Dhaka. Pakistan's Lt Gen A.A.K. Niazi signed the Instrument of Surrender, and India's Lt Gen Jagjit Singh Aurora accepted it.",
+   "gk": "The 1971 war led to the creation of Bangladesh. Indira Gandhi was India's Prime Minister then, and General (later Field Marshal) Sam Manekshaw was the Army Chief.",
+   "source": "AffairsCloud current affairs, 17 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-17-december-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "Brussels · Belgium",
+   "title": "India and Belgium raise their ties to a 'Strategic Partnership'.",
+   "summary": "PM Narendra Modi and Belgian Prime Minister Bart De Wever held talks in Brussels on 16 December and agreed to upgrade relations to a Strategic Partnership. The two countries signed agreements on migration and mobility, start-ups, a business forum and food safety, and agreed to set up a joint working group on counter-terrorism. Belgium also joined two Indian-led initiatives: the Indo-Pacific Oceans Initiative (IPOI) and the Coalition for Disaster Resilient Infrastructure (CDRI).",
+   "gk": "Brussels is the capital of Belgium and also the headquarters of the European Union. The CDRI was launched by India in 2019 and its secretariat is in New Delhi.",
+   "source": "CrackTarget current affairs, 17 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-17-december-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "Manila · Philippines",
+   "title": "Philippine Senate convicts Vice President Sara Duterte and removes her from office.",
+   "summary": "On 17 December, the Senate of the Philippines voted to convict Vice President Sara Duterte on an impeachment charge. She was found guilty of collecting unexplained wealth and not declaring her assets. She has been removed from office and banned from holding any public office for life. Her father, former President Rodrigo Duterte, is on trial at the International Criminal Court.",
+   "gk": "Impeachment is the process of removing a high official for wrongdoing. In the Philippines, the House of Representatives impeaches and the Senate holds the trial. The capital of the Philippines is Manila.",
+   "source": "Havana Times international briefs (from Democracy Now), 17 Dec 2026",
+   "url": "https://havanatimes.org/news/international-news-briefs-for-thursday-december-17-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "Southern Syria",
+   "title": "Four Nepali UN peacekeepers killed when Israeli shelling hits a UN post in Syria.",
+   "summary": "An Israeli artillery attack in southern Syria struck a United Nations outpost, killing four peacekeepers from Nepal and wounding 12 others. Israel's military called the strike 'inadvertent' and said it would pause artillery and mortar fire while it investigates. Nepal has demanded an inquiry, and Syria's foreign minister condemned the attack.",
+   "gk": "UN peacekeepers are called 'Blue Helmets'. Countries such as Nepal, India and Bangladesh are among the largest contributors of troops to UN peacekeeping missions. Nepal's capital is Kathmandu.",
+   "source": "Havana Times international briefs (from Democracy Now), 17 Dec 2026",
+   "url": "https://havanatimes.org/news/international-news-briefs-for-thursday-december-17-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "Science/Environment",
+   "place": "Sheopur · Madhya Pradesh",
+   "title": "ISRO successfully tests the main parachute system for Gaganyaan.",
+   "summary": "ISRO, working with DRDO, the Indian Air Force and the Indian Army, has tested India's first two-stage 'reefing' parachute system for the Gaganyaan crew module. A 5.25-tonne test platform was dropped from an IAF IL-76 aircraft at a height of 2.5 km over Sheopur in Madhya Pradesh. A small drogue parachute first steadied the fall, and the main parachute opened at about 1 km. Parachutes will slow the capsule so astronauts can land safely on return from space.",
+   "gk": "Gaganyaan is India's first human spaceflight mission; its astronauts are called 'Gaganyatris'. ISRO's headquarters is in Bengaluru. 'Reefing' means opening a parachute in stages to reduce the jerk on the capsule.",
+   "source": "AffairsCloud current affairs, 17 Dec 2026; Careerindia school assembly news, 17 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-17-december-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "Bengaluru · India",
+   "title": "Davis Cup star Dhakshineswar Suresh gets a wildcard for the Bengaluru Open 2027.",
+   "summary": "Indian tennis player Dhakshineswar Suresh has been given a wildcard entry into the men's singles main draw of the Bengaluru Open 2027. The ATP Challenger 125 tournament will be played from 4 to 9 January at the S.M. Krishna Tennis Stadium with prize money of 235,000 US dollars. Suresh was part of the Indian team that beat the Netherlands 3-2 in the Davis Cup in Bengaluru earlier in 2026.",
+   "gk": "A 'wildcard' lets organisers give a place in the draw to a player who has not qualified by ranking. The Davis Cup is the men's team event of international tennis, first played in 1900.",
+   "source": "Indian sports wrap (WOL), 17 Dec 2026",
+   "url": "https://www.wol.com/2026/12/17/indian-sports-wrap-december-17-davis-cup-hero-dhakshineswar-suresh-gets-wildcard-for-bengaluru-open-2027/"
+  },
+  {
+   "aud": "adults",
+   "cat": "Economy",
+   "place": "New Delhi · India",
+   "title": "India's total exports rise 15.26% to $645.07 billion in April-November FY27.",
+   "summary": "The Ministry of Commerce and Industry said India's combined goods and services exports rose 15.26% to USD 645.07 billion in April-November 2026-27, against USD 559.69 billion a year earlier. Imports rose faster, by 19.05%, to USD 774.62 billion, so the trade deficit widened to USD 129.55 billion from USD 91 billion. Merchandise (goods) exports alone were USD 350.85 billion, up 20.47%.",
+   "gk": "Trade deficit = imports minus exports. FY27 runs from 1 April 2026 to 31 March 2027. The Commerce Minister is Piyush Goyal.",
+   "source": "AffairsCloud current affairs, 17 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-17-december-2026/",
+   "exam": "Apr-Nov FY27: exports $645.07 bn (+15.26%), imports $774.62 bn (+19.05%), trade deficit $129.55 bn; merchandise exports $350.85 bn (+20.47%)."
+  },
+  {
+   "aud": "adults",
+   "cat": "Schemes",
+   "place": "New Delhi · India",
+   "title": "GOBARdhan: ₹993.25 crore approved for 59 compressed biogas plants; UP gets the largest share.",
+   "summary": "The Ministry of Petroleum and Natural Gas gave in-principle approval for capital help of ₹993.25 crore to 59 compressed biogas (CBG) projects under Component III of the GOBARdhan central sector scheme, the government said on 16 December. The projects involve investment of over ₹5,000 crore and a combined capacity of 805.6 tonnes a day across 13 states. Uttar Pradesh has the largest share, followed by Punjab, Andhra Pradesh and Karnataka.",
+   "gk": "GOBARdhan stands for Galvanizing Organic Bio-Agro Resources Dhan. Compressed biogas is made from cattle dung, farm waste and other organic waste and can replace CNG in vehicles.",
+   "source": "CrackTarget current affairs, 17 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-17-december-2026/",
+   "exam": "GOBARdhan Component III: ₹993.25 cr for 59 CBG projects, 805.6 TPD capacity, 13 states; UP first, then Punjab, AP, Karnataka. Ministry: Petroleum & Natural Gas."
+  },
+  {
+   "aud": "adults",
+   "cat": "Polity",
+   "place": "New Delhi · India",
+   "title": "PIB explains the new women's reservation and delimitation laws of 2026.",
+   "summary": "A PIB backgrounder released on 16 December explained three new laws: the Constitution (One Hundred and Seventh Amendment) Act, 2026, the Delimitation (Second) Act, 2026 and the Union Territories Laws (Amendment) Second Act, 2026. The Bills were introduced in the Lok Sabha on 30 November, passed by the Lok Sabha on 1 December and the Rajya Sabha on 3 December, ratified by half the states on 10 December, and got the President's assent on 12 December. They aim at one-third reservation for women in the Lok Sabha and State Assemblies, while each state's share of Lok Sabha seats stays linked to the 1971 Census until 2051.",
+   "gk": "The earlier women's reservation law was the Nari Shakti Vandan Adhiniyam, 2023 (106th Amendment). Article 368 covers amending the Constitution; some amendments also need ratification by at least half the state legislatures.",
+   "source": "CrackTarget current affairs, 17 Dec 2026 (PIB)",
+   "url": "https://cracktarget.com/current-affairs-17-december-2026/",
+   "exam": "107th Constitutional Amendment Act 2026 + Delimitation (Second) Act 2026 + UT Laws (Amendment) Second Act 2026. Assent: 12 Dec 2026. Seat share frozen on 1971 Census till 2051."
+  },
+  {
+   "aud": "adults",
+   "cat": "Markets",
+   "place": "Mumbai · India",
+   "title": "IPO fundraising in India hits a record ₹1.97 lakh crore in 2026.",
+   "summary": "Companies raised ₹1.97 lakh crore through initial public offerings (IPOs) in calendar year 2026, slightly more than ₹1.95 lakh crore in 2025, a record for the third year in a row, The Hindu reported on 16 December. Jio Platforms' ₹30,213-crore IPO in October was the largest of the year, and the NSE's ₹22,562-crore offer for sale in September was subscribed 5.71 times. According to AMFI, SIP inflows reached about ₹3.47 lakh crore up to November 2026.",
+   "gk": "An IPO is when a company sells its shares to the public for the first time. SEBI (Securities and Exchange Board of India), headquartered in Mumbai, regulates the stock market. SIP = Systematic Investment Plan.",
+   "source": "CrackTarget current affairs, 17 Dec 2026 (The Hindu)",
+   "url": "https://cracktarget.com/current-affairs-17-december-2026/",
+   "exam": "IPO 2026: ₹1.97 lakh cr (record, 3rd year); biggest: Jio Platforms ₹30,213 cr (Oct); NSE OFS ₹22,562 cr subscribed 5.71x. SIP inflows ~₹3.47 lakh cr till Nov (AMFI)."
+  },
+  {
+   "aud": "adults",
+   "cat": "Banking",
+   "place": "Mumbai · India",
+   "title": "RBI revises the Business Correspondent framework and proposes tighter NBFC ownership rules.",
+   "summary": "The Reserve Bank of India has revised its framework for Business Correspondents (BCs), the agents who provide banking services in places without a bank branch. There will now be two models: a BC-Banking Outlet (BC-BO) at a fixed location and a BC-Banking Touchpoint (BC-BT) that is flexible. The new framework takes effect from 1 April 2027. RBI also released draft directions proposing tighter rules on acquiring shares or control of NBFCs.",
+   "gk": "RBI was set up on 1 April 1935 and its headquarters is in Mumbai. Business Correspondents help spread financial inclusion, for example under the Pradhan Mantri Jan Dhan Yojana.",
+   "source": "AffairsCloud current affairs, 17 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-17-december-2026/",
+   "exam": "RBI BC framework: BC-Banking Outlet (fixed) and BC-Banking Touchpoint (flexible), effective 1 April 2027. Draft NBFC 'Acquisition of shareholding or control' Amendment Directions, 2026."
+  },
+  {
+   "aud": "adults",
+   "cat": "Agriculture",
+   "place": "New Delhi · India",
+   "title": "India's milk production reaches 253.81 million tonnes in 2025-26.",
+   "summary": "A year-end review released on 16 December by the Department of Animal Husbandry and Dairying said India produced 253.81 million tonnes of milk in 2025-26, up from 146.31 million tonnes in 2014-15, a compound annual growth rate of 5.14%. India is the world's largest milk producer with about 25% of global output. Per capita milk availability is 492 grams a day, against a world average of 333 grams. Egg production doubled to 156.88 billion.",
+   "gk": "National Milk Day is observed on 26 November, the birth anniversary of Dr Verghese Kurien, 'Father of the White Revolution'. Operation Flood began in 1970.",
+   "source": "CrackTarget current affairs, 17 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-17-december-2026/",
+   "exam": "Milk 2025-26: 253.81 MT (2014-15: 146.31 MT), CAGR 5.14%, ~25% of world output; per capita 492 g/day (world 333 g). Eggs: 156.88 bn."
+  }
+ ],
+ "quiz": [
+  {
+   "headline": 1,
+   "q": "Vijay Diwas on 16 December marks victory in which war?",
+   "options": [
+    "The 1962 war",
+    "The 1965 war",
+    "The 1971 war",
+    "The 1999 Kargil war"
+   ],
+   "answer": 2,
+   "explain": "It marks India's victory in the 1971 India-Pakistan war, which led to the creation of Bangladesh."
+  },
+  {
+   "headline": 2,
+   "q": "Belgium joined which India-led initiative on disaster-proof infrastructure?",
+   "options": [
+    "CDRI",
+    "ISA",
+    "SCO",
+    "BIMSTEC"
+   ],
+   "answer": 0,
+   "explain": "Belgium joined the Coalition for Disaster Resilient Infrastructure (CDRI) and the Indo-Pacific Oceans Initiative."
+  },
+  {
+   "headline": 3,
+   "q": "Which Philippine leader was convicted by the Senate and removed from office?",
+   "options": [
+    "President Ferdinand Marcos Jr.",
+    "Vice President Sara Duterte",
+    "Former President Rodrigo Duterte",
+    "Senate President"
+   ],
+   "answer": 1,
+   "explain": "Vice President Sara Duterte was convicted on an impeachment charge and barred from office for life."
+  },
+  {
+   "headline": 4,
+   "q": "The four UN peacekeepers killed in southern Syria were from which country?",
+   "options": [
+    "India",
+    "Bangladesh",
+    "Ghana",
+    "Nepal"
+   ],
+   "answer": 3,
+   "explain": "Four Nepali peacekeepers were killed and 12 wounded."
+  },
+  {
+   "headline": 5,
+   "q": "Where was ISRO's Gaganyaan parachute drop test carried out?",
+   "options": [
+    "Sriharikota, Andhra Pradesh",
+    "Sheopur, Madhya Pradesh",
+    "Thumba, Kerala",
+    "Chandipur, Odisha"
+   ],
+   "answer": 1,
+   "explain": "The test platform was dropped from an IAF IL-76 over Sheopur in Madhya Pradesh."
+  },
+  {
+   "headline": 6,
+   "q": "Dhakshineswar Suresh got a wildcard for which tournament?",
+   "options": [
+    "Bengaluru Open 2027",
+    "Australian Open 2027",
+    "Maharashtra Open",
+    "Pune Challenger"
+   ],
+   "answer": 0,
+   "explain": "He got a wildcard into the Bengaluru Open 2027, an ATP Challenger 125 event."
+  },
+  {
+   "headline": 7,
+   "q": "By how much did India's total exports grow in April-November FY27?",
+   "options": [
+    "9.8%",
+    "12.1%",
+    "15.26%",
+    "20.47%"
+   ],
+   "answer": 2,
+   "explain": "Total exports rose 15.26% to $645.07 billion; 20.47% was the growth in merchandise exports alone."
+  },
+  {
+   "headline": 8,
+   "q": "Which state has the largest share of the 59 new GOBARdhan biogas projects?",
+   "options": [
+    "Punjab",
+    "Uttar Pradesh",
+    "Karnataka",
+    "Andhra Pradesh"
+   ],
+   "answer": 1,
+   "explain": "Uttar Pradesh leads, followed by Punjab, Andhra Pradesh and Karnataka."
+  },
+  {
+   "headline": 9,
+   "q": "The new women's reservation law is which amendment to the Constitution?",
+   "options": [
+    "104th",
+    "105th",
+    "106th",
+    "107th"
+   ],
+   "answer": 3,
+   "explain": "It is the Constitution (One Hundred and Seventh Amendment) Act, 2026."
+  },
+  {
+   "headline": 10,
+   "q": "Which company's IPO was the largest in India in 2026?",
+   "options": [
+    "Jio Platforms",
+    "NSE",
+    "LIC",
+    "Tata Capital"
+   ],
+   "answer": 0,
+   "explain": "Jio Platforms' ₹30,213-crore IPO in October was the biggest of the year."
+  },
+  {
+   "headline": 11,
+   "q": "From when will RBI's revised Business Correspondent framework take effect?",
+   "options": [
+    "1 January 2027",
+    "1 April 2027",
+    "1 July 2027",
+    "1 October 2026"
+   ],
+   "answer": 1,
+   "explain": "The new BC framework takes effect from 1 April 2027."
+  },
+  {
+   "headline": 12,
+   "q": "What was India's milk production in 2025-26?",
+   "options": [
+    "146.31 million tonnes",
+    "198.4 million tonnes",
+    "253.81 million tonnes",
+    "333 million tonnes"
+   ],
+   "answer": 2,
+   "explain": "It reached 253.81 million tonnes, up from 146.31 million tonnes in 2014-15."
+  }
+ ],
+ "ai": [
+  {
+   "aud": "students",
+   "place": "Toronto · Canada",
+   "title": "Indian and Canadian students build AI tools for hospital care at a joint hackathon.",
+   "summary": "Mixed teams of Indian and Canadian students took part in the two-day Canada-India AI Hackathon in Toronto, which ended on 11 December. Working with doctors and researchers, they built AI prototypes for two hospital problems: managing patients' blood sugar and spotting early warning signs of heart attacks. A team's AI system called 'Suraksha', which uses medical history, lab results and medicines data to support blood-sugar control, was recognised. External Affairs Minister S. Jaishankar attended the closing ceremony; organisers said the prototypes are not yet tested for real patient care.",
+   "gk": "A hackathon is an event where teams build a working solution to a problem in a short time. The hackathon was led by Canada's University of Waterloo. Canada's capital is Ottawa.",
+   "source": "DT Next (IANS), 12 Dec 2026; Government of Canada release via Education News Canada, 15 Dec 2026",
+   "url": "https://www.educationnewscanada.com/article/education/level/university/1/1234089/canada-and-india-bring-together-students-to-build-ai-prototypes-in-health-care.html",
+   "quiz": {
+    "q": "What was the name of the AI system recognised at the Canada-India AI Hackathon?",
+    "options": [
+     "Sahayak",
+     "Suraksha",
+     "Sanjeevani",
+     "Saarthi"
+    ],
+    "answer": 1,
+    "explain": "Team 6's 'Suraksha' was recognised for its diabetes (blood-sugar) management solution."
+   }
+  },
+  {
+   "aud": "students",
+   "place": "USA",
+   "title": "Google agrees to a record $1 billion settlement and will let schools switch off AI in Search.",
+   "summary": "Google agreed to pay a record 1 billion US dollars to settle a case filed by the US Federal Trade Commission (FTC). The FTC said Google turned on its Gemini chatbot by default for children under 13 without parents' permission and collected children's data illegally. As part of the deal, schools can now use a version of Google Search without AI Overviews, AI Mode or Lens, and parents can limit Gemini on children's accounts. This reverses Google's earlier plan to cut off Search for schools that turned off AI.",
+   "gk": "The FTC protects consumers in the USA. The law on children's online privacy there is COPPA (Children's Online Privacy Protection Act). In India, the Digital Personal Data Protection Act, 2023 requires parental consent to process children's data.",
+   "source": "CBS News, 17 Dec 2026",
+   "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/",
+   "quiz": {
+    "q": "Which US agency reached the $1 billion settlement with Google?",
+    "options": [
+     "Federal Reserve",
+     "Department of Education",
+     "Federal Trade Commission",
+     "NASA"
+    ],
+    "answer": 2,
+    "explain": "The Federal Trade Commission (FTC) filed the case and reached the settlement."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "India",
+   "title": "Survey: 73% of college teachers use AI to prepare lectures, but few colleges have changed how they assess students.",
+   "summary": "TeamLease EdTech and Digivarsity released 'The AI-Ready Educator' report on 17 December, based on 3,420 responses from public, government-aided and private higher education institutions. It found 72.8% of educators use AI to prepare lectures and notes and 54.8% use it to set questions. But only 4.9% reported institution-wide changes to assessments because of generative AI, and nearly 29% said nothing had changed. Most teachers (71.9%) learnt AI on their own; only 6.1% learnt through training by their institution.",
+   "gk": "Generative AI creates new text, images or code from prompts. The National Education Policy (NEP) 2020 stresses continuous teacher professional development.",
+   "source": "ThePrint and Business Today, 17 Dec 2026",
+   "url": "https://theprint.in/india/education/ai-is-reshaping-classrooms-but-higher-education-institutes-lag-in-assessments-faculty-training-report/3129329/",
+   "exam": "'The AI-Ready Educator' (TeamLease EdTech + Digivarsity): 3,420 respondents; 72.8% use AI for lectures; only 4.9% changed assessments institution-wide; 71.9% self-taught.",
+   "quiz": {
+    "q": "What share of educators in the TeamLease EdTech survey reported institution-wide changes to assessment because of AI?",
+    "options": [
+     "4.9%",
+     "16.7%",
+     "28.8%",
+     "72.8%"
+    ],
+    "answer": 0,
+    "explain": "Only 4.9% reported institution-wide changes to assessment design or conduct."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "Rupnagar · Punjab",
+   "title": "IIT Ropar's 'DeployAI 2026' winter school draws over 700 learners from 23 states.",
+   "summary": "IIT Ropar's School of Artificial Intelligence and Data Engineering is running DeployAI 2026, a 14-day AI winter school that continues until 22 December. It received over 700 registrations from 23 states and five Union Territories, with about 100 participants on campus and more than 600 online. The course is taught by 18 experts from 12 organisations and focuses on putting AI to practical use.",
+   "gk": "IIT Ropar is in Rupnagar district, Punjab, and was set up in 2008. India's national AI programme is the IndiaAI Mission, approved in 2024.",
+   "source": "Authentic Press News, 9 Dec 2026 (course runs till 22 Dec)",
+   "url": "https://authenticpress.news/iit-ropar-launches-14-day-ai-winter-school-700-enrol/",
+   "exam": "DeployAI 2026: 14-day AI winter school by IIT Ropar (sAIDE), till 22 Dec; 700+ registrations from 23 states and 5 UTs; 18 experts from 12 organisations.",
+   "quiz": {
+    "q": "IIT Ropar, which is running the DeployAI 2026 winter school, is in which state?",
+    "options": [
+     "Haryana",
+     "Himachal Pradesh",
+     "Uttarakhand",
+     "Punjab"
+    ],
+    "answer": 3,
+    "explain": "IIT Ropar is in Rupnagar, Punjab."
+   }
+  }
+ ],
+ "weather": {
+  "city": "Delhi-NCR",
+  "days": [
+   {
+    "date": "2026-12-18",
+    "condition": "Mist and shallow fog in the morning, moderate fog in a few places; partly cloudy",
+    "max": 20,
+    "min": 6
+   },
+   {
+    "date": "2026-12-19",
+    "condition": "Mist and shallow fog in the morning; partly cloudy",
+    "max": 21,
+    "min": 7
+   },
+   {
+    "date": "2026-12-20",
+    "condition": "Shallow fog in a few places in the morning; partly cloudy",
+    "max": 21,
+    "min": 9
+   },
+   {
+    "date": "2026-12-21",
+    "condition": "Shallow fog in the morning; mainly clear, light showers possible",
+    "max": 22,
+    "min": 9
+   },
+   {
+    "date": "2026-12-22",
+    "condition": "Shallow fog in the morning; mainly clear, light showers possible",
+    "max": 22,
+    "min": 10
+   }
+  ],
+  "facts": [
+   {
+    "label": "Sunrise",
+    "value": "07:08 (IMD)"
+   },
+   {
+    "label": "Sunset",
+    "value": "about 17:27 (IMD)"
+   },
+   {
+    "label": "Max on 16 Dec (Safdarjung)",
+    "value": "22.9 °C, 0.1 °C below normal"
+   },
+   {
+    "label": "Min on 16 Dec (Safdarjung)",
+    "value": "5.2 °C, 3.4 °C below normal"
+   }
+  ],
+  "note": "Cold mornings continue, with the minimum near 5-7 °C today; nights should warm a little over the weekend. A western disturbance reaches the hills from today, and IMD said on 17 December that Delhi and Haryana may get light showers on 21-22 December (its earlier Delhi bulletin showed no rain). Temperatures shown are mid-points of the ranges in IMD's Delhi forecast issued on the evening of 16 December. Thursday's (17 Dec) observed readings were not available this morning, so 16 December figures are shown.",
+  "regions": [
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Uttar Pradesh",
+    "outlook": "Dense fog in East and West UP for the next few days, and cold-day conditions in parts of East UP. Some districts have shut schools."
+   },
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Punjab, Haryana, Chandigarh & Delhi",
+    "outlook": "Dense fog in isolated pockets till 18 December. Scattered rain likely in Punjab on 20-22 December and light showers in Haryana and Delhi on 21-22 December."
+   },
+   {
+    "icon": "snow",
+    "alert": true,
+    "name": "Jammu & Kashmir, Ladakh & Himachal Pradesh",
+    "outlook": "A western disturbance from 18 December; widespread rain and snow on 20-21 December, heavy in places in J&K. Severe cold-day conditions likely in Himachal on 20-21 December."
+   },
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Bihar",
+    "outlook": "Very dense fog on 17 December and dense fog on 18 December."
+   },
+   {
+    "icon": "rain",
+    "alert": false,
+    "name": "Uttarakhand",
+    "outlook": "Light rain likely on 19-22 December, with cold-day conditions in parts of the state."
+   },
+   {
+    "icon": "rain",
+    "alert": false,
+    "name": "Andaman & Nicobar Islands",
+    "outlook": "Rain likely through 22 December."
+   }
+  ],
+  "source": "IMD Delhi forecast issued 16 Dec 2026 (20:45 IST); ETV Bharat and Business Today, 17 Dec 2026, citing IMD",
+  "url": "https://www.etvbharat.com/en/bharat/delhi-ncr-wakes-up-to-dense-fog-flights-and-train-services-hit-western-disturbance-to-bring-rain-snow-across-north-india-enn26121701428"
+ },
+ "aqi": {
+  "asOf": "CPCB readings at 7 am on Thursday, 17 December, for all five cities (as reported by FOEJ Media). The CPCB 4 pm bulletin for 17 December could not be found this morning.",
+  "cities": [
+   {
+    "name": "Ghaziabad",
+    "aqi": 246,
+    "home": true
+   },
+   {
+    "name": "Delhi",
+    "aqi": 308
+   },
+   {
+    "name": "Noida",
+    "aqi": 236
+   },
+   {
+    "name": "Gurugram",
+    "aqi": 252
+   },
+   {
+    "name": "Faridabad",
+    "aqi": 112
+   }
+  ],
+  "note": "Delhi's air turned 'very poor' (308) on Thursday morning, up from 263 a day earlier, and Sonia Vihar touched 'severe' (403). Ghaziabad, Noida and Gurugram were 'poor', while Faridabad was 'moderate'. Another report (ETV Bharat) put Ghaziabad at 229 and Noida at 209 around the same time. IMD's early warning system expects Delhi to improve to 'poor' between 18 and 20 December. No change in the GRAP stage was reported; Stage II was the last stage reported in force across Delhi-NCR. Children with asthma should avoid hard outdoor exercise in the early morning.",
+  "source": "FOEJ Media and ETV Bharat (CPCB data), Kashmir Observer (IMD EWS), 17 Dec 2026",
+  "url": "https://foej.in/delhi-air-quality-aqi-rises-to-308-sonia-vihar-severe"
+ }
+}
