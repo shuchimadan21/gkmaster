@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-20",
+ "title": "Japan gives ₹6,624 crore loan for Delhi Metro Phase 5A; seven killed in Bangladesh clashes; India's squash men win first World Team bronze",
+ "updatedAt": "2026-12-20T06:15:00+05:30",
+ "morning": {
+  "greeting": "Good morning!",
+  "line": "It's Sunday, 20 December. A holiday for most schools, with a misty start in Delhi-NCR but a slightly warmer night than last week. A good day to catch up on reading and revision.",
+  "thought": "A metro line is built one pillar at a time, long before the first train runs. Small steady effort today is how big journeys become possible tomorrow.",
+  "day": {
+   "name": "International Human Solidarity Day",
+   "about": "The United Nations observes 20 December as International Human Solidarity Day. It reminds us that people and countries must work together to end poverty and help one another, and it celebrates unity in diversity."
+  },
+  "word": {
+   "word": "Accountability",
+   "meaning": "(noun) the duty to explain your actions and accept responsibility for them.",
+   "example": "Nepal asked for accountability after its UN peacekeepers were killed."
+  },
+  "task": "Look at a Delhi Metro map (or any metro or bus map of your city). Find the three new Phase 5A stretches mentioned in today's news and write which existing lines they would connect to."
+ },
+ "headlines": [
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "New Delhi · India",
+   "title": "Japan gives a ₹6,624 crore loan for Delhi Metro's Phase 5A.",
+   "summary": "Japan has committed a loan of about ₹6,624 crore (JPY 111,949 million) for Phase 5A of the Delhi Metro. Notes were exchanged on 18 December, and the loan agreement is with JICA, Japan's aid agency. Phase 5A will add 16.08 km and 13 stations (10 underground, 3 elevated) at a total cost of about ₹12,015 crore. Its three stretches are R.K. Ashram Marg-Indraprastha, Aerocity-IGI Airport Terminal 1 and Tughlakabad-Kalindi Kunj.",
+   "gk": "JICA = Japan International Cooperation Agency. Delhi Metro is run by DMRC, a 50:50 joint venture of the Centre and the Delhi government; its first line opened in 2002.",
+   "source": "Cracktarget current affairs, 19 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-19-december-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "Jammu · Jammu & Kashmir",
+   "title": "Third pair of Vande Bharat trains starts between Jammu Tawi and Srinagar.",
+   "summary": "Railway Minister Ashwini Vaishnaw and Union Minister Jitendra Singh flagged off the third pair of Vande Bharat trains between Jammu Tawi and Srinagar by video link from New Delhi. The new train stops at Udhampur (Martyr Captain Tushar Mahajan station) and Shri Mata Vaishno Devi Katra, and runs six days a week, except Wednesdays. More than 17 lakh passengers have already travelled on the first two Vande Bharat services on this route.",
+   "gk": "India's first Vande Bharat Express was flagged off on 15 February 2019 on the New Delhi-Varanasi route. The rail link to Srinagar crosses the Chenab Bridge, the world's highest railway arch bridge.",
+   "source": "AffairsCloud current affairs, 19 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-19-december-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "Gopalganj · Bangladesh",
+   "title": "Seven killed as Sheikh Hasina's supporters clash with security forces in Bangladesh.",
+   "summary": "At least seven people were killed and more than 60 injured on 19 December when Bangladeshi security forces clashed with supporters of former Prime Minister Sheikh Hasina, local media said. The clashes took place in Gopalganj, Hasina's ancestral home, and nearby Madaripur, where her Awami League's supporters blocked highways. Hasina, 79, has lived in India since she fled the 2024 uprising; she has said she will return by 31 December. Nearly 20 people have died in protests since November.",
+   "gk": "Bangladesh became independent in 1971; its capital is Dhaka and its currency is the taka. Sheikh Hasina's father, Sheikh Mujibur Rahman, is called the founder of Bangladesh.",
+   "source": "Al Jazeera, 19 Dec 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"
+  },
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "Damascus · Syria",
+   "title": "Nepal demands accountability after an Israeli strike kills four Nepali UN peacekeepers.",
+   "summary": "Nepal's Foreign Minister Shisir Khanal, on a visit to Damascus on 19 December, called for full accountability after an Israeli strike killed four Nepali UN peacekeepers. The strike hit a position of the UN Disengagement Observer Force (UNDOF) in the Golan Heights earlier in the week. Israel said the shell 'deviated' from its target and expressed regret. The UN Security Council condemned the strike, and people in Kathmandu protested outside the Israeli embassy.",
+   "gk": "UN peacekeepers wear blue helmets. India and Nepal are among the largest contributors of troops to UN peacekeeping missions.",
+   "source": "Al Jazeera, 19 Dec 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers"
+  },
+  {
+   "aud": "students",
+   "cat": "Environment",
+   "place": "Changlang · Arunachal Pradesh",
+   "title": "Scientists find a new Begonia plant species in Arunachal Pradesh.",
+   "summary": "A new flowering plant species, Begonia changlangensis, has been found at Vijoynagar in Arunachal Pradesh's Changlang district, at a height of about 1,100-1,250 metres. Another species, Begonia repenticaulis, described in 1939 and known only from Yunnan in China, has been recorded in India for the first time. Separately, researchers in Tamil Nadu have proposed a new subspecies of bat, the Nellai Golden Leaf-nosed Bat.",
+   "gk": "Arunachal Pradesh is part of the Eastern Himalaya, one of the world's biodiversity hotspots. India has four biodiversity hotspots: Himalaya, Indo-Burma, Western Ghats-Sri Lanka and Sundaland.",
+   "source": "AffairsCloud current affairs, 19 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-19-december-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "Cheongju · South Korea",
+   "title": "India's men win their first-ever bronze at the World Team Squash Championships.",
+   "summary": "India's fifth-seeded men's team lost 1-2 to France in the semifinal at Cheongju, South Korea, but won bronze, India's first medal at the event. It beats India's fifth place at the 2024 edition in Hong Kong. Egypt and France will play the final.",
+   "gk": "In the World Team Squash Championships, both losing semifinalists get bronze medals. Squash will make its Olympic debut at Los Angeles 2028.",
+   "source": "Cracktarget current affairs, 19 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-19-december-2026/"
+  },
+  {
+   "aud": "adults",
+   "cat": "Banking",
+   "place": "New Delhi · India",
+   "title": "Bill planned to raise the FDI limit in public sector banks from 20% to 49%.",
+   "summary": "The government plans to bring the Banking Corporate Governance Reforms Bill, 2026 in the Winter Session of Parliament. It would raise the foreign direct investment (FDI) limit in public sector banks from 20% to 49%. It is one of seven Bills planned for the session. Private banks can already have up to 74% foreign investment. Shares of public sector banks rose by up to 3.5% after the reports.",
+   "gk": "FDI = Foreign Direct Investment. India's public sector banks are governed mainly by the Banking Companies (Acquisition and Transfer of Undertakings) Acts of 1970 and 1980.",
+   "source": "Cracktarget current affairs, 19 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-19-december-2026/",
+   "exam": "Banking Corporate Governance Reforms Bill, 2026: FDI cap in PSBs 20% → 49%; private banks up to 74%; planned for Winter Session."
+  },
+  {
+   "aud": "adults",
+   "cat": "Economy",
+   "place": "New Delhi · India",
+   "title": "IRFC pays ₹1,245 crore interim dividend; it is India's 15th Maharatna CPSE.",
+   "summary": "Railway Minister Ashwini Vaishnaw handed Finance Minister Nirmala Sitharaman an interim dividend cheque of ₹1,245 crore for 2026-27 from Indian Railway Finance Corporation (IRFC). IRFC is the first company under the Railway Ministry, and the 15th central public sector enterprise overall, to get Maharatna status. Maharatna firms can invest up to ₹5,000 crore or 15% of net worth in a project without prior government approval.",
+   "gk": "IRFC was set up in 1986 and raises money to fund Indian Railways' trains and assets. The other CPSE categories are Navratna and Miniratna.",
+   "source": "Cracktarget current affairs, 19 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-19-december-2026/",
+   "exam": "IRFC (est. 1986): 15th Maharatna CPSE, first under Railways; interim dividend ₹1,245 crore (FY 2026-27). Maharatna: invest up to ₹5,000 crore or 15% of net worth without approval."
+  },
+  {
+   "aud": "adults",
+   "cat": "Scheme",
+   "place": "New Delhi · India",
+   "title": "Semicon 2.0: chip design support guidelines launched; scheme outlay ₹1,27,500 crore.",
+   "summary": "IT Minister Ashwini Vaishnaw launched the Pillar 1 (Design) Guidelines under Semicon 2.0 on 18 December, for design infrastructure support through the India Semiconductor Mission portal. Support covers chips and modules of national importance, commercial designs, and Design Linked Incentive (DLI) projects. Semicon 1.0 approved 12 projects in six states worth ₹1.64 lakh crore; Semicon 2.0 has an outlay of ₹1,27,500 crore. Under the Chips to Startup (C2S) programme, over 90,000 students have been trained.",
+   "gk": "ISM = India Semiconductor Mission, under the Ministry of Electronics and IT (MeitY). A semiconductor (like silicon) conducts electricity better than an insulator but less than a metal.",
+   "source": "Cracktarget current affairs, 19 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-19-december-2026/",
+   "exam": "Semicon 2.0 Pillar 1 (Design) Guidelines: launched 18 Dec 2026; outlay ₹1,27,500 crore; Semicon 1.0: 12 projects, 6 states, ₹1.64 lakh crore; C2S: 400 institutions, 105 startups."
+  },
+  {
+   "aud": "adults",
+   "cat": "Governance",
+   "place": "New Delhi · India",
+   "title": "UIDAI deactivates over 3 crore Aadhaar numbers of people who have died.",
+   "summary": "The Unique Identification Authority of India (UIDAI) has deactivated more than 3 crore Aadhaar numbers of deceased persons to keep its database accurate. Death records came from the Registrar General of India, state and UT governments, the public distribution system, major banks and the National Social Assistance Programme. UIDAI plans to widen data-sharing to update its Central Identities Data Repository (CIDR).",
+   "gk": "Aadhaar is a 12-digit identity number. It has legal backing under the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016; UIDAI works under MeitY.",
+   "source": "Cracktarget current affairs, 19 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-19-december-2026/",
+   "exam": "UIDAI deactivated 3 crore+ Aadhaar numbers of deceased (PIB, 18 Dec 2026); data from RGI, States/UTs, PDS, banks, NSAP; CIDR = Central Identities Data Repository; Aadhaar Act 2016."
+  },
+  {
+   "aud": "adults",
+   "cat": "International",
+   "place": "Sankhuwasabha · Nepal",
+   "title": "India-Nepal financing pact signed for the 900 MW Arun-3 hydropower project.",
+   "summary": "Investment Board Nepal, SJVN Arun-3 Power Development Company and lenders signed a tripartite agreement for the 900 MW Arun-3 hydropower project. It is a run-of-river plant on the Arun River in Nepal's Sankhuwasabha district, built on a 30-year BOOT model. Nepal will get 21.9% of the power (197.1 MW) free for 25 years, and surplus power will go to Bihar via the Dhalkebar-Muzaffarpur line. Loans of ₹6,333.45 crore come from a seven-bank group led by SBI and PNB.",
+   "gk": "BOOT = Build, Own, Operate, Transfer. SJVN is a central PSU under the Ministry of Power, headquartered in Shimla.",
+   "source": "AffairsCloud current affairs, 19 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-19-december-2026/",
+   "exam": "Arun-3 (900 MW, run-of-river, Arun River, Sankhuwasabha, Nepal): SJVN; BOOT 30 years; Nepal gets 21.9% (197.1 MW) free; debt ₹6,333.45 crore led by SBI & PNB."
+  },
+  {
+   "aud": "adults",
+   "cat": "Appointment",
+   "place": "Bengaluru · Karnataka",
+   "title": "RBI approves Ajay Kanwal's reappointment as MD & CEO of Jana Small Finance Bank till 2030.",
+   "summary": "The RBI on 17 December approved the reappointment of Ajay Kanwal as Managing Director and CEO of Jana Small Finance Bank for three years, from 21 March 2027 to 20 March 2030. It is his fourth straight term, taking his tenure to 12 years since March 2018. He began his career at Citibank and joined Jana in 2017.",
+   "gk": "Small finance banks serve small businesses, farmers and low-income groups. RBI rules cap the tenure of an MD & CEO of a private bank at 15 years.",
+   "source": "AffairsCloud current affairs, 19 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-19-december-2026/",
+   "exam": "Ajay Kanwal reappointed MD & CEO, Jana SFB (HQ Bengaluru): 21 Mar 2027–20 Mar 2030, 4th term; RBI cap on MD/CEO tenure: 15 years."
+  }
+ ],
+ "quiz": [
+  {
+   "headline": 1,
+   "q": "Which country is giving a loan for Delhi Metro's Phase 5A?",
+   "options": [
+    "South Korea",
+    "Germany",
+    "Japan",
+    "France"
+   ],
+   "answer": 2,
+   "explain": "Japan committed about ₹6,624 crore through JICA."
+  },
+  {
+   "headline": 2,
+   "q": "The new Vande Bharat pair runs between Srinagar and which station?",
+   "options": [
+    "Jammu Tawi",
+    "Pathankot",
+    "Amritsar",
+    "Udhampur"
+   ],
+   "answer": 0,
+   "explain": "The third Vande Bharat pair runs Jammu Tawi-Srinagar, stopping at Udhampur and Katra."
+  },
+  {
+   "headline": 3,
+   "q": "In which Bangladeshi district, Sheikh Hasina's ancestral home, did clashes break out?",
+   "options": [
+    "Chittagong",
+    "Sylhet",
+    "Khulna",
+    "Gopalganj"
+   ],
+   "answer": 3,
+   "explain": "The clashes took place in Gopalganj and neighbouring Madaripur."
+  },
+  {
+   "headline": 4,
+   "q": "Peacekeepers of which country were killed in the Israeli strike in the Golan Heights?",
+   "options": [
+    "India",
+    "Nepal",
+    "Ghana",
+    "Fiji"
+   ],
+   "answer": 1,
+   "explain": "Four Nepali peacekeepers of UNDOF were killed."
+  },
+  {
+   "headline": 5,
+   "q": "The new plant species Begonia changlangensis was found in which state?",
+   "options": [
+    "Sikkim",
+    "Meghalaya",
+    "Assam",
+    "Arunachal Pradesh"
+   ],
+   "answer": 3,
+   "explain": "It was found at Vijoynagar in Changlang district, Arunachal Pradesh."
+  },
+  {
+   "headline": 6,
+   "q": "Which team beat India in the World Team Squash semifinal?",
+   "options": [
+    "France",
+    "Egypt",
+    "Switzerland",
+    "England"
+   ],
+   "answer": 0,
+   "explain": "India lost 1-2 to France and took bronze."
+  },
+  {
+   "headline": 7,
+   "q": "What FDI limit in public sector banks does the planned Bill propose?",
+   "options": [
+    "26%",
+    "74%",
+    "49%",
+    "100%"
+   ],
+   "answer": 2,
+   "explain": "The limit would rise from 20% to 49%."
+  },
+  {
+   "headline": 8,
+   "q": "IRFC has become India's which numbered Maharatna CPSE?",
+   "options": [
+    "10th",
+    "15th",
+    "13th",
+    "20th"
+   ],
+   "answer": 1,
+   "explain": "IRFC is the 15th Maharatna and the first under the Railway Ministry."
+  },
+  {
+   "headline": 9,
+   "q": "What is the outlay of Semicon 2.0?",
+   "options": [
+    "₹76,000 crore",
+    "₹1.64 lakh crore",
+    "₹50,000 crore",
+    "₹1,27,500 crore"
+   ],
+   "answer": 3,
+   "explain": "Semicon 2.0 has an outlay of ₹1,27,500 crore."
+  },
+  {
+   "headline": 10,
+   "q": "About how many Aadhaar numbers of deceased persons has UIDAI deactivated?",
+   "options": [
+    "Over 3 crore",
+    "Over 30 lakh",
+    "Over 30 crore",
+    "Over 3 lakh"
+   ],
+   "answer": 0,
+   "explain": "UIDAI deactivated more than 3 crore such numbers."
+  },
+  {
+   "headline": 11,
+   "q": "Surplus power from the Arun-3 project will be exported to which Indian state?",
+   "options": [
+    "Uttar Pradesh",
+    "West Bengal",
+    "Bihar",
+    "Sikkim"
+   ],
+   "answer": 2,
+   "explain": "Surplus power goes to Bihar via the Dhalkebar-Muzaffarpur line."
+  },
+  {
+   "headline": 12,
+   "q": "Ajay Kanwal has been reappointed MD & CEO of which bank?",
+   "options": [
+    "AU Small Finance Bank",
+    "Jana Small Finance Bank",
+    "Equitas Small Finance Bank",
+    "Ujjivan Small Finance Bank"
+   ],
+   "answer": 1,
+   "explain": "RBI approved his fourth term at Jana SFB, till March 2030."
+  }
+ ],
+ "ai": [
+  {
+   "aud": "students",
+   "place": "New Delhi · India",
+   "title": "President Murmu launches PRATHAM, India's first home-built military AI language model.",
+   "summary": "President Droupadi Murmu inaugurated PRATHAM, described as India's first sovereign foundational large language model (LLM) for the military, during Vijay Diwas events in New Delhi. It was built by Neuralix AI on EKAM AI, the Army's own AI platform, which has over 3,000 users. The ₹50 crore project is jointly funded by Neuralix AI and the Defence Ministry under iDEX's ADITI 2.0. The 10-billion-parameter model was trained from scratch in India and runs on a secure computer network cut off from the internet.",
+   "gk": "An LLM is an AI system trained on huge amounts of text to understand and write language. Vijay Diwas (16 December) marks India's victory in the 1971 war.",
+   "source": "AffairsCloud current affairs, 19 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-19-december-2026/",
+   "quiz": {
+    "q": "What is PRATHAM?",
+    "options": [
+     "A new satellite",
+     "A missile system",
+     "India's first sovereign military AI language model",
+     "A Navy warship"
+    ],
+    "answer": 2,
+    "explain": "PRATHAM is a 10-billion-parameter military LLM built in India on the Army's EKAM AI platform."
+   }
+  },
+  {
+   "aud": "students",
+   "place": "Chicago · USA",
+   "title": "US study: schools that gave teachers AI tools saw small gains in students' scores.",
+   "summary": "A new study by economists from the University of Chicago, the University of Texas at Austin and the University of Rochester looked at over 350 US school districts that bought AI tools for teachers. Two years after adopting them, maths and reading scores in grades 3-8 rose about 0.07 standard deviations more than in other districts, with middle-school maths gaining most. The licences cost about $4 per student. A separate trial in Turkey found no average gain, so researchers say AI helps only when used well.",
+   "gk": "A 'standard deviation' measures how spread out scores are; in education research, a gain of 0.07 is small but meaningful across millions of students.",
+   "source": "Governing (The Hechinger Report), 18 Dec 2026",
+   "url": "https://www.governing.com/artificial-intelligence/schools-that-invest-in-ai-tools-for-teachers-see-gains-in-student-achievement",
+   "quiz": {
+    "q": "Which group of students gained most in the US study of teacher AI tools?",
+    "options": [
+     "Primary school, reading",
+     "College students",
+     "High school, science",
+     "Middle school, maths"
+    ],
+    "answer": 3,
+    "explain": "Middle schoolers' maths scores rose most, by about 0.15 standard deviations."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "Dehradun · Uttarakhand",
+   "title": "MeitY-STPI set up IGNITE Centre of Excellence in Dehradun for AI and Industry 4.0 startups.",
+   "summary": "MeitY, Software Technology Parks of India (STPI) and the Uttarakhand government have set up the IGNITE Centre of Excellence at the IT Park in Dehradun. The 5,000 sq ft centre has 2,500 sq ft of incubation space, with IIT Roorkee as academic partner. It will support startups in smart manufacturing, IoT, AI, cyber security and data analytics. Its first Open Challenge Program was launched in September 2026.",
+   "gk": "STPI was set up in 1991 under MeitY to promote software exports. Industry 4.0 means factories using AI, sensors (IoT) and automation.",
+   "source": "AffairsCloud current affairs, 19 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-19-december-2026/",
+   "exam": "IGNITE CoE: MeitY + STPI + Uttarakhand govt, IT Park Dehradun; academic partner IIT Roorkee; focus Industry 4.0 (AI, IoT, cyber security). STPI est. 1991.",
+   "quiz": {
+    "q": "Which institution is the academic partner of the IGNITE CoE in Dehradun?",
+    "options": [
+     "IIT Roorkee",
+     "IIT Delhi",
+     "IIT Kanpur",
+     "IISc Bengaluru"
+    ],
+    "answer": 0,
+    "explain": "IIT Roorkee is the academic partner of the MeitY-STPI IGNITE centre."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "Bengaluru · Karnataka",
+   "title": "Karnataka and US state of Maryland sign pact on quantum, AI and cyber security.",
+   "summary": "The Government of Karnataka and the Government of Maryland, USA, signed a Joint Declaration of Intent on technology and innovation. It covers quantum technologies, AI and cyber security, aerospace and defence, biotechnology and startups. Maryland's 'Capital of Quantum' initiative aims to raise over USD 1 billion in five years, alongside Karnataka's ₹1,000 crore quantum initiative. The first phase of cooperation is two years.",
+   "gk": "India's National Quantum Mission was approved in 2023 with an outlay of about ₹6,003 crore. Maryland's capital is Annapolis.",
+   "source": "AffairsCloud current affairs, 19 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-19-december-2026/",
+   "exam": "Karnataka-Maryland (USA) Joint Declaration of Intent: quantum, AI, cyber security, aerospace, biotech; Maryland 'Capital of Quantum' (USD 1 bn+/5 yrs); Karnataka ₹1,000 crore quantum initiative; 2-year initial period.",
+   "quiz": {
+    "q": "Karnataka signed a technology pact with which US state?",
+    "options": [
+     "California",
+     "Texas",
+     "Maryland",
+     "Washington"
+    ],
+    "answer": 2,
+    "explain": "Karnataka and Maryland signed a Joint Declaration of Intent on quantum, AI and more."
+   }
+  }
+ ],
+ "weather": {
+  "city": "Delhi-NCR",
+  "days": [
+   {
+    "date": "2026-12-20",
+    "condition": "Shallow fog in the morning, moderate in places; partly cloudy",
+    "max": 23,
+    "min": 9
+   },
+   {
+    "date": "2026-12-21",
+    "condition": "Mist or moderate fog in the morning; mainly clear",
+    "max": 23,
+    "min": 10
+   },
+   {
+    "date": "2026-12-22",
+    "condition": "Morning mist and fog; mainly clear",
+    "max": 23,
+    "min": 11
+   },
+   {
+    "date": "2026-12-23",
+    "condition": "Morning mist and fog; mainly clear",
+    "max": 22,
+    "min": 11
+   },
+   {
+    "date": "2026-12-24",
+    "condition": "Morning fog; clouds may build, light rain possible from 24 Dec",
+    "max": 23,
+    "min": 11
+   }
+  ],
+  "facts": [
+   {
+    "label": "Sunrise",
+    "value": "07:09"
+   },
+   {
+    "label": "Sunset",
+    "value": "about 17:28"
+   },
+   {
+    "label": "18 Dec at Safdarjung",
+    "value": "Max 21.2 °C, min 8.2 °C (0.1 °C above normal)"
+   },
+   {
+    "label": "18 Dec at Palam",
+    "value": "Max 19.0 °C, min 6.5 °C (2.1 °C below normal)"
+   }
+  ],
+  "note": "Nights are getting a little warmer: IMD expects minimums to rise by 2-3 °C over the next few days, but morning mist and fog will continue, so take care on the roads early. A fresh western disturbance is likely from the night of 22 December, and light rain is possible in Delhi-NCR around 24-26 December. All temperatures are the middle of IMD's forecast ranges issued on the evening of 18 December (for example 22-24 °C shown as 23 °C). Saturday's (19 Dec) observed temperatures were not available this morning, so 'yesterday' figures are for 18 December.",
+  "regions": [
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Punjab, Haryana, Chandigarh, Delhi & Uttarakhand",
+    "outlook": "Dense fog in places in the mornings; moderate fog likely in Delhi till 24 December."
+   },
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Uttar Pradesh & Bihar",
+    "outlook": "Dense fog likely, with very dense fog in parts of Uttar Pradesh."
+   },
+   {
+    "icon": "snow",
+    "alert": false,
+    "name": "Jammu & Kashmir, Ladakh & Himachal Pradesh",
+    "outlook": "Rain and snowfall likely."
+   },
+   {
+    "icon": "fog",
+    "alert": false,
+    "name": "North-East India & Odisha",
+    "outlook": "Dense fog till 21 December in Assam, Meghalaya, Nagaland, Manipur, Mizoram and Tripura, and till 22 December in Odisha."
+   },
+   {
+    "icon": "smog",
+    "alert": false,
+    "name": "Delhi-NCR air",
+    "outlook": "Air quality expected to stay 'poor' and may turn 'very poor' on 21-22 December as winds slow."
+   }
+  ],
+  "source": "IMD Regional Met Centre New Delhi bulletin (18 Dec 2026, 21:00 IST); The Week and The Statesman (19 Dec 2026), citing IMD",
+  "url": "https://www.theweek.in/news/india/2026/12/19/delhi-to-get-relief-from-cold-weather-temperatures-set-to-increase-by-december-24.html"
+ },
+ "aqi": {
+  "asOf": "Delhi: CPCB 24-hour average from the 4 pm bulletin of Saturday, 19 December (PTI). Ghaziabad, Noida, Gurugram and Faridabad: CPCB readings reported by The Week on 19 December (time of reading not stated). The overnight figures were not available this early.",
+  "cities": [
+   {
+    "name": "Ghaziabad",
+    "aqi": 170,
+    "home": true
+   },
+   {
+    "name": "Delhi",
+    "aqi": 248
+   },
+   {
+    "name": "Noida",
+    "aqi": 152
+   },
+   {
+    "name": "Gurugram",
+    "aqi": 234
+   },
+   {
+    "name": "Faridabad",
+    "aqi": 105
+   }
+  ],
+  "note": "Delhi stayed 'poor' at 248 on Saturday, slightly better than Friday's 250 and much better than Thursday's 322. Of its 59 stations, 13 were 'very poor'; Punjabi Bagh was the worst at 344 at 4 pm. Ghaziabad (170), Noida (152) and Faridabad (105) were 'moderate', and Gurugram (234) was 'poor'. IMD's early-warning system expects 'poor' air today and 'very poor' on 21-22 December as winds slow down. No change in the GRAP stage was reported; Stage II was the last stage reported in force across Delhi-NCR. Children with asthma should avoid hard outdoor exercise early in the morning.",
+  "source": "ThePrint (PTI, CPCB data) and The Week, 19 Dec 2026",
+  "url": "https://theprint.in/india/delhis-air-quality-poor-with-248-aqi-likely-to-deteriorate-on-monday/3131320/"
+ }
+}
