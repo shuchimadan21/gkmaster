@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-21",
+ "title": "Winter Session of Parliament begins; Delhi air turns 'very poor' again; India win U-19 Women's Asia Cup",
+ "updatedAt": "2026-12-21T06:20:00+05:30",
+ "morning": {
+  "greeting": "Good morning!",
+  "line": "It's Monday, 21 December, the start of a new school week. Delhi-NCR wakes up to mist and fog, and the air has turned 'very poor' again, so wear a mask if you travel early.",
+  "thought": "Today is the shortest day of the year, yet the sun still rises and does its full work. Even on days that feel short or hard, show up and give your best.",
+  "day": {
+   "name": "World Meditation Day & Winter Solstice",
+   "about": "The United Nations declared 21 December as World Meditation Day in 2024, with India among the countries that proposed it. 21 December is also the winter solstice in the Northern Hemisphere: the sun is overhead the Tropic of Capricorn, so we get the shortest day and the longest night of the year."
+  },
+  "word": {
+   "word": "Deadlock",
+   "meaning": "(noun) a situation in which people cannot agree, so no progress can be made.",
+   "example": "A deadlock in the UN Security Council has delayed the choice of the next Secretary-General."
+  },
+  "task": "Note today's sunrise (07:10) and sunset (about 17:29) times and work out how long the day is. Check again on 21 March and compare."
+ },
+ "headlines": [
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "New Delhi · India",
+   "title": "Winter Session of Parliament begins today and runs till 30 December.",
+   "summary": "The Winter Session of Parliament starts today, Monday 21 December, and will end on 30 December. It is a short session with seven sittings, and six new Bills have been listed. The government held an all-party meeting on Sunday, 20 December, to seek cooperation from all parties for smooth functioning of both Houses.",
+   "gk": "Under Article 85 of the Constitution, the President summons Parliament, and the gap between two sessions cannot be more than six months. Parliament usually has three sessions: Budget, Monsoon and Winter.",
+   "source": "Cracktarget current affairs, 20 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-20-december-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "New Delhi · India",
+   "title": "NCPCR releases draft rules for children's safe use of social media and online games.",
+   "summary": "The National Commission for Protection of Child Rights (NCPCR) has released draft guidelines on 'Responsible, Safe and Age-Appropriate Use of Social Media and Gaming Platforms by Children'. They suggest age checks, parental consent controls, privacy settings switched on by default, and limits on harmful content and addictive design. Parents, teachers, civil society and the platforms have been invited to send comments before the rules are finalised.",
+   "gk": "NCPCR was set up under the Commissions for Protection of Child Rights Act, 2005. It works under the Ministry of Women and Child Development.",
+   "source": "Cracktarget current affairs, 20 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-20-december-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "New York · United Nations",
+   "title": "UN Security Council stuck on choosing the next Secretary-General.",
+   "summary": "Members of the UN Security Council have not been able to agree on who should be the next UN Secretary-General. Because of this deadlock, Catherine Pollard, a senior UN official, has been proposed as a caretaker (temporary) chief. Antonio Guterres's second five-year term ends on 31 December 2026.",
+   "gk": "The Secretary-General is appointed by the General Assembly on the recommendation of the Security Council (Article 97 of the UN Charter). The five permanent members (USA, UK, France, Russia, China) each have a veto.",
+   "source": "Cracktarget current affairs, 20 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-20-december-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "Environment",
+   "place": "Delhi · India",
+   "title": "Delhi's air turns 'very poor' again; no relief expected for three days.",
+   "summary": "Delhi's 24-hour average Air Quality Index (AQI) rose to 304 on Sunday, up from 248 on Saturday, putting it in the 'very poor' category. Of 58 monitoring stations, 29 were 'very poor'; Nehru Nagar was the worst at 397. Weak winds and a shallow mixing layer are trapping pollution, and the early-warning system expects 'very poor' air till 23 December. Vehicles inside Delhi caused about 17% of the PM2.5 pollution, according to the Decision Support System.",
+   "gk": "AQI categories: 0-50 good, 51-100 satisfactory, 101-200 moderate, 201-300 poor, 301-400 very poor, 401-500 severe. PM2.5 means particles smaller than 2.5 micrometres, which can enter deep into the lungs.",
+   "source": "ThePrint (PTI), 20 Dec 2026",
+   "url": "https://theprint.in/india/delhis-aqi-soars-to-304-as-air-quality-worsens-to-very-poor-relief-unlikely-for-3-days/3131960/"
+  },
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "Dubai · UAE",
+   "title": "India beat Sri Lanka by 65 runs to win the U-19 Women's Asia Cup.",
+   "summary": "India's under-19 women's team won the Asia Cup final in Dubai on Sunday, beating Sri Lanka by 65 runs. India scored 172 for 4 in 20 overs, with openers Ira Jadhav (50) and Deeya Yadav (40) adding 88 runs. Nidhi Mahto hit a quick 34 not out off 17 balls. Sri Lanka could make only 107 for 9; off-spinner Uma Kashvi took 2 wickets for 14 runs.",
+   "gk": "The Asia Cup is organised by the Asian Cricket Council (ACC). The ICC, cricket's world body, has its headquarters in Dubai.",
+   "source": "Deccan Herald (PTI), 20 Dec 2026",
+   "url": "https://www.deccanherald.com/sports/cricket/u-19-womens-asia-cup-india-colts-beat-sri-lanka-by-65-runs-to-win-title-4261439"
+  },
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "India",
+   "title": "Nishtha Gupta and Devansh Singh win three golds each at Asian Youth Archery Championships.",
+   "summary": "Young archers Nishtha Gupta and Devansh Singh have each won three gold medals at the Asian Youth Archery Championships. India won five titles on Sunday, the second-last day, and top the medal table with 14 medals: 8 gold, 4 silver and 2 bronze. The pair had also won the under-18 compound mixed team gold on Saturday. The championships end today.",
+   "gk": "Archery has two main bow types: recurve (used at the Olympics) and compound (which uses pulleys). World Archery is the sport's global governing body.",
+   "source": "Sportstar (PTI) sports wrap via KioskNews, 20 Dec 2026",
+   "url": "https://kiosknews.app/article/8ff8f033dcbbb2b2"
+  },
+  {
+   "aud": "adults",
+   "cat": "Banking",
+   "place": "Mumbai · India",
+   "title": "RBI MPC minutes: 5-1 vote for 50 bps repo hike to 6%.",
+   "summary": "Minutes of the Monetary Policy Committee meeting of 4-6 December show that five of six members voted to raise the repo rate by 50 basis points to 6%. Governor Sanjay Malhotra called for a firm response to inflation. External member Dr Nagesh Kumar disagreed and wanted a smaller 25 bps hike. The minutes also flagged risks from tighter global financial conditions and commodity prices.",
+   "gk": "The MPC has six members: three from RBI (including the Governor, who has a casting vote) and three external members appointed by the Centre. It was set up under the amended RBI Act, 1934; inflation target is 4% (±2%).",
+   "source": "Cracktarget current affairs, 20 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-20-december-2026/",
+   "exam": "MPC (4-6 Dec 2026): repo +50 bps to 6%; vote 5-1; dissent: Nagesh Kumar (wanted 25 bps). MPC = 6 members, quorum 4, Governor has casting vote."
+  },
+  {
+   "aud": "adults",
+   "cat": "Economy",
+   "place": "New Delhi · India",
+   "title": "India's exports reach about $568 billion in April-October, up over 16%.",
+   "summary": "India's combined goods and services exports touched about $568 billion in the first seven months (April-October) of 2026-27, more than 16% higher than a year ago. Total exports in 2025-26 were a record $863 billion, the fifth straight year of growth. The Finance Ministry has asked public sector banks to give timely pre- and post-shipment credit and ease collateral rules for MSME exporters.",
+   "gk": "India's financial year runs from 1 April to 31 March. Export credit is supported by EXIM Bank (est. 1982) and ECGC, which insures exporters against non-payment.",
+   "source": "Cracktarget current affairs, 20 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-20-december-2026/",
+   "exam": "Exports Apr-Oct FY27 ≈ $568 bn (+16% YoY); FY26 record $863 bn (5th straight year of growth)."
+  },
+  {
+   "aud": "adults",
+   "cat": "Schemes",
+   "place": "Faridabad · Haryana",
+   "title": "Financial Inclusion Saturation Campaign covers 2.7 lakh panchayats and urban bodies.",
+   "summary": "The Department of Financial Services is running a Financial Inclusion Saturation Campaign from 21 October 2026 to 15 January 2027 across about 2.70 lakh gram panchayats and urban local bodies. It aims at full coverage under PM Jan Dhan Yojana, PMJJBY, PMSBY and Atal Pension Yojana. Camps also help with re-KYC, nomination updates, Kisan Credit Cards, unclaimed deposits and awareness about digital fraud. The DFS Secretary visited a camp at Chandaoli village in Faridabad.",
+   "gk": "PMJDY was launched on 28 August 2014. PMJJBY gives ₹2 lakh life cover; PMSBY gives ₹2 lakh accident cover; APY gives a pension of ₹1,000-5,000 a month after 60.",
+   "source": "Cracktarget current affairs, 20 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-20-december-2026/",
+   "exam": "FI Saturation Campaign: 21 Oct 2026-15 Jan 2027; DFS (Finance Ministry); ~2.70 lakh GPs/ULBs; covers PMJDY, PMJJBY, PMSBY, APY."
+  },
+  {
+   "aud": "adults",
+   "cat": "International",
+   "place": "Jaipur · Rajasthan",
+   "title": "Fourth BRICS Sherpa meeting in Jaipur prepares handover of chair to China.",
+   "summary": "The fourth meeting of BRICS Sherpas and Sous-Sherpas was held in Jaipur on 19-20 December under India's chairship. It was chaired by Rudrendra Tandon, Secretary (East) in the External Affairs Ministry and India's BRICS Sherpa. The meeting reviewed the results of India's 2026 chairship, themed 'Building for Resilience, Innovation, Cooperation and Sustainability', and prepared for handing over the chair to China for 2027.",
+   "gk": "BRICS founding members: Brazil, Russia, India, China (2009) and South Africa (joined 2010). A 'Sherpa' is a leader's personal representative who prepares summits.",
+   "source": "Cracktarget current affairs, 20 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-20-december-2026/",
+   "exam": "4th BRICS Sherpa meeting: Jaipur, 19-20 Dec 2026; India's Sherpa Rudrendra Tandon; India chair 2026 → China 2027."
+  },
+  {
+   "aud": "adults",
+   "cat": "Defence",
+   "place": "Visakhapatnam · Andhra Pradesh",
+   "title": "Navy commissions INS Amini and diving support craft DSC A22.",
+   "summary": "The Indian Navy commissioned INS Amini, an Anti-Submarine Warfare Shallow Water Craft, and DSC A22, a Diving Support Craft, at Visakhapatnam. Both vessels are built in India, by GRSE and Titagarh Rail Systems Limited. They were commissioned by Vice Admiral Sanjay Bhalla, Flag Officer Commanding-in-Chief of the Eastern Naval Command.",
+   "gk": "The Eastern Naval Command is headquartered at Visakhapatnam; the Western at Mumbai and the Southern at Kochi. GRSE (Garden Reach Shipbuilders & Engineers) is in Kolkata.",
+   "source": "JKAD World daily current affairs, 20 Dec 2026; Cracktarget",
+   "url": "https://jkadworld.com/next-exam/daily-current-affairs-20-dec-2026/",
+   "exam": "INS Amini = ASW Shallow Water Craft; DSC A22 = Diving Support Craft; commissioned at Visakhapatnam by V Adm Sanjay Bhalla (FOC-in-C, ENC)."
+  },
+  {
+   "aud": "adults",
+   "cat": "Health",
+   "place": "New Delhi · India",
+   "title": "AIIMS New Delhi holds 52nd convocation; 558 degrees awarded.",
+   "summary": "Union Health Minister J. P. Nadda addressed the 52nd convocation of AIIMS New Delhi on 19 December. A total of 558 degrees were awarded, along with five Lifetime Achievement Awards and 27 institute medals and book prizes. The AIIMS network has grown from one institute to 23, with 16 added in the past decade under the Pradhan Mantri Swasthya Suraksha Yojana (PMSSY).",
+   "gk": "AIIMS New Delhi was set up in 1956 by an Act of Parliament; Rajkumari Amrit Kaur, India's first Health Minister, led its creation. PMSSY was announced in 2003.",
+   "source": "Cracktarget current affairs, 20 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-20-december-2026/",
+   "exam": "AIIMS Delhi 52nd convocation: 558 degrees; addressed by J. P. Nadda; 23 AIIMS now, 16 added in last decade under PMSSY; AIIMS Delhi est. 1956."
+  }
+ ],
+ "quiz": [
+  {
+   "headline": 1,
+   "q": "When does the Winter Session of Parliament end this year?",
+   "options": [
+    "25 December",
+    "30 December",
+    "31 December",
+    "5 January"
+   ],
+   "answer": 1,
+   "explain": "The session runs from 21 to 30 December with seven sittings."
+  },
+  {
+   "headline": 2,
+   "q": "Which body released draft rules on children's use of social media and gaming?",
+   "options": [
+    "NCERT",
+    "UGC",
+    "NCPCR",
+    "TRAI"
+   ],
+   "answer": 2,
+   "explain": "NCPCR (National Commission for Protection of Child Rights) released the draft."
+  },
+  {
+   "headline": 3,
+   "q": "Under which Article of the UN Charter is the Secretary-General appointed?",
+   "options": [
+    "Article 97",
+    "Article 51",
+    "Article 2",
+    "Article 370"
+   ],
+   "answer": 0,
+   "explain": "Article 97 says the General Assembly appoints the SG on the Security Council's recommendation."
+  },
+  {
+   "headline": 4,
+   "q": "What was Delhi's 24-hour average AQI on Sunday?",
+   "options": [
+    "248",
+    "198",
+    "412",
+    "304"
+   ],
+   "answer": 3,
+   "explain": "It rose to 304, in the 'very poor' category."
+  },
+  {
+   "headline": 5,
+   "q": "Where was the U-19 Women's Asia Cup final played?",
+   "options": [
+    "Colombo",
+    "Dubai",
+    "Kuala Lumpur",
+    "Mumbai"
+   ],
+   "answer": 1,
+   "explain": "India beat Sri Lanka by 65 runs in Dubai."
+  },
+  {
+   "headline": 6,
+   "q": "How many gold medals did Nishtha Gupta win at the Asian Youth Archery Championships?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Five"
+   ],
+   "answer": 2,
+   "explain": "Both Nishtha Gupta and Devansh Singh won three golds each."
+  },
+  {
+   "headline": 7,
+   "q": "By how much did the RBI MPC raise the repo rate, as per the minutes?",
+   "options": [
+    "25 bps",
+    "50 bps",
+    "75 bps",
+    "No change"
+   ],
+   "answer": 1,
+   "explain": "Five of six members voted for a 50 bps hike to 6%."
+  },
+  {
+   "headline": 8,
+   "q": "What were India's total exports in 2025-26?",
+   "options": [
+    "$863 billion",
+    "$568 billion",
+    "$437 billion",
+    "$1 trillion"
+   ],
+   "answer": 0,
+   "explain": "Exports hit a record $863 billion in 2025-26."
+  },
+  {
+   "headline": 9,
+   "q": "Which of these schemes gives ₹2 lakh accident insurance cover?",
+   "options": [
+    "APY",
+    "PMJDY",
+    "PMSBY",
+    "PMJJBY"
+   ],
+   "answer": 2,
+   "explain": "PMSBY (Pradhan Mantri Suraksha Bima Yojana) is the accident cover scheme."
+  },
+  {
+   "headline": 10,
+   "q": "To which country will India hand over the BRICS chair for 2027?",
+   "options": [
+    "Brazil",
+    "Russia",
+    "South Africa",
+    "China"
+   ],
+   "answer": 3,
+   "explain": "China takes over the BRICS chairship in 2027."
+  },
+  {
+   "headline": 11,
+   "q": "INS Amini is what type of vessel?",
+   "options": [
+    "Aircraft carrier",
+    "Anti-Submarine Warfare Shallow Water Craft",
+    "Diving Support Craft",
+    "Missile destroyer"
+   ],
+   "answer": 1,
+   "explain": "INS Amini is an ASW Shallow Water Craft; DSC A22 is the diving support craft."
+  },
+  {
+   "headline": 12,
+   "q": "How many AIIMS are there now in India?",
+   "options": [
+    "15",
+    "19",
+    "23",
+    "30"
+   ],
+   "answer": 2,
+   "explain": "The network has grown to 23 AIIMS."
+  }
+ ],
+ "ai": [
+  {
+   "aud": "students",
+   "place": "Cambridge · UK",
+   "title": "Cambridge researchers: AI should help teachers judge, not judge for them.",
+   "summary": "Researchers Ying Ji and Neil Mercer of the University of Cambridge say AI tools in classrooms are good at measuring right answers and error patterns, but cannot see things like how students grow as people. They warn that teachers may start paying attention only to what AI can measure. Their paper, in the journal Frontiers of Digital Education, suggests AI results should be treated as information to help a teacher decide, not as the final decision. They note a UK survey where 88% of university students said they had used generative AI for assessments in 2025, up from 53% in 2024.",
+   "gk": "Generative AI means AI that creates new text, images or sound, like ChatGPT. The University of Cambridge was founded in 1209.",
+   "source": "Earth.com, 20 Dec 2026",
+   "url": "https://www.earth.com/science/ai-is-changing-what-teachers-pay-attention-to-in-the-classroom/",
+   "quiz": {
+    "q": "According to the Cambridge researchers, how should teachers treat AI results?",
+    "options": [
+     "As the final decision",
+     "As information to help them decide",
+     "As something to ignore",
+     "As a replacement for exams"
+    ],
+    "answer": 1,
+    "explain": "They say AI output should be data for a teacher's judgment, not the judgment itself."
+   }
+  },
+  {
+   "aud": "students",
+   "place": "New Delhi · India",
+   "title": "Indian Army gets PRATHAM, its own home-grown AI language model.",
+   "summary": "PRATHAM is India's first 'sovereign' military language model, built by the Indian Army's AI Lab under the ADITI initiative of iDEX. President Droupadi Murmu inaugurated it on 15 December during Vijay Diwas events at Army House, and the Army announced it on 17 December. It uses a 'Mixture of Experts' design, is made for the Army's needs, and aims to keep defence data safe and reduce dependence on foreign AI.",
+   "gk": "Vijay Diwas (16 December) marks India's victory in the 1971 war, which led to the creation of Bangladesh. iDEX = Innovations for Defence Excellence, launched in 2018.",
+   "source": "ThePrint (PTI), 17 Dec 2026",
+   "url": "https://theprint.in/india/indias-first-sovereign-foundational-military-language-model-pratham-launched-army/3129807/",
+   "quiz": {
+    "q": "Who inaugurated the Indian Army's AI model PRATHAM?",
+    "options": [
+     "PM Narendra Modi",
+     "Defence Minister Rajnath Singh",
+     "President Droupadi Murmu",
+     "Army Chief"
+    ],
+    "answer": 2,
+    "explain": "President Droupadi Murmu inaugurated PRATHAM on 15 December."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "New Delhi · India",
+   "title": "Rural Development Ministry holds national workshop on AI in rural development today.",
+   "summary": "The Ministry of Rural Development is holding the 'National Workshop on Leveraging AI in Rural Development 2.0' today, 21 December, at Bharat Mandapam, New Delhi. The theme is 'Building a Future-Ready Rural India through AI, Innovation and Convergence'. Sessions will cover use of AI in livelihoods, housing, monitoring of rural infrastructure, grievance redressal, and linking schemes such as MGNREGA, PMAY-G, PMGSY and DAY-NRLM.",
+   "gk": "MGNREGA (2005) guarantees 100 days of wage work a year to rural households. DAY-NRLM (2011) works through women's self-help groups.",
+   "source": "Cracktarget current affairs, 20 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-20-december-2026/",
+   "exam": "AI in Rural Development 2.0 workshop: 21 Dec 2026, Bharat Mandapam; MoRD; theme 'Future-Ready Rural India through AI, Innovation and Convergence'.",
+   "quiz": {
+    "q": "Where is the National Workshop on Leveraging AI in Rural Development 2.0 being held?",
+    "options": [
+     "Vigyan Bhawan",
+     "Yashobhoomi",
+     "Bharat Mandapam",
+     "IIT Delhi"
+    ],
+    "answer": 2,
+    "explain": "It is at Bharat Mandapam, New Delhi, on 21 December."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "New Delhi · India",
+   "title": "Jitendra Singh: AI, deep tech and quantum will drive the next industrial revolution.",
+   "summary": "Union Minister Dr Jitendra Singh, speaking at the ET Global Manufacturing Conclave 2026, said artificial intelligence, deep technology and quantum technology will power the next industrial revolution. He highlighted the IndiaAI Mission and the National Quantum Mission. He also said India's defence exports have crossed ₹25,000 crore, of which the private sector contributed about ₹15,000 crore.",
+   "gk": "The IndiaAI Mission was approved in March 2024 with an outlay of ₹10,371.92 crore. The National Quantum Mission (2023) has an outlay of about ₹6,003 crore till 2030-31.",
+   "source": "Cracktarget current affairs, 20 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-20-december-2026/",
+   "exam": "IndiaAI Mission (2024, ₹10,372 cr, under MeitY); National Quantum Mission (2023, ₹6,003 cr, DST). Defence exports > ₹25,000 cr.",
+   "quiz": {
+    "q": "Which ministry implements the IndiaAI Mission?",
+    "options": [
+     "MeitY",
+     "Ministry of Education",
+     "DST",
+     "NITI Aayog"
+    ],
+    "answer": 0,
+    "explain": "The IndiaAI Mission is implemented by the Ministry of Electronics and IT (MeitY)."
+   }
+  }
+ ],
+ "weather": {
+  "city": "Delhi-NCR",
+  "days": [
+   {
+    "date": "2026-12-21",
+    "condition": "Mist or shallow fog, moderate fog in a few places in the morning; mainly clear",
+    "max": 23,
+    "min": 9
+   },
+   {
+    "date": "2026-12-22",
+    "condition": "Shallow fog in the morning; mainly clear",
+    "max": 23,
+    "min": 10
+   },
+   {
+    "date": "2026-12-23",
+    "condition": "Shallow to moderate fog in the morning; mainly clear",
+    "max": 22,
+    "min": 11
+   },
+   {
+    "date": "2026-12-24",
+    "condition": "Shallow fog in the morning; mainly clear",
+    "max": 23,
+    "min": 11
+   },
+   {
+    "date": "2026-12-25",
+    "condition": "Shallow fog in the morning; mainly clear",
+    "max": 23,
+    "min": 11
+   }
+  ],
+  "facts": [
+   {
+    "label": "Sunrise",
+    "value": "07:10"
+   },
+   {
+    "label": "Sunset",
+    "value": "about 17:29"
+   },
+   {
+    "label": "Yesterday (20 Dec) at Safdarjung",
+    "value": "Max 23.6 °C (1.4 °C above normal), min 7.4 °C (0.4 °C below normal)"
+   },
+   {
+    "label": "19 Dec at Palam",
+    "value": "Max 19.4 °C, min 6.6 °C (2.0 °C below normal)"
+   }
+  ],
+  "note": "Mornings will stay misty and foggy, so be careful on the roads before 9 am. Nights are slowly getting warmer: IMD expects minimums to rise by 2-3 °C over the next few days, while daytime temperatures stay about the same. A fresh western disturbance is likely to affect northwest India from the night of 22 December. IMD's 19 December bulletin shows no rain for Delhi till 25 December. All temperatures are the middle of IMD's forecast ranges (for example 22-24 °C shown as 23 °C); today's figures are from the newer PTI report citing IMD.",
+  "regions": [
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Punjab, Haryana & Chandigarh",
+    "outlook": "Dense fog in the mornings; visibility dropped to zero at eight places in northern India on Sunday."
+   },
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Uttar Pradesh",
+    "outlook": "Cold conditions are getting stronger, with severe cold in Bareilly and foggy mornings."
+   },
+   {
+    "icon": "snow",
+    "alert": false,
+    "name": "Western Himalaya (J&K, Ladakh, Himachal, Uttarakhand)",
+    "outlook": "A fresh western disturbance is likely from the night of 22 December, which can bring rain or snow to the hills."
+   },
+   {
+    "icon": "smog",
+    "alert": true,
+    "name": "Delhi-NCR air",
+    "outlook": "Air quality expected to stay 'very poor' from 20 to 23 December as winds stay weak."
+   }
+  ],
+  "source": "IMD Regional Met Centre New Delhi bulletin (19 Dec 2026, 21:00 IST); ThePrint (PTI, 20 Dec 2026) citing IMD; UNI (20 Dec 2026)",
+  "url": "https://mausam.imd.gov.in/newdelhi/mcdata/delhi_forecast.pdf"
+ },
+ "aqi": {
+  "asOf": "Delhi: CPCB 24-hour average for Sunday, 20 December (PTI, published 6:48 pm). Ghaziabad, Noida, Gurugram and Faridabad: CPCB readings reported by The Week on 19 December, because no newer figures for these cities could be found this morning.",
+  "cities": [
+   {
+    "name": "Ghaziabad",
+    "aqi": 170,
+    "home": true
+   },
+   {
+    "name": "Delhi",
+    "aqi": 304
+   },
+   {
+    "name": "Noida",
+    "aqi": 152
+   },
+   {
+    "name": "Gurugram",
+    "aqi": 234
+   },
+   {
+    "name": "Faridabad",
+    "aqi": 105
+   }
+  ],
+  "note": "Delhi slipped back to 'very poor' at 304 on Sunday, up from 248 on Saturday; by Sunday evening it touched 314. 29 of 58 stations were 'very poor', with Nehru Nagar (397) and Punjabi Bagh (394) the worst. The NCR city figures are a day older (19 Dec), when Ghaziabad (170), Noida (152) and Faridabad (105) were 'moderate' and Gurugram (234) 'poor'; with Delhi worsening, they are likely higher now. The early-warning system expects 'very poor' air till 23 December. No change in the GRAP stage was reported; Stage II was the last stage reported in force. Children with asthma should avoid hard outdoor exercise in the morning.",
+  "source": "ThePrint (PTI, CPCB data), 20 Dec 2026; The Week, 19 Dec 2026",
+  "url": "https://theprint.in/india/delhis-aqi-soars-to-304-as-air-quality-worsens-to-very-poor-relief-unlikely-for-3-days/3131960/"
+ }
+}
