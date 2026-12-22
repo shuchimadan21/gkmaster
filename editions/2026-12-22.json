@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-22",
+ "title": "Parliament takes up tougher anti-doping law; IAF to induct HTT-40 'Ankur' trainer; Delhi AQI climbs to 340",
+ "updatedAt": "2026-12-22T05:44:25+05:30",
+ "morning": {
+  "greeting": "Good morning!",
+  "line": "It's Tuesday, 22 December, National Mathematics Day. Expect fog on the way to school and 'poor' to 'very poor' air across Delhi-NCR, so leave a little early and wear a mask.",
+  "thought": "Ramanujan filled notebooks with ideas long before anyone recognised them. Keep working on what you love; recognition can wait, but practice cannot.",
+  "day": {
+   "name": "National Mathematics Day",
+   "about": "India celebrates 22 December as National Mathematics Day to mark the birth anniversary of Srinivasa Ramanujan (born 22 December 1887 in Erode). He worked on number theory, infinite series and continued fractions, and became a Fellow of the Royal Society in 1918. The day was declared in 2012, his 125th birth anniversary year. This year's winter solstice also fell early today, at about 2:20 am IST."
+  },
+  "word": {
+   "word": "Truce",
+   "meaning": "(noun) an agreement between enemies to stop fighting for a certain time.",
+   "example": "Russia announced a holiday truce from 24 to 26 December."
+  },
+  "task": "Ramanujan's famous number is 1729. Find the two different ways of writing 1729 as the sum of two cubes, and share them in class."
+ },
+ "headlines": [
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "New Delhi · India",
+   "title": "Winter Session under way: Parliament to take up a tougher anti-doping law and GST changes.",
+   "summary": "The Winter Session of Parliament began on Monday and runs till 30 December. One of the main Bills is the National Anti-Doping (Amendment) Bill, 2026, which would make supplying or trafficking banned drugs to athletes a crime, with up to five years in jail. Anyone who gives doping substances to an athlete could also face up to five years' jail, a fine of up to Rs 2 lakh, or both. Three GST amendment Bills, a banking governance reform Bill and a Bill to extend protection from sealing and demolition for unauthorised colonies in Delhi till 2030 are also listed.",
+   "gk": "The National Anti-Doping Agency (NADA) works under the Ministry of Youth Affairs and Sports. The World Anti-Doping Agency (WADA), set up in 1999, has its headquarters in Montreal, Canada.",
+   "source": "Outlook India (PTI), 18 Dec 2026; CareerIndia, 21 Dec 2026",
+   "url": "https://www.outlookindia.com/national/parliament-winter-session-2026-six-new-bills-anti-doping-and-gst-amendments"
+  },
+  {
+   "aud": "students",
+   "cat": "Defence",
+   "place": "Chennai · India",
+   "title": "Air Force to induct India-made HTT-40 'Ankur' trainer aircraft today.",
+   "summary": "The Indian Air Force is scheduled to induct the HTT-40 basic trainer aircraft, named 'Ankur', today (22 December) at Air Force Station Tambaram near Chennai. The plane is designed and built in India by Hindustan Aeronautics Limited (HAL). It has a modern glass cockpit and advanced avionics, and will be used to give new pilots their first flying lessons. The ceremony includes an aerial display.",
+   "gk": "HTT stands for Hindustan Turbo Trainer. HAL is headquartered in Bengaluru. The IAF was founded on 8 October 1932, which is celebrated as Air Force Day.",
+   "source": "Bankersadda and Cracktarget current affairs, 21 Dec 2026",
+   "url": "https://bankersadda.com/daily-current-affairs-and-gk-updates-21st-december-2026"
+  },
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "Moscow · Russia",
+   "title": "Russia and Ukraine to pause fighting for three holiday periods, starting 24 December.",
+   "summary": "Russia has announced three short holiday ceasefires in the war with Ukraine: 24-26 December (Christmas), 31 December to 2 January (New Year) and 6-8 January (Orthodox Christmas). Russia's Defence Ministry said there would be no attacks with artillery, missiles or drones during these days, but only if Ukraine also holds fire. The pauses came after requests from US President Donald Trump. Ukraine's President Volodymyr Zelenskyy said he hoped the truce would not end in a return to war.",
+   "gk": "Many Orthodox churches celebrate Christmas on 7 January because they follow the older Julian calendar. The Russia-Ukraine war began in February 2022.",
+   "source": "Al Jazeera (AFP), 14 Dec 2026; Observer Voice assembly news, 21 Dec 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+  },
+  {
+   "aud": "students",
+   "cat": "Environment",
+   "place": "Delhi-NCR · India",
+   "title": "Delhi's AQI climbs to 340 as dense fog warnings cover north India.",
+   "summary": "Delhi's Air Quality Index was 340 ('very poor') on Monday morning, up from 304 on Sunday. Ghaziabad (290) and Noida (271) were 'poor' and getting worse each day. IMD expects moderate fog at many places and dense fog at a few places in Delhi on the mornings of 22 and 23 December. Dense to very dense fog is likely in Uttar Pradesh and Bihar for several days, and a fresh western disturbance may bring rain or snow to north India around 25-26 December.",
+   "gk": "A western disturbance is a storm system that starts near the Mediterranean Sea and is carried east by westerly winds. It brings winter rain to the plains and snow to the Himalayas, which helps the rabi (wheat) crop.",
+   "source": "ETV Bharat (IMD, CPCB data), 21 Dec 2026",
+   "url": "https://www.etvbharat.com/en/bharat/imd-update-winter-tightens-grip-across-north-india-south-braces-for-heavy-rain-aqi-very-poor-in-delhi-and-several-other-cities-enn26122100857"
+  },
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "Ahmedabad · India",
+   "title": "Gill (172*) and Kohli (107*) power India to a 2-1 ODI series win over Sri Lanka.",
+   "summary": "India beat Sri Lanka by nine wickets in the third and final ODI in Ahmedabad to win the series 2-1. Chasing 312, India finished on 314 for 1. Shubman Gill scored 172 not out and Virat Kohli made 107 not out, his 57th ODI century, as the two added an unbeaten 273 runs. Gill ended 2026 as the leading run-scorer in ODI cricket.",
+   "gk": "The match was played at the Narendra Modi Stadium, the largest cricket stadium in the world by seating capacity. An ODI (One Day International) has 50 overs per side.",
+   "source": "Observer Voice and CareerIndia assembly news, 21 Dec 2026",
+   "url": "https://observervoice.com/todays-school-assembly-news-headlines-21-december-2026-257574/"
+  },
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "Hyderabad · India",
+   "title": "UP Police win the All India Police T20 cricket title.",
+   "summary": "Uttar Pradesh Police beat Telangana Police by two wickets to win the third All India Police T20 Cricket Tournament in Hyderabad on 20 December. Telangana scored 172 for 9, and UP reached 173 for 8 with just one ball left. Manjeet Singh was Player of the Match for scoring 30 runs off 12 balls and taking two wickets. Telangana's Loknath Naik was Player of the Series with 524 runs; 32 teams took part.",
+   "gk": "In T20 cricket each side bats for 20 overs. The ICC Men's T20 World Cup began in 2007, and India won that first edition in South Africa.",
+   "source": "Bankersadda current affairs, 21 Dec 2026",
+   "url": "https://bankersadda.com/daily-current-affairs-and-gk-updates-21st-december-2026"
+  },
+  {
+   "aud": "adults",
+   "cat": "Banking",
+   "place": "Mumbai · India",
+   "title": "RBI holds ₹1 lakh crore 28-day Variable Rate Repo auction to ease liquidity.",
+   "summary": "The Reserve Bank of India held a 28-day Variable Rate Repo (VRR) auction for a notified amount of ₹1,00,000 crore on Monday, 21 December, under the Liquidity Adjustment Facility. The window was 9:30-10:00 am, and the funds are to be repaid on 18 January 2027. Banks borrow against government securities at market-set rates. The money is meant to meet the cash squeeze from advance tax payments and year-end demand. RBI also announced a State Government Securities auction of ₹36,550 crore.",
+   "gk": "Under the LAF, repo injects liquidity and reverse repo/SDF absorbs it. RBI manages state government borrowing under Section 21A of the RBI Act, 1934.",
+   "source": "Cracktarget current affairs, 21 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-21-december-2026/",
+   "exam": "VRR (21 Dec 2026): ₹1 lakh crore, 28 days, reversal 18 Jan 2027, under LAF. SGS auction ₹36,550 crore. Section 21A RBI Act = RBI manages state debt."
+  },
+  {
+   "aud": "adults",
+   "cat": "Banking",
+   "place": "Mumbai · India",
+   "title": "RBI lets Kotak Mahindra Bank buy up to 9.99% in IndusInd Bank and Ujjivan SFB.",
+   "summary": "The RBI has approved Kotak Mahindra Bank to acquire up to 9.99% each of the paid-up capital or voting rights of IndusInd Bank and Ujjivan Small Finance Bank. The approval letters are dated 18 December 2026 and are valid for one year, till 17 December 2027. If Kotak's holding later falls below 5%, it will need fresh RBI approval to raise it back to 5% or more.",
+   "gk": "Under RBI rules, anyone acquiring 5% or more in a private bank needs RBI's prior approval. Kotak Mahindra Bank, headquartered in Mumbai, was founded in 1985 and became a bank in 2003.",
+   "source": "AffairsCloud current affairs, 20-21 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-20-21-december-2026/",
+   "exam": "Kotak can hold up to 9.99% in IndusInd Bank & Ujjivan SFB; approval valid till 17 Dec 2027. 5%+ stake in a bank needs RBI prior approval."
+  },
+  {
+   "aud": "adults",
+   "cat": "Economy",
+   "place": "New Delhi · India",
+   "title": "Public sector banks set to cross ₹2 lakh crore combined profit in FY27.",
+   "summary": "India's 12 public sector banks are expected to earn a combined net profit of more than ₹2 lakh crore in 2026-27. They earned ₹1.10 lakh crore in the first half (April-September), 17% more than a year earlier. Their profit was ₹1.41 lakh crore in FY24, ₹1.78 lakh crore in FY25 and ₹1.98 lakh crore in FY26. Strong loan growth, fewer bad loans and better capital are the main reasons.",
+   "gk": "After the 2019-20 mergers, India has 12 public sector banks; SBI is the largest. A proposed reform Bill would raise the FDI limit in PSBs from 20% to 49%.",
+   "source": "Bankersadda current affairs, 21 Dec 2026",
+   "url": "https://bankersadda.com/daily-current-affairs-and-gk-updates-21st-december-2026",
+   "exam": "12 PSBs: H1 FY27 profit ₹1.10 lakh cr (+17%); FY26 ₹1.98 lakh cr; FY27 expected >₹2 lakh cr. Proposed FDI cap in PSBs: 20% → 49%."
+  },
+  {
+   "aud": "adults",
+   "cat": "Schemes",
+   "place": "New Delhi · India",
+   "title": "NAKSHA urban land survey to expand from 150 to 1,000 cities and towns.",
+   "summary": "A two-day national seminar on NAKSHA, organised by the Department of Land Resources (Ministry of Rural Development), ended with a plan to expand the programme from 150 to 1,000 Urban Local Bodies. NAKSHA uses aerial photos, GIS mapping and ground checks to create accurate property records in towns. Better records are expected to reduce property disputes and help municipalities collect more revenue.",
+   "gk": "NAKSHA = NAtional geospatial Knowledge-based land Survey of urban HAbitations. It runs under DILRMP, the Digital India Land Records Modernisation Programme.",
+   "source": "Cracktarget current affairs (PIB), 21 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-21-december-2026/",
+   "exam": "NAKSHA: DoLR, MoRD; under DILRMP; expansion 150 → 1,000 ULBs; uses aerial survey + GIS + ground truthing."
+  },
+  {
+   "aud": "adults",
+   "cat": "International",
+   "place": "Jaipur · Rajasthan",
+   "title": "India hands over BRICS chairship to China at Sherpa meeting in Jaipur.",
+   "summary": "India formally handed over the BRICS chairship to China on 20 December at the fourth meeting of BRICS Sherpas and Sous-Sherpas in Jaipur. India's BRICS Sherpa, Rudrendra Tandon (Secretary East, MEA), chaired the meeting and presented a handover report. China's Sous-Sherpa Wang Gang received a ceremonial gavel decorated with Jaipur Meenakari work. China will chair BRICS in 2027. India's theme was 'Building for Resilience, Innovation, Cooperation and Sustainability', and it hosted the 18th BRICS Summit in New Delhi in September 2026.",
+   "gk": "BRIC held its first summit in 2009 in Yekaterinburg, Russia; South Africa joined in 2010, making it BRICS. The New Development Bank (BRICS bank) is headquartered in Shanghai.",
+   "source": "Cracktarget and Bankersadda current affairs, 21 Dec 2026",
+   "url": "https://bankersadda.com/daily-current-affairs-and-gk-updates-21st-december-2026",
+   "exam": "BRICS chair 2027: China (handover in Jaipur, 20 Dec 2026). India's Sherpa: Rudrendra Tandon. 18th BRICS Summit: New Delhi, Sept 2026."
+  },
+  {
+   "aud": "adults",
+   "cat": "Appointments",
+   "place": "New Delhi · India",
+   "title": "Praful Patel returns as AIFF President for 2026-2030.",
+   "summary": "Praful Patel has been elected unopposed as President of the All India Football Federation (AIFF) for 2026-2030, after outgoing president Kalyan Chaubey withdrew. He took charge on 20 December; this is his fourth term. Chaubey becomes one of the Vice-Presidents. Patel's priorities include domestic leagues, youth and grassroots football, the national teams and bringing in OCI and PIO players. The AIFF faces a shortfall of ₹51.8 crore from three planned friendlies against Brazil, Uruguay and Panama.",
+   "gk": "AIFF was founded in 1937 and is headquartered in New Delhi. It is affiliated to FIFA (Zurich) and the Asian Football Confederation (Kuala Lumpur).",
+   "source": "Bankersadda current affairs, 21 Dec 2026",
+   "url": "https://bankersadda.com/daily-current-affairs-and-gk-updates-21st-december-2026",
+   "exam": "AIFF President 2026-30: Praful Patel (4th term, unopposed); predecessor Kalyan Chaubey. AIFF est. 1937, HQ New Delhi."
+  }
+ ],
+ "quiz": [
+  {
+   "headline": 1,
+   "q": "Under the proposed anti-doping amendment, what is the maximum jail term for supplying banned substances to athletes?",
+   "options": [
+    "One year",
+    "Two years",
+    "Five years",
+    "Ten years"
+   ],
+   "answer": 2,
+   "explain": "The Bill proposes up to five years' imprisonment for suppliers."
+  },
+  {
+   "headline": 2,
+   "q": "What is the name of the HTT-40 trainer aircraft being inducted by the IAF?",
+   "options": [
+    "Ankur",
+    "Tejas",
+    "Dhruv",
+    "Kiran"
+   ],
+   "answer": 0,
+   "explain": "The HAL HTT-40 basic trainer is named 'Ankur'."
+  },
+  {
+   "headline": 3,
+   "q": "Why do many Orthodox churches celebrate Christmas on 7 January?",
+   "options": [
+    "They follow the Gregorian calendar",
+    "They follow the Julian calendar",
+    "It is the winter solstice",
+    "It is a UN decision"
+   ],
+   "answer": 1,
+   "explain": "The older Julian calendar is 13 days behind the Gregorian calendar, so 25 December falls on 7 January."
+  },
+  {
+   "headline": 4,
+   "q": "Delhi's AQI of 340 falls in which category?",
+   "options": [
+    "Moderate",
+    "Poor",
+    "Severe",
+    "Very poor"
+   ],
+   "answer": 3,
+   "explain": "301-400 is 'very poor'."
+  },
+  {
+   "headline": 5,
+   "q": "How many runs did Shubman Gill score not out in the third ODI against Sri Lanka?",
+   "options": [
+    "107",
+    "143",
+    "172",
+    "200"
+   ],
+   "answer": 2,
+   "explain": "Gill made 172 not out; Kohli made 107 not out."
+  },
+  {
+   "headline": 6,
+   "q": "Which team won the third All India Police T20 Cricket Tournament?",
+   "options": [
+    "Telangana Police",
+    "Uttar Pradesh Police",
+    "Delhi Police",
+    "Punjab Police"
+   ],
+   "answer": 1,
+   "explain": "UP Police beat Telangana Police by two wickets in Hyderabad."
+  },
+  {
+   "headline": 7,
+   "q": "The 28-day VRR auction of 21 December was for what notified amount?",
+   "options": [
+    "₹1,00,000 crore",
+    "₹36,550 crore",
+    "₹50,000 crore",
+    "₹2,00,000 crore"
+   ],
+   "answer": 0,
+   "explain": "RBI notified ₹1 lakh crore; ₹36,550 crore was the state securities auction."
+  },
+  {
+   "headline": 8,
+   "q": "Up to what stake can Kotak Mahindra Bank hold in IndusInd Bank under the RBI approval?",
+   "options": [
+    "4.99%",
+    "9.99%",
+    "14.99%",
+    "26%"
+   ],
+   "answer": 1,
+   "explain": "The approval allows up to 9.99% each in IndusInd Bank and Ujjivan SFB."
+  },
+  {
+   "headline": 9,
+   "q": "What was the combined net profit of PSBs in FY26?",
+   "options": [
+    "₹1.41 lakh crore",
+    "₹1.78 lakh crore",
+    "₹2.10 lakh crore",
+    "₹1.98 lakh crore"
+   ],
+   "answer": 3,
+   "explain": "PSBs earned ₹1.98 lakh crore in FY26 and are expected to cross ₹2 lakh crore in FY27."
+  },
+  {
+   "headline": 10,
+   "q": "NAKSHA is implemented under which programme?",
+   "options": [
+    "DILRMP",
+    "PMAY-U",
+    "AMRUT",
+    "Smart Cities Mission"
+   ],
+   "answer": 0,
+   "explain": "NAKSHA runs under the Digital India Land Records Modernisation Programme."
+  },
+  {
+   "headline": 11,
+   "q": "Which country will hold the BRICS chairship in 2027?",
+   "options": [
+    "Brazil",
+    "Russia",
+    "China",
+    "South Africa"
+   ],
+   "answer": 2,
+   "explain": "India handed the chairship to China in Jaipur on 20 December."
+  },
+  {
+   "headline": 12,
+   "q": "Who was the outgoing AIFF President before Praful Patel's return?",
+   "options": [
+    "Kalyan Chaubey",
+    "Bhaichung Bhutia",
+    "Sunil Chhetri",
+    "Shaji Prabhakaran"
+   ],
+   "answer": 0,
+   "explain": "Kalyan Chaubey withdrew and became a Vice-President."
+  }
+ ],
+ "ai": [
+  {
+   "aud": "students",
+   "place": "Adelaide · Australia",
+   "title": "Anthropic suggests more oral exams in schools so AI doesn't weaken thinking.",
+   "summary": "AI company Anthropic, which makes Claude, told a Royal Commission on AI in South Australia that schools should hold more oral (spoken) assessments. It warned that AI can 'erode' students' thinking if they let it do the work. Anthropic suggested asking students to show how they reached an answer, said AI tools for school students should be designed for them and used under supervision, and noted that Claude itself is not meant for children. It also said teachers need training, time and clear guidance.",
+   "gk": "A Royal Commission is a formal public inquiry used in Commonwealth countries such as Australia. An oral exam tests understanding by asking questions out loud.",
+   "source": "Gizmodo, 21 Dec 2026",
+   "url": "https://gizmodo.com/anthropic-ai-erode-thinking-oral-exams-2000854735",
+   "quiz": {
+    "q": "What type of assessment did Anthropic suggest schools should use more?",
+    "options": [
+     "Multiple-choice tests",
+     "Online quizzes",
+     "Oral assessments",
+     "Open-book exams"
+    ],
+    "answer": 2,
+    "explain": "It suggested more oral assessments and asking students to show how they got their answers."
+   }
+  },
+  {
+   "aud": "students",
+   "place": "USA",
+   "title": "Google launches 'Gemini Helium', a faster AI model for agent-style tasks.",
+   "summary": "Google has launched Gemini Helium, a new AI model built for large volumes of work, quick use of tools and running several AI helpers (sub-agents) at the same time. Google says it is faster and more efficient than the earlier Gemini Hydrogen model. It is part of a shift from chatbots that answer one question at a time to AI 'agents' that can complete tasks in many steps.",
+   "gk": "An AI agent is software that can plan and carry out a series of steps, such as searching, using tools and checking results, to finish a task. Google's parent company is Alphabet.",
+   "source": "Cracktarget current affairs (The Hindu), 21 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-21-december-2026/",
+   "quiz": {
+    "q": "Which earlier model does Gemini Helium improve on, according to Google?",
+    "options": [
+     "Gemini Oxygen",
+     "Gemini Hydrogen",
+     "Gemini Carbon",
+     "Gemini Neon"
+    ],
+    "answer": 1,
+    "explain": "Google says Helium is faster and more efficient than Gemini Hydrogen."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "California · USA",
+   "title": "California report: AI use by teachers is racing ahead of training and rules.",
+   "summary": "A California Department of Education report to lawmakers, prepared by a 50-member AI working group set up under Senate Bill 1288, finds that AI 'adoption is outpacing governance' in schools. In its survey of 523 respondents, only 10% said they did not use AI, and 55% used it for administrative work. It recommends yearly AI training for all K-12 teachers as an immediate priority, AI literacy in teacher certification, and district rules that AI must never be the only basis for grading, discipline or special-education decisions. A national Gallup survey found 59% of US K-12 educators used AI tools in 2025-26.",
+   "gk": "K-12 means school education from kindergarten to Class 12. In India, CBSE has introduced AI as a skill subject, and NEP 2020 calls for teaching coding and computational thinking from the middle stage.",
+   "source": "Palo Alto Online, 21 Dec 2026",
+   "url": "https://www.paloaltoonline.com/education/2026/12/21/california-wanted-to-get-ahead-of-the-curve-on-ai-for-teachers-training-is-still-a-lottery/",
+   "exam": "California AI-in-education report (SB 1288 working group, 50 members): 'adoption is outpacing governance'; AI never sole basis for grading/discipline; 59% US K-12 educators used AI in 2025-26 (Gallup).",
+   "quiz": {
+    "q": "What share of US K-12 educators used AI tools in 2025-26, according to the Walton Family Foundation-Gallup survey?",
+    "options": [
+     "10%",
+     "35%",
+     "55%",
+     "59%"
+    ],
+    "answer": 3,
+    "explain": "The national survey of 1,952 educators found 59% used AI tools."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "San Francisco · USA",
+   "title": "Anthropic releases AI-generated biology hypotheses with up to $100 million in grants.",
+   "summary": "Anthropic has published hundreds of molecular biology hypotheses generated with its Claude AI model and announced up to US$100 million in grant funding. Independent laboratories around the world are invited to test these ideas in wet-lab experiments to confirm or disprove them. The aim is to speed up early-stage research while checking AI's reliability through real experiments.",
+   "gk": "A hypothesis is a testable explanation that experiments can support or reject. A 'wet lab' handles chemicals and living samples, unlike a 'dry lab' that works on computers.",
+   "source": "Cracktarget current affairs (The Hindu), 21 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-21-december-2026/",
+   "exam": "Anthropic: hundreds of Claude-generated molecular biology hypotheses + up to $100 mn grants for independent labs to test them.",
+   "quiz": {
+    "q": "How much grant funding did Anthropic announce for testing its AI-generated hypotheses?",
+    "options": [
+     "Up to $10 million",
+     "Up to $100 million",
+     "Up to $1 billion",
+     "Up to $50 million"
+    ],
+    "answer": 1,
+    "explain": "Anthropic announced up to US$100 million."
+   }
+  }
+ ],
+ "weather": {
+  "city": "Delhi-NCR",
+  "days": [
+   {
+    "date": "2026-12-22",
+    "condition": "Moderate fog at many places, dense fog at a few places in the morning; mainly clear later",
+    "max": 23,
+    "min": 10
+   },
+   {
+    "date": "2026-12-23",
+    "condition": "Moderate fog at many places, dense fog at a few places in the morning",
+    "max": 22,
+    "min": 10
+   },
+   {
+    "date": "2026-12-24",
+    "condition": "Mist and shallow fog in the morning; clouds increasing",
+    "max": 22,
+    "min": 11
+   },
+   {
+    "date": "2026-12-25",
+    "condition": "Partly cloudy; light rain possible at a few places",
+    "max": 21,
+    "min": 12
+   },
+   {
+    "date": "2026-12-26",
+    "condition": "Cloudy; light rain possible; morning mist",
+    "max": 21,
+    "min": 12
+   }
+  ],
+  "facts": [
+   {
+    "label": "Sunrise",
+    "value": "about 07:10"
+   },
+   {
+    "label": "Sunset",
+    "value": "about 17:30"
+   },
+   {
+    "label": "20 Dec at Safdarjung",
+    "value": "Max 22.6 °C, min 7.4 °C (21 Dec readings not yet available)"
+   },
+   {
+    "label": "Coldest in the plains (20 Dec)",
+    "value": "4.2 °C at Adampur, Punjab"
+   }
+  ],
+  "note": "Drive carefully before 9 am: IMD expects moderate to dense fog on the mornings of 22 and 23 December, and mist till 26 December. A fresh western disturbance is likely from the night of 23 December, peaking on 25-26 December, with scattered light rain possible in Delhi, Punjab and Haryana. Nights will become a little warmer. Today's and tomorrow's temperatures are the middle of IMD's ranges (max 22-24 °C, min 8-12 °C); 24-26 December figures are estimated from IMD's weekly outlook, not exact forecasts.",
+  "regions": [
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Uttar Pradesh & Bihar",
+    "outlook": "Dense fog likely every morning till 25-26 December, very dense at places; cold conditions in isolated pockets."
+   },
+   {
+    "icon": "snow",
+    "alert": true,
+    "name": "J&K, Ladakh & Himachal Pradesh",
+    "outlook": "Rain or snow through the week, with isolated heavy falls likely on 25 and 26 December."
+   },
+   {
+    "icon": "rain",
+    "alert": false,
+    "name": "Punjab, Haryana, Chandigarh & Delhi",
+    "outlook": "Scattered to fairly widespread light rain likely on 25-26 December as the western disturbance arrives."
+   },
+   {
+    "icon": "rain",
+    "alert": true,
+    "name": "South India (Kerala, Karnataka, Tamil Nadu)",
+    "outlook": "Isolated heavy rain likely from 23-24 to 26 December as a low-pressure area over the Bay of Bengal strengthens; fishermen warned till 23 December."
+   },
+   {
+    "icon": "smog",
+    "alert": true,
+    "name": "Delhi-NCR air",
+    "outlook": "Air quality 'very poor' in Delhi; fog and weak winds are trapping pollution."
+   }
+  ],
+  "source": "ETV Bharat, 21 Dec 2026, citing IMD forecasts",
+  "url": "https://www.etvbharat.com/en/bharat/imd-update-winter-tightens-grip-across-north-india-south-braces-for-heavy-rain-aqi-very-poor-in-delhi-and-several-other-cities-enn26122100857"
+ },
+ "aqi": {
+  "asOf": "Delhi, Ghaziabad, Noida and Gurugram: readings for Monday morning, 21 December (Sameer/CPCB, reported by ETV Bharat). Faridabad: CPCB reading from 19 December (The Week), as no newer figure was found.",
+  "cities": [
+   {
+    "name": "Ghaziabad",
+    "aqi": 290,
+    "home": true
+   },
+   {
+    "name": "Delhi",
+    "aqi": 340
+   },
+   {
+    "name": "Noida",
+    "aqi": 271
+   },
+   {
+    "name": "Gurugram",
+    "aqi": 234
+   },
+   {
+    "name": "Faridabad",
+    "aqi": 105
+   }
+  ],
+  "note": "Ghaziabad has worsened four days in a row: 170 (18 Dec), 227, 268 and 290 on Monday, close to the 'very poor' mark of 301. Delhi rose from 304 on Sunday to 340. Noida went from 245 to 271, while Gurugram eased from 247 to 234. Faridabad's figure is older and likely higher now. No change in the GRAP stage was reported; Stage II was the last stage reported in force. Children with asthma should avoid hard outdoor exercise in the foggy mornings.",
+  "source": "ETV Bharat (Sameer app / CPCB data), 21 Dec 2026; The Week, 19 Dec 2026",
+  "url": "https://www.etvbharat.com/en/bharat/imd-update-winter-tightens-grip-across-north-india-south-braces-for-heavy-rain-aqi-very-poor-in-delhi-and-several-other-cities-enn26122100857"
+ }
+}
