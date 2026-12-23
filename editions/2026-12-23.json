@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-23",
+ "title": "PM Modi says UP now has 94 medical colleges; India and US sign submarine rescue pact; SpaceX catches Starship booster",
+ "updatedAt": "2026-12-23T05:48:37+05:30",
+ "morning": {
+  "greeting": "Good morning!",
+  "line": "It's Wednesday, 23 December, Kisan Diwas. Fog is likely again this morning and Delhi-NCR's air is 'very poor', so leave a little early and wear a mask.",
+  "thought": "Farmers sow seeds months before they see a harvest. Small, steady effort today is the seed of the results you will be proud of later.",
+  "day": {
+   "name": "Kisan Diwas (National Farmers' Day)",
+   "about": "India observes 23 December as Kisan Diwas to mark the birth anniversary of Chaudhary Charan Singh (born 23 December 1902), the fifth Prime Minister of India, who championed farmers' causes. The day, observed since 2001, honours the farmers who feed the nation."
+  },
+  "word": {
+   "word": "Reusable",
+   "meaning": "(adjective) able to be used again, more than once.",
+   "example": "SpaceX caught its Starship booster so that the rocket can be reusable."
+  },
+  "task": "Find out which two crops are sown in the rabi (winter) season in your area, and write one line thanking the farmers who grow them."
+ },
+ "headlines": [
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "Varanasi · Uttar Pradesh",
+   "title": "PM Modi in Varanasi: UP now has 94 medical colleges, up from 36 in 2017.",
+   "summary": "Prime Minister Narendra Modi visited his Lok Sabha constituency Varanasi on Tuesday. He said the number of working medical colleges in Uttar Pradesh has risen from 36 in 2017 to 94, and medical seats have nearly tripled in ten years. He opened the 100-bed Sadguru Netra Chikitsalaya, an eye hospital. At a women's event, the Nari Samman Karyakram, he said 33% of seats in the Lok Sabha and state Assemblies will be reserved for women from 2029.",
+   "gk": "Women's reservation in the Lok Sabha and state Assemblies comes from the 106th Constitutional Amendment (Nari Shakti Vandan Adhiniyam, 2023). Varanasi stands on the banks of the Ganga.",
+   "source": "Outlook India live updates, 22 Dec 2026",
+   "url": "https://www.outlookindia.com/national/india-breaking-news-live-updates-parliament-winter-session-pm-modi-varanasi-visit-up-punjab-election-2027-asansol-coal-mine-rescue-dec-22"
+  },
+  {
+   "aud": "students",
+   "cat": "Defence",
+   "place": "Washington DC · USA",
+   "title": "Indian and US navies sign a 10-year pact to help rescue each other's submarines.",
+   "summary": "The Indian Navy and the US Navy have signed a 10-year arrangement to support each other in submarine rescue. It was signed at the Pentagon by Commodore Amit Sood, India's Naval Attaché, and Rear Admiral Andrew Miller of the US Navy. The two navies will share rescue manuals, check that rescue equipment fits each other's submarine hatches, and hold a yearly table-top exercise. It comes under the 10-year India-US defence framework signed in October 2025.",
+   "gk": "A submarine rescue vehicle docks over a stranded submarine's escape hatch to bring the crew up. India operates Deep Submergence Rescue Vehicles (DSRVs) based in Mumbai and Visakhapatnam.",
+   "source": "AffairsCloud current affairs, 22 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-22-december-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "Beirut · Lebanon",
+   "title": "Lebanon issues first arrest warrants over the 2020 Beirut port explosion.",
+   "summary": "A Lebanese judge has issued arrest warrants against several former top officials, including ex-President Michel Aoun and ex-Prime Minister Hassan Diab, over the Beirut port explosion of 4 August 2020. These are the first charges in the case. The huge blast killed at least 220 people and injured more than 6,500. Families of the victims have waited more than six years for justice.",
+   "gk": "The 2020 blast was caused by a large stock of ammonium nitrate, a chemical used in fertilisers, stored unsafely at the port. Beirut is the capital of Lebanon, on the Mediterranean Sea.",
+   "source": "Havana Times (Democracy Now headlines), 22 Dec 2026",
+   "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-22-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "Science",
+   "place": "Starbase, Texas · USA",
+   "title": "SpaceX's 16th Starship test: rocket caught by the launch tower's arms.",
+   "summary": "SpaceX flew the 16th test flight of Starship, the world's largest rocket, on Monday from Starbase in Texas. The Super Heavy booster returned and was caught by the giant arms of the launch tower, a key step towards fully reusable rockets. SpaceX and Elon Musk said the Starship upper stage was also recovered, calling it the first time an orbital rocket had been recovered in full. Reusing rockets can make space travel much cheaper.",
+   "gk": "ISRO is also working on reusable launch vehicles: its RLV-TD 'Pushpak' winged vehicle has made autonomous landing tests at Chitradurga, Karnataka.",
+   "source": "Euronews and Anadolu Agency, 22 Dec 2026",
+   "url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+  },
+  {
+   "aud": "students",
+   "cat": "Environment",
+   "place": "Thrissur · Kerala",
+   "title": "New fish species found in the Western Ghats, named after the Kadar tribe.",
+   "summary": "Scientists have found a new freshwater fish, Indoreonectes kadarensis or Kadar's river loach, in a hill stream that flows into the Chalakudy river in the Vazhachal forest, at about 900 m height. It is a small fish, 3.5 to 4.6 cm long, with a golden-yellow body and dark brown patches. It was named after the Kadar community, a forest-dwelling tribe of the area. Because it lives in a tiny area of about 4 sq km, it has been provisionally assessed as Endangered.",
+   "gk": "The Western Ghats are one of the world's biodiversity hotspots and a UNESCO World Heritage Site (2012). The IUCN Red List classifies how close species are to extinction.",
+   "source": "AffairsCloud current affairs, 22 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-22-december-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "Chicago · USA",
+   "title": "Spain's Roberto Martinez named head coach of the US men's football team.",
+   "summary": "The US Soccer Federation has appointed Roberto Martinez, 53, from Spain, as head coach of the US men's national team. He replaces Mauricio Pochettino, who left in November to manage Manchester United. The federation says Martinez will lead the team up to the 2030 World Cup. He has earlier coached Belgium and Portugal.",
+   "gk": "The 2026 FIFA World Cup was co-hosted by the USA, Canada and Mexico, the first with 48 teams. The 2030 World Cup will be held mainly in Spain, Portugal and Morocco.",
+   "source": "Anadolu Agency morning briefing, 22 Dec 2026",
+   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"
+  },
+  {
+   "aud": "adults",
+   "cat": "Schemes",
+   "place": "New Delhi · India",
+   "title": "Jan Shikshan Sansthan scheme has trained over 39 lakh people since 2018.",
+   "summary": "The Ministry of Skill Development and Entrepreneurship (MSDE) said over 39.06 lakh people have been trained under the Jan Shikshan Sansthan (JSS) scheme since 2018 (data as of October 2026). JSS runs through 294 centres in 290 districts and gives low-cost vocational skills to non-literate, neo-literate and school drop-out people aged 15-45. It is a central sector scheme run through NGOs.",
+   "gk": "JSS began as Shramik Vidyapeeth in 1967, was renamed in 2000, and moved from the Ministry of Education to MSDE in 2018. Its NGOs are registered under the Societies Registration Act, 1860.",
+   "source": "AffairsCloud current affairs, 22 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-22-december-2026/",
+   "exam": "JSS: 39.06 lakh trained since 2018; 294 JSS in 290 districts; age 15-45 (earlier 15-35); origin Shramik Vidyapeeth 1967; renamed 2000; under MSDE since 2018; central sector scheme."
+  },
+  {
+   "aud": "adults",
+   "cat": "Skilling",
+   "place": "Kurukshetra · Haryana",
+   "title": "₹320 crore ITI cluster for Kurukshetra with Jindal; PM-SETU approvals reach ₹5,655 crore.",
+   "summary": "MSDE signed a shareholders' agreement with Jindal Naveen Avsar Ltd for a ₹320 crore ITI cluster in Kurukshetra, Haryana. The special purpose vehicle is 51% Jindal, 24.5% Centre and 24.5% Haryana. Govt ITI Kurukshetra is the hub, with six spoke ITIs including Kaithal, Pehowa and Ambala City (Women). Separately, the 8th PM-SETU National Steering Committee approved a ₹200 crore plan for the Bharuch-Ankleshwar cluster in Gujarat with Borosil Renewables, taking approved plans to ₹5,655 crore across 24 clusters.",
+   "gk": "PM-SETU aims to upgrade government ITIs in a hub-and-spoke model with industry partners. ITIs are affiliated to the National Council for Vocational Education and Training (NCVET)/DGT under MSDE.",
+   "source": "AffairsCloud current affairs, 22 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-22-december-2026/",
+   "exam": "Kurukshetra ITI cluster: ₹320 cr, Jindal Naveen Avsar, SPV 51:24.5:24.5. Bharuch-Ankleshwar: ₹200 cr, Borosil Renewables. PM-SETU total: ₹5,655 cr, 24 ITI clusters. 8th NSC chaired by Debashree Mukherjee."
+  },
+  {
+   "aud": "adults",
+   "cat": "Social Justice",
+   "place": "New Delhi · India",
+   "title": "Second National Drug Use Survey to begin in January 2027 with 20 lakh people.",
+   "summary": "The National Drug Use Survey 2025 (NDUS 2025) will start in January 2027 and cover about 20 lakh people, except in five poll-bound states (Punjab, Goa, Manipur, Uttarakhand and Uttar Pradesh). It is only the second such national survey after 2017-18. Phase 1 is a household 'health and lifestyle' survey and phase 2 reaches drug users directly. It is led by the Ministry of Social Justice and Empowerment with AIIMS New Delhi's NDDTC.",
+   "gk": "Nasha Mukt Bharat Abhiyaan was launched on 15 August 2020 under the National Action Plan for Drug Demand Reduction (NAPDDR). International Day against Drug Abuse is 26 June.",
+   "source": "AffairsCloud current affairs, 22 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-22-december-2026/",
+   "exam": "NDUS 2025: from Jan 2027; ~20 lakh sample; 2nd after 2017-18; MoSJE + NDDTC, AIIMS Delhi; excludes Punjab, Goa, Manipur, Uttarakhand, UP. Nasha Mukt Bharat Abhiyaan: 15 Aug 2020."
+  },
+  {
+   "aud": "adults",
+   "cat": "Awards",
+   "place": "Hyderabad · India",
+   "title": "Former DRDO chief G. Satheesh Reddy elected Fellow of the American aerospace body AIAA.",
+   "summary": "Dr G. Satheesh Reddy, who headed DRDO from August 2018 to August 2022, has been elected a Fellow of the American Institute of Aeronautics and Astronautics (AIAA), Class of 2027. He is only the second Indian scientist to get this honour in over nine decades, after Roddam Narasimha in 1993. He will be inducted in Washington DC on 17 May 2027. He was the chief architect of Mission Shakti, India's anti-satellite missile test of March 2019.",
+   "gk": "DRDO was set up in 1958 and works under the Ministry of Defence. Mission Shakti made India the fourth country, after the USA, Russia and China, to test an anti-satellite (ASAT) weapon.",
+   "source": "AffairsCloud current affairs, 22 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-22-december-2026/",
+   "exam": "AIAA Fellow 2027: G. Satheesh Reddy (2nd Indian after Roddam Narasimha, 1993); induction 17 May 2027, Washington DC; ex-DRDO chairman 2018-22; Mission Shakti, March 2019."
+  },
+  {
+   "aud": "adults",
+   "cat": "Infrastructure",
+   "place": "New Delhi · India",
+   "title": "NHAI starts sensor-based health monitoring of highway retaining walls.",
+   "summary": "The National Highways Authority of India (NHAI) has launched structural health monitoring for critical reinforced earth and reinforced soil walls on national highways. Internet of Things (IoT) sensors, such as crack meters and survey prisms, will send data over a LoRaWAN wireless network. Green, Amber and Red alerts will reach NHAI automatically when a wall shows danger signs. Sensors are to be installed within 90 days, followed by 24 months of monitoring.",
+   "gk": "NHAI was set up under the NHAI Act, 1988, and works under the Ministry of Road Transport and Highways. LoRaWAN is a low-power, long-range wireless standard used for IoT devices.",
+   "source": "AffairsCloud current affairs, 22 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-22-december-2026/",
+   "exam": "NHAI SHM: for RE/reinforced soil walls; IoT + LoRaWAN; Green/Amber/Red alerts; 5 zones; install within 90 days, 24 months monitoring. NHAI Act 1988, under MoRTH."
+  },
+  {
+   "aud": "adults",
+   "cat": "Agreements",
+   "place": "New Delhi · India",
+   "title": "IRCTC and QCI sign MoU for a yearly survey of train catering quality.",
+   "summary": "IRCTC has signed an MoU with the Quality Council of India (QCI) for an annual, all-India third-party survey of passenger satisfaction with railway catering. It will cover 631 pairs of mobile catering units (149 pre-paid and 482 post-paid trains) and 488 static units, reaching about 70,550 passengers. About a quarter will be surveyed each quarter using a 10-point checklist, in English, Hindi and regional languages.",
+   "gk": "QCI was set up in 1997 under DPIIT, Ministry of Commerce and Industry; headquarters New Delhi. IRCTC is a Navratna PSU under the Ministry of Railways.",
+   "source": "AffairsCloud current affairs, 22 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-22-december-2026/",
+   "exam": "IRCTC-QCI MoU: annual pan-India catering CSS; 631 pairs mobile units (149 prepaid + 482 postpaid), 488 static units, ~70,550 passengers; 10-point matrix. QCI: 1997, DPIIT."
+  }
+ ],
+ "quiz": [
+  {
+   "headline": 1,
+   "q": "How many working medical colleges does Uttar Pradesh have now, according to PM Modi?",
+   "options": [
+    "36",
+    "58",
+    "94",
+    "120"
+   ],
+   "answer": 2,
+   "explain": "He said the number rose from 36 in 2017 to 94."
+  },
+  {
+   "headline": 2,
+   "q": "Where was the India-US submarine rescue arrangement signed?",
+   "options": [
+    "The Pentagon",
+    "New Delhi",
+    "Pearl Harbor",
+    "Visakhapatnam"
+   ],
+   "answer": 0,
+   "explain": "It was signed at the Pentagon, the US Department of Defense headquarters."
+  },
+  {
+   "headline": 3,
+   "q": "Which chemical caused the 2020 Beirut port explosion?",
+   "options": [
+    "Chlorine",
+    "Ammonium nitrate",
+    "Petrol",
+    "Sodium chloride"
+   ],
+   "answer": 1,
+   "explain": "Badly stored ammonium nitrate exploded at the port."
+  },
+  {
+   "headline": 4,
+   "q": "What part of SpaceX's Starship was caught by the launch tower's arms?",
+   "options": [
+    "The satellite",
+    "The parachute",
+    "The Super Heavy booster",
+    "The fuel tanker"
+   ],
+   "answer": 2,
+   "explain": "The Super Heavy booster was caught by the tower arms."
+  },
+  {
+   "headline": 5,
+   "q": "The new loach Indoreonectes kadarensis is named after which community?",
+   "options": [
+    "The Toda",
+    "The Bhil",
+    "The Gond",
+    "The Kadar"
+   ],
+   "answer": 3,
+   "explain": "It honours the Kadar, a forest-dwelling community of the area."
+  },
+  {
+   "headline": 6,
+   "q": "Whom has Roberto Martinez replaced as US men's football coach?",
+   "options": [
+    "Mauricio Pochettino",
+    "Jurgen Klopp",
+    "Pep Guardiola",
+    "Luis Enrique"
+   ],
+   "answer": 0,
+   "explain": "Pochettino left in November to manage Manchester United."
+  },
+  {
+   "headline": 7,
+   "q": "Under which ministry does the Jan Shikshan Sansthan scheme work now?",
+   "options": [
+    "Ministry of Education",
+    "Ministry of Rural Development",
+    "Ministry of Labour",
+    "Ministry of Skill Development and Entrepreneurship"
+   ],
+   "answer": 3,
+   "explain": "It moved to MSDE in 2018."
+  },
+  {
+   "headline": 8,
+   "q": "What is the total value of Strategic Investment Plans approved under PM-SETU so far?",
+   "options": [
+    "₹200 crore",
+    "₹320 crore",
+    "₹5,655 crore",
+    "₹10,000 crore"
+   ],
+   "answer": 2,
+   "explain": "Approvals now total ₹5,655 crore across 24 ITI clusters."
+  },
+  {
+   "headline": 9,
+   "q": "When was the first national drug use survey before NDUS 2025 conducted?",
+   "options": [
+    "2017-18",
+    "2005-06",
+    "2011-12",
+    "2021-22"
+   ],
+   "answer": 0,
+   "explain": "NDUS 2025 is the second, after 2017-18."
+  },
+  {
+   "headline": 10,
+   "q": "Who was the first Indian scientist elected an AIAA Fellow, in 1993?",
+   "options": [
+    "APJ Abdul Kalam",
+    "Roddam Narasimha",
+    "Satish Dhawan",
+    "K. Sivan"
+   ],
+   "answer": 1,
+   "explain": "Roddam Narasimha was elected in 1993; Satheesh Reddy is the second."
+  },
+  {
+   "headline": 11,
+   "q": "Which wireless technology will NHAI's wall sensors use to send data?",
+   "options": [
+    "5G only",
+    "Bluetooth",
+    "LoRaWAN",
+    "Wi-Fi 7"
+   ],
+   "answer": 2,
+   "explain": "The IoT sensors use a LoRaWAN network."
+  },
+  {
+   "headline": 12,
+   "q": "In which year was the Quality Council of India set up?",
+   "options": [
+    "1986",
+    "1991",
+    "2005",
+    "1997"
+   ],
+   "answer": 3,
+   "explain": "QCI was set up in 1997 under DPIIT."
+  }
+ ],
+ "ai": [
+  {
+   "aud": "students",
+   "place": "Nandyal · Andhra Pradesh",
+   "title": "Andhra Pradesh plans an AI tutor in every government school by June 2027.",
+   "summary": "Andhra Pradesh Chief Minister N. Chandrababu Naidu said every school in the state will have an AI tutor by June 2027, to join technology with classroom learning. He spoke at the 'Mega PTM 5.0' parent-teacher meeting at ZP Girls High School in Yemmiganur. He said more than 15,941 teachers were recruited through the Mega DSC drive. He also asked parents to let children use phones for learning, not for reels.",
+   "gk": "An AI tutor is software that explains topics, asks questions and adjusts to each learner's pace. A PTM (parent-teacher meeting) helps parents and teachers track a child's progress together.",
+   "source": "Deccan Chronicle, 22 Dec 2026",
+   "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/from-next-academic-year-ap-schools-will-have-ai-tutors-2016411",
+   "quiz": {
+    "q": "By when does Andhra Pradesh plan to have an AI tutor in every school?",
+    "options": [
+     "March 2027",
+     "June 2027",
+     "December 2027",
+     "June 2028"
+    ],
+    "answer": 1,
+    "explain": "CM Naidu said every school will have an AI tutor by June 2027."
+   }
+  },
+  {
+   "aud": "students",
+   "place": "Geneva · Switzerland",
+   "title": "UNESCO meeting calls for AI to support, not replace, good classroom teaching.",
+   "summary": "Education leaders at meetings hosted by UNESCO's International Bureau of Education (IBE) in Geneva called for more global cooperation so that AI improves learning. They discussed how to bring technology into classrooms without lowering quality, widening the gap between rich and poor students, or weakening the role of teachers. They stressed teacher training and curriculum reform. The meetings marked 100 years of the IBE.",
+   "gk": "UNESCO (United Nations Educational, Scientific and Cultural Organization) was founded in 1945 and has its headquarters in Paris. The IBE in Geneva is its institute for curriculum.",
+   "source": "Education Post, 22 Dec 2026",
+   "url": "https://educationpost.in/news/global-education/unesco-urges-global-action-to-ensure-ai-strengthens-classroom-learning",
+   "quiz": {
+    "q": "Which UNESCO institute hosted the AI-in-classrooms discussions in Geneva?",
+    "options": [
+     "UNICEF",
+     "World Bank",
+     "International Bureau of Education",
+     "WHO"
+    ],
+    "answer": 2,
+    "explain": "UNESCO's International Bureau of Education (IBE), which is 100 years old, hosted them."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "Manesar · Haryana",
+   "title": "POWERGRID opens a ₹440 crore government data centre with GPU services for AI.",
+   "summary": "Union Minister Manohar Lal Khattar inaugurated POWERGRID's data centre at Manesar, Haryana, built for about ₹440 crore. With 14 MW capacity, it is described as India's largest single-site government-owned commercial data centre. Run by PowerTel, POWERGRID's telecom arm, it starts with 250 racks (expandable to 1,000) and is Tier III certified. It will offer computing, storage, backup and GPU services to support India's AI ambitions.",
+   "gk": "POWERGRID is a Maharatna CPSE under the Ministry of Power. GPUs (graphics processing units) are the chips most used to train and run AI models.",
+   "source": "AffairsCloud current affairs, 22 Dec 2026",
+   "url": "https://affairscloud.com/current-affairs-22-december-2026/",
+   "exam": "POWERGRID Manesar data centre: ~₹440 cr, 14 MW, Tier III, 250→1,000 racks, run by PowerTel; inaugurated by Manohar Lal Khattar. POWERGRID = Maharatna, Ministry of Power.",
+   "quiz": {
+    "q": "What is the power capacity of POWERGRID's new Manesar data centre?",
+    "options": [
+     "4 MW",
+     "14 MW",
+     "40 MW",
+     "140 MW"
+    ],
+    "answer": 1,
+    "explain": "It is a 14 MW facility, starting with 250 racks."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "Washington DC · USA",
+   "title": "US Congress passes bill to block advanced AI chip sales to China.",
+   "summary": "The US House of Representatives voted 331-0 on Monday to pass a bill blocking sales of advanced American AI technology to China, a day after the Senate approved it unanimously. It requires tracking of AI chips to stop smuggling and asks US allies to limit sales of chip-making equipment to China. The bill now goes to President Trump. EU Commission President Ursula von der Leyen said she regretted the move and urged common ground.",
+   "gk": "India's Semicon India Programme (2021, ₹76,000 crore) supports chip and display manufacturing; the IndiaAI Mission (2024) is building shared GPU compute for Indian researchers and startups.",
+   "source": "Havana Times (Democracy Now), 22 Dec 2026; Euronews, 22 Dec 2026",
+   "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-22-2026/",
+   "exam": "US House vote on AI chip export bill: 331-0 (Senate unanimous). Requires chip tracking; presses allies on chip-making tools. India: Semicon India Programme ₹76,000 cr (2021); IndiaAI Mission 2024.",
+   "quiz": {
+    "q": "By what margin did the US House pass the AI chip export bill?",
+    "options": [
+     "218-210",
+     "300-120",
+     "250-0",
+     "331-0"
+    ],
+    "answer": 3,
+    "explain": "The House passed it 331-0, a day after the Senate approved it unanimously."
+   }
+  }
+ ],
+ "weather": {
+  "city": "Delhi-NCR",
+  "days": [
+   {
+    "date": "2026-12-23",
+    "condition": "Moderate to dense fog in the morning; mainly clear later",
+    "max": 23,
+    "min": 11
+   },
+   {
+    "date": "2026-12-24",
+    "condition": "Mist and shallow fog in the morning; clouds increasing",
+    "max": 22,
+    "min": 11
+   },
+   {
+    "date": "2026-12-25",
+    "condition": "Partly cloudy; light rain possible at a few places",
+    "max": 21,
+    "min": 12
+   },
+   {
+    "date": "2026-12-26",
+    "condition": "Cloudy; light rain possible; morning mist",
+    "max": 21,
+    "min": 12
+   },
+   {
+    "date": "2026-12-27",
+    "condition": "Clearing skies; mist in the morning",
+    "max": 21,
+    "min": 11
+   }
+  ],
+  "facts": [
+   {
+    "label": "Sunrise",
+    "value": "about 07:11"
+   },
+   {
+    "label": "Sunset",
+    "value": "about 17:31"
+   },
+   {
+    "label": "22 Dec morning, Delhi",
+    "value": "About 12 °C at 7:30 am; IMD forecast max about 24 °C (exact 22 Dec max/min not yet available)"
+   },
+   {
+    "label": "Delhi AQI, 21 Dec 4 pm",
+    "value": "359, the worst daily average this month"
+   }
+  ],
+  "note": "Fog is likely again this morning, so take care on the roads before 9 am. IMD says a western disturbance reaches the western Himalaya from tonight, bringing rain and snow in the hills from 24 to 27 December and a chance of light rain in Delhi-NCR around 25-26 December. Nights stay mild at about 9-12 °C. Today's figures are the middle of IMD's ranges; 24-27 December figures are estimated from IMD's outlook, not exact forecasts.",
+  "regions": [
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Uttar Pradesh",
+    "outlook": "Dense fog likely every morning till 26 December, very dense at isolated places."
+   },
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Bihar, West Bengal, Odisha & North-East",
+    "outlook": "Dense fog in the early morning hours; travel delays possible."
+   },
+   {
+    "icon": "snow",
+    "alert": false,
+    "name": "J&K, Ladakh & Himachal Pradesh",
+    "outlook": "Rain and snow from 24 to 27 December as a western disturbance arrives; cold-day conditions in Himachal."
+   },
+   {
+    "icon": "rain",
+    "alert": true,
+    "name": "Tamil Nadu & Kerala",
+    "outlook": "Rain from 23-24 December, heavy in Tamil Nadu on 26-27 December; a Bay of Bengal low may become a depression."
+   },
+   {
+    "icon": "smog",
+    "alert": true,
+    "name": "Delhi-NCR air",
+    "outlook": "Air quality forecast to stay 'very poor' through 23 December with poor wind dispersal."
+   }
+  ],
+  "source": "The Open Press (22 Dec 2026), Asianet Newsable and Open Magazine/ANI (22 Dec 2026), citing IMD",
+  "url": "https://theopenpress.in/article/weather-today-december-22-2026-imd-forecast"
+ },
+ "aqi": {
+  "asOf": "Delhi: CPCB reading on Tuesday morning, 22 December (ANI via Asianet Newsable). Ghaziabad and Noida: Monday, 21 December readings (NewsBytes). Gurugram and Faridabad: Monday morning, 21 December (Urban Acres). Overnight figures for 22-23 December were not yet available.",
+  "cities": [
+   {
+    "name": "Ghaziabad",
+    "aqi": 313,
+    "home": true
+   },
+   {
+    "name": "Delhi",
+    "aqi": 352
+   },
+   {
+    "name": "Noida",
+    "aqi": 302
+   },
+   {
+    "name": "Gurugram",
+    "aqi": 234
+   },
+   {
+    "name": "Faridabad",
+    "aqi": 198
+   }
+  ],
+  "note": "Ghaziabad entered the 'very poor' band (above 300) with a reading of 313 on Monday, after rising for several days (268 on Sunday). Another Monday-morning figure was 290. Delhi's daily average reached 359 on Monday, the worst this month, and was 352 on Tuesday morning, with some stations above 400. Noida is also 'very poor' at 302. No new GRAP stage was reported in the sources found; Stage II was the last stage reported in force. Children with asthma should avoid hard outdoor exercise in the foggy mornings.",
+  "source": "Asianet Newsable (ANI/CPCB), 22 Dec 2026; NewsBytes, 22 Dec 2026; Urban Acres, 21 Dec 2026",
+  "url": "https://www.newsbytesapp.com/news/india/noida-ghaziabad-and-greater-noida-record-rising-aqi-on-monday/tldr"
+ }
+}
