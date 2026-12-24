@@ -1,0 +1,501 @@
+{
+ "date": "2026-12-24",
+ "title": "Parliament passes Delhi unauthorised-structures bill; India beat Sri Lanka in Rajkot T20I; WMO warns of strongest El Niño since 1950",
+ "updatedAt": "2026-12-24T05:49:54+05:30",
+ "morning": {
+  "greeting": "Good morning!",
+  "line": "It's Thursday, 24 December, National Consumer Day and Christmas Eve. Fog is likely again this morning and the air is still 'very poor', so leave a little early and wear a mask.",
+  "thought": "A smart buyer reads the label before paying. A smart learner reads the question twice before answering. Slow down a little and you will get more right.",
+  "day": {
+   "name": "National Consumer Day",
+   "about": "India observes 24 December as National Consumer Day because the Consumer Protection Act, 1986 received the President's assent on this day. The law was replaced by the Consumer Protection Act, 2019. Every buyer has rights, such as the right to safety, to information, to choose and to be heard. World Consumer Rights Day is on 15 March."
+  },
+  "word": {
+   "word": "Evasion",
+   "meaning": "(noun) the act of avoiding something, especially a duty such as paying tax.",
+   "example": "Officials caught 5,266 cases of GST evasion by companies last year."
+  },
+  "task": "Pick up any packed food item at home and note five things printed on its label (for example MRP, date of manufacture, best before date, weight and customer care number). Which of these protects you as a consumer?"
+ },
+ "headlines": [
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "New Delhi · India",
+   "title": "Parliament passes bill to protect Delhi's unauthorised structures till 2030.",
+   "summary": "The Lok Sabha on Wednesday passed the National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026. The Rajya Sabha had already passed it on Tuesday, so it has now cleared both Houses of Parliament. The bill extends protection from sealing or demolition for unauthorised structures in Delhi until 2030. AIMIM MP Asaduddin Owaisi opposed it in the Lok Sabha.",
+   "gk": "A bill becomes an Act after both Houses pass it and the President gives assent. Delhi got its special status as the National Capital Territory through the 69th Constitutional Amendment (1991), which added Article 239AA.",
+   "source": "ETV Bharat Parliament live updates, 23 Dec 2026",
+   "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-winter-session-2026-live-updates-december-23-lok-sabha-rajya-sabha-india-us-trade-deal-nct-bill-fcra-bill-corporate-laws-amendment-bill-narendra-modi-rahul-gandhi-kiren-rijiju-enn26122300507"
+  },
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "New Delhi · India",
+   "title": "Rajya Sabha passes National Anti-Doping (Amendment) Bill, 2026.",
+   "summary": "The Rajya Sabha passed the National Anti-Doping (Amendment) Bill, 2026 on Wednesday night. It amends the National Anti-Doping Act, 2022 and adds a new chapter on offences and penalties. The changes are meant to bring India's rules in line with the revised World Anti-Doping Code that applies from 2027. Doping means athletes using banned drugs or methods to improve performance.",
+   "gk": "The World Anti-Doping Agency (WADA) was set up in 1999 and has its headquarters in Montreal, Canada. India's National Anti-Doping Agency (NADA) tests athletes and runs awareness programmes.",
+   "source": "ETV Bharat Parliament live updates, 23 Dec 2026",
+   "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-winter-session-2026-live-updates-december-23-lok-sabha-rajya-sabha-india-us-trade-deal-nct-bill-fcra-bill-corporate-laws-amendment-bill-narendra-modi-rahul-gandhi-kiren-rijiju-enn26122300507"
+  },
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "Gaza City · Palestine",
+   "title": "UN seeks $4.6 billion for Gaza and West Bank as winter cold kills a newborn.",
+   "summary": "A 12-day-old baby boy died of hypothermia (dangerously low body temperature) at a hospital in Gaza City on Monday, as families shelter from the winter cold in damaged homes and tents. The United Nations has appealed for $4.6 billion next year to help about 3 million people in Gaza and the West Bank. At least three Palestinians were killed in an airstrike on a vehicle in Gaza City on Tuesday.",
+   "gk": "The Gaza Strip lies on the Mediterranean coast, bordering Israel and Egypt. UN humanitarian appeals are coordinated by OCHA, the UN Office for the Coordination of Humanitarian Affairs.",
+   "source": "Democracy Now! headlines, 23 Dec 2026",
+   "url": "https://www.democracynow.org/2026/12/23/headlines"
+  },
+  {
+   "aud": "students",
+   "cat": "Environment",
+   "place": "Geneva · Switzerland",
+   "title": "WMO warns the coming El Niño could be the strongest since 1950.",
+   "summary": "The World Meteorological Organization (WMO) warned on 22 December that the current El Niño is likely to be the strongest since records began in 1950. It is expected to peak in January 2027 and stay 'very strong' for the following three months. For India, this could affect winter temperatures, water in reservoirs, heat before the monsoon, power demand and farming.",
+   "gk": "El Niño is the unusual warming of sea-surface water in the central and eastern equatorial Pacific Ocean. It is often linked with weaker monsoon rain in India. The WMO is a UN agency with its headquarters in Geneva.",
+   "source": "CrackTarget current affairs, 23 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-23-december-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "Science & Tech",
+   "place": "New Delhi · India",
+   "title": "India's electronics production reaches ₹13.11 lakh crore, nearly 7 times 2014-15.",
+   "summary": "The Ministry of Electronics and IT (MeitY), in its Year End Review 2026, said India's electronics production in 2025-26 is estimated at ₹13.11 lakh crore, almost seven times the 2014-15 level. Electronics exports reached ₹4.24 lakh crore, making electronics India's third-largest export. Twelve semiconductor (chip) projects worth over ₹1.64 lakh crore have been approved, and five are already in commercial production.",
+   "gk": "Semiconductor chips are the 'brains' of phones, computers and cars. The India Semiconductor Mission (ISM), launched in 2021, works under MeitY to build chip and display factories in India.",
+   "source": "CrackTarget current affairs, 23 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-23-december-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "Rajkot · Gujarat",
+   "title": "India beat Sri Lanka by five wickets; Axar Patel takes career-best 4/26.",
+   "summary": "India won the first T20 International of a three-match series against Sri Lanka at Rajkot's Niranjan Shah Stadium on Tuesday. Sri Lanka made 168/8, with Kamindu Mendis scoring 58 off 26 balls. Axar Patel took 4 wickets for 26 runs, his best in T20Is. India chased the target in 16.3 overs, led by Abhishek Sharma's 48 off 19 balls. Vaibhav Sooryavanshi, aged 15 years and 270 days, became the youngest man to play an international match on Indian soil.",
+   "gk": "In a T20 match each team bats for at most 20 overs. Rajkot is in the Saurashtra region of Gujarat.",
+   "source": "MyKhel sports bulletin, 23 Dec 2026",
+   "url": "https://www.mykhel.com/news/sports-bulletin-dec-23-india-beat-sri-lanka-by-five-wickets-vaibhav-makes-history-fc-goa-stun-bagan-462821.html"
+  },
+  {
+   "aud": "adults",
+   "cat": "Markets",
+   "place": "Mumbai · India",
+   "title": "SEBI scraps extra FPI disclosure rule and halves minimum SME IPO application to ₹1 lakh.",
+   "summary": "At its board meeting on 22 December, the Securities and Exchange Board of India (SEBI) scrapped the Additional Disclosure Framework (ADF) for foreign portfolio investors (FPIs), which was introduced in August 2023; responsibility for compliance moves to promoters of listed companies. The minimum application size for SME IPOs was halved from ₹2 lakh to ₹1 lakh. SEBI also tightened tenure rules for Managing Directors of market infrastructure institutions.",
+   "gk": "Market Infrastructure Institutions (MIIs) are stock exchanges, depositories and clearing corporations. SEBI was set up in 1988 and became a statutory body under the SEBI Act, 1992; headquarters Mumbai.",
+   "source": "CrackTarget current affairs, 23 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-23-december-2026/",
+   "exam": "SEBI board 22 Dec 2026: ADF for FPIs (Aug 2023) scrapped; SME IPO min application ₹2 lakh → ₹1 lakh; MD tenure norms for MIIs. SEBI: 1988, statutory 1992, Mumbai."
+  },
+  {
+   "aud": "adults",
+   "cat": "Banking",
+   "place": "Mumbai · India",
+   "title": "RBI bars banks from outsourcing risk, compliance and internal audit; ₹50,000 crore VRR auction held.",
+   "summary": "The Reserve Bank of India issued final Control Functions Amendment Directions on 22 December, after a draft released on 10 June 2026. Commercial banks, small finance banks, payments banks, local area banks and other regulated lenders cannot outsource core control functions: risk management, compliance and internal audit, and boards cannot hand over their oversight. Separately, RBI held a 14-day Variable Rate Repo (VRR) auction of ₹50,000 crore on 23 December, to be reversed on 6 January 2027, to ease tight liquidity from tax outflows.",
+   "gk": "VRR auctions are part of RBI's Liquidity Adjustment Facility (LAF) and inject money into the banking system. RBI was set up on 1 April 1935 under the RBI Act, 1934, and nationalised in 1949.",
+   "source": "CrackTarget current affairs, 23 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-23-december-2026/",
+   "exam": "Control functions that cannot be outsourced: risk management, compliance, internal audit (draft 10 June 2026, final 22 Dec 2026). VRR: ₹50,000 cr, 14 days, 23 Dec 2026 → 6 Jan 2027, under LAF."
+  },
+  {
+   "aud": "adults",
+   "cat": "Banking",
+   "place": "New Delhi · India",
+   "title": "Bank loan write-offs fall to a five-year low of ₹1.36 lakh crore; SBI plans ₹10,000 crore infra bonds.",
+   "summary": "Data tabled in the Lok Sabha show that loan write-offs by scheduled commercial banks fell 19% over five years to ₹1.36 lakh crore in 2025-26, led by public sector banks, with fewer technical write-offs and better recoveries. A write-off does not cancel the borrower's legal duty to repay. Separately, SBI plans to raise up to ₹10,000 crore through 10-year infrastructure bonds, its first in over two years; SBI, Indian Bank and Canara Bank together plan ₹19,000 crore.",
+   "gk": "Recovery routes for bad loans include the Insolvency and Bankruptcy Code (IBC, 2016), Debt Recovery Tribunals (DRTs) and the SARFAESI Act (2002). Infrastructure bonds are exempt from CRR and SLR requirements and from priority-sector lending targets.",
+   "source": "CrackTarget current affairs, 23 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-23-december-2026/",
+   "exam": "Write-offs FY26: ₹1.36 lakh cr (down 19% over 5 yrs). SBI infra bonds: up to ₹10,000 cr, 10-yr; SBI+Indian Bank+Canara: ₹19,000 cr. Infra bonds: CRR/SLR/PSL exempt."
+  },
+  {
+   "aud": "adults",
+   "cat": "Health",
+   "place": "New Delhi · India",
+   "title": "National Policy for Rare Diseases now covers 68 conditions, up from 63.",
+   "summary": "The Ministry of Health and Family Welfare has added five conditions to the National Policy for Rare Diseases (NPRD), raising the total from 63 to 68. The additions followed a review by the Central Technical Committee for Rare Diseases under the Directorate General of Health Services (DGHS). Patients of notified rare diseases can get financial support for treatment at designated Centres of Excellence.",
+   "gk": "NPRD was launched in March 2021. It gives financial assistance of up to ₹50 lakh per patient for treatment at notified Centres of Excellence. Rare Disease Day is observed on the last day of February.",
+   "source": "CrackTarget current affairs, 23 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-23-december-2026/",
+   "exam": "NPRD 2021 (March 2021): diseases 63 → 68 (+5); review by Central Technical Committee for Rare Diseases under DGHS; up to ₹50 lakh/patient at Centres of Excellence."
+  },
+  {
+   "aud": "adults",
+   "cat": "Taxation",
+   "place": "New Delhi · India",
+   "title": "GST evasion by companies hits five-year high: 5,266 cases worth ₹40,449 crore in FY26.",
+   "summary": "Minister of State for Finance Pankaj Chaudhary told the Rajya Sabha in a written reply on 22 December that 5,266 cases of GST evasion by companies, involving ₹40,449 crore, were detected in 2025-26, the highest in five years. He said data analytics, e-invoicing, automated scrutiny of returns and intelligence from DGGI help catch evasion. On 23 December the Lok Sabha also took up three GST (Amendment) Bills, 2026 (Central, Integrated and Union Territory GST).",
+   "gk": "GST was launched on 1 July 2017 through the 101st Constitutional Amendment (2016). The GST Council comes under Article 279A. DGGI is the Directorate General of GST Intelligence under CBIC.",
+   "source": "CrackTarget current affairs, 23 Dec 2026; ETV Bharat, 23 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-23-december-2026/",
+   "exam": "GST evasion FY26: 5,266 cases, ₹40,449 cr (5-yr high); MoS Finance Pankaj Chaudhary, RS reply 22 Dec. GST: 1 July 2017, 101st Amendment, Art 279A."
+  },
+  {
+   "aud": "adults",
+   "cat": "Agriculture",
+   "place": "New Delhi · India",
+   "title": "Urea stocks at 8.04 million tonnes, up from 5.81 million last year, says Finance Minister.",
+   "summary": "Finance Minister Nirmala Sitharaman told Parliament on 23 December that urea stocks stand at 8.038 million tonnes, compared with 5.814 million tonnes a year ago, and that the government has ensured there is no shortage of fertiliser for the rabi season. She also spoke on the Appropriation (No. 4) Bill, 2026, which seeks about ₹1.10 lakh crore of additional spending for 2026-27.",
+   "gk": "Urea is the most used nitrogen fertiliser in India and contains about 46% nitrogen. Neem-coated urea was made compulsory in 2015 to reduce misuse. Fertiliser policy is handled by the Department of Fertilizers, Ministry of Chemicals and Fertilizers.",
+   "source": "ETV Bharat Parliament live updates, 23 Dec 2026",
+   "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-winter-session-2026-live-updates-december-23-lok-sabha-rajya-sabha-india-us-trade-deal-nct-bill-fcra-bill-corporate-laws-amendment-bill-narendra-modi-rahul-gandhi-kiren-rijiju-enn26122300507",
+   "exam": "Urea stock: 8.038 MT (vs 5.814 MT last year). Appropriation (No. 4) Bill 2026: ~₹1.10 lakh cr extra spending FY27. Urea N content 46%; neem coating mandatory 2015."
+  }
+ ],
+ "quiz": [
+  {
+   "headline": 1,
+   "q": "Till which year does the new bill protect unauthorised structures in Delhi?",
+   "options": [
+    "2027",
+    "2030",
+    "2035",
+    "2047"
+   ],
+   "answer": 1,
+   "explain": "The NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026 extends protection till 2030."
+  },
+  {
+   "headline": 2,
+   "q": "Where is the headquarters of the World Anti-Doping Agency (WADA)?",
+   "options": [
+    "Geneva",
+    "Lausanne",
+    "Paris",
+    "Montreal"
+   ],
+   "answer": 3,
+   "explain": "WADA, set up in 1999, is headquartered in Montreal, Canada."
+  },
+  {
+   "headline": 3,
+   "q": "How much has the UN appealed for next year to help people in Gaza and the West Bank?",
+   "options": [
+    "$4.6 billion",
+    "$1.2 billion",
+    "$10 billion",
+    "$460 million"
+   ],
+   "answer": 0,
+   "explain": "The UN appeal is for $4.6 billion for about 3 million people."
+  },
+  {
+   "headline": 4,
+   "q": "El Niño is the unusual warming of sea water in which ocean?",
+   "options": [
+    "Indian Ocean",
+    "Atlantic Ocean",
+    "Pacific Ocean",
+    "Arctic Ocean"
+   ],
+   "answer": 2,
+   "explain": "It is warming of the central and eastern equatorial Pacific."
+  },
+  {
+   "headline": 5,
+   "q": "What was India's estimated electronics production in 2025-26?",
+   "options": [
+    "₹4.24 lakh crore",
+    "₹1.64 lakh crore",
+    "₹1.27 lakh crore",
+    "₹13.11 lakh crore"
+   ],
+   "answer": 3,
+   "explain": "Production was ₹13.11 lakh crore; ₹4.24 lakh crore was exports."
+  },
+  {
+   "headline": 6,
+   "q": "Which Indian bowler took 4 wickets for 26 runs against Sri Lanka in Rajkot?",
+   "options": [
+    "Jasprit Bumrah",
+    "Axar Patel",
+    "Kuldeep Yadav",
+    "Arshdeep Singh"
+   ],
+   "answer": 1,
+   "explain": "Axar Patel's 4/26 was his best in T20Is."
+  },
+  {
+   "headline": 7,
+   "q": "What is the new minimum application size for SME IPOs?",
+   "options": [
+    "₹1 lakh",
+    "₹50,000",
+    "₹2 lakh",
+    "₹5 lakh"
+   ],
+   "answer": 0,
+   "explain": "SEBI halved it from ₹2 lakh to ₹1 lakh."
+  },
+  {
+   "headline": 8,
+   "q": "Which of these can regulated lenders NOT outsource under RBI's new directions?",
+   "options": [
+    "Cash transport",
+    "Internal audit",
+    "Housekeeping",
+    "IT hardware repair"
+   ],
+   "answer": 1,
+   "explain": "Risk management, compliance and internal audit cannot be outsourced."
+  },
+  {
+   "headline": 9,
+   "q": "What were bank loan write-offs in 2025-26?",
+   "options": [
+    "₹19,000 crore",
+    "₹40,449 crore",
+    "₹1.36 lakh crore",
+    "₹10,000 crore"
+   ],
+   "answer": 2,
+   "explain": "Write-offs fell 19% over five years to ₹1.36 lakh crore."
+  },
+  {
+   "headline": 10,
+   "q": "How many conditions does the National Policy for Rare Diseases cover now?",
+   "options": [
+    "63",
+    "50",
+    "16",
+    "68"
+   ],
+   "answer": 3,
+   "explain": "Five were added, taking the list from 63 to 68."
+  },
+  {
+   "headline": 11,
+   "q": "Which Article of the Constitution deals with the GST Council?",
+   "options": [
+    "Article 279A",
+    "Article 280",
+    "Article 368",
+    "Article 112"
+   ],
+   "answer": 0,
+   "explain": "The GST Council comes under Article 279A, added by the 101st Amendment."
+  },
+  {
+   "headline": 12,
+   "q": "About how much nitrogen does urea contain?",
+   "options": [
+    "16%",
+    "26%",
+    "46%",
+    "66%"
+   ],
+   "answer": 2,
+   "explain": "Urea contains about 46% nitrogen."
+  }
+ ],
+ "ai": [
+  {
+   "aud": "students",
+   "place": "Gandhinagar · Gujarat",
+   "title": "IIT Gandhinagar and Navneet launch AI and computational thinking books for Classes 3-8.",
+   "summary": "Navneet Education and IIT Gandhinagar have launched 'Thinking Machine – CT & AI', a series of books on computational thinking and AI for CBSE schools from Class 3 to Class 8, aligned with the new CBSE curriculum. It was launched at the IIT Gandhinagar campus by Gujarat's Minister of State for Higher and Technical Education, Trikambhai Chhanga. A companion NavneetAI app supports text and voice in 22 Indian languages, and the partners plan teacher training and a national AI hackathon.",
+   "gk": "Computational thinking means solving a problem by breaking it into small steps, spotting patterns and writing clear instructions, the way a computer program works. India's Constitution lists 22 languages in the Eighth Schedule.",
+   "source": "Business Standard (BusinessWire India press release), 23 Dec 2026",
+   "url": "https://www.business-standard.com/content/press-releases-ani/navneet-education-and-iit-gandhinagar-bring-computational-thinking-and-ai-learning-to-school-classrooms-126122300592_1.html",
+   "quiz": {
+    "q": "For which classes are the 'Thinking Machine – CT & AI' books meant?",
+    "options": [
+     "Classes 9-10",
+     "Classes 11-12",
+     "Classes 3-8",
+     "College students"
+    ],
+    "answer": 2,
+    "explain": "The books are for CBSE Classes 3 to 8."
+   }
+  },
+  {
+   "aud": "students",
+   "place": "Chennai · Tamil Nadu",
+   "title": "Bodhan AI releases four free AI models that read, speak and translate Indian languages.",
+   "summary": "Bodhan AI, a Centre of Excellence in AI for Education incubated at IIT Madras and supported by the Ministry of Education, has released four open AI models, built with AI4Bharat. Indic Transcribe turns speech into text, Indic Speak reads text aloud (including equations, fractions and chemical formulae), Indic Translate works between English and all 22 scheduled languages, and Indic OCR reads printed pages in those languages. Together they form the 'Bharat EduAI Stack' for learning apps.",
+   "gk": "OCR (Optical Character Recognition) lets a computer read text from a photo or scanned page. 'Open' models can be downloaded and used by anyone under their licence.",
+   "source": "Elets digitalLEARNING, 22 Dec 2026",
+   "url": "https://digitallearning.eletsonline.com/2026/12/bodhan-ai-open-models-indian-education",
+   "quiz": {
+    "q": "Which Bodhan AI model reads printed text from pages?",
+    "options": [
+     "Indic Speak",
+     "Indic Translate",
+     "Indic Transcribe",
+     "Indic OCR"
+    ],
+    "answer": 3,
+    "explain": "Indic OCR reads printed text in all 22 scheduled languages."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "New Delhi · India",
+   "title": "MeitY review: 92 countries and bodies backed the New Delhi Declaration on AI Impact.",
+   "summary": "MeitY's Year End Review 2026 says the India AI Impact Summit 2026 in New Delhi was the first global AI summit held in the Global South. It says 92 countries and international organisations endorsed the New Delhi Declaration on AI Impact and investment commitments crossed USD 200 billion. The review also notes Union Cabinet approval of Semicon 2.0 with an outlay of ₹1,27,500 crore.",
+   "gk": "The IndiaAI Mission was approved in March 2024 with an outlay of ₹10,371.92 crore to build AI compute, datasets and skills. MeitY is the Ministry of Electronics and Information Technology.",
+   "source": "CrackTarget current affairs, 23 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-23-december-2026/",
+   "exam": "India AI Impact Summit 2026, New Delhi: first global AI summit in Global South; New Delhi Declaration on AI Impact endorsed by 92 countries/organisations; >USD 200 bn commitments. Semicon 2.0: ₹1,27,500 cr.",
+   "quiz": {
+    "q": "How many countries and organisations endorsed the New Delhi Declaration on AI Impact?",
+    "options": [
+     "92",
+     "20",
+     "192",
+     "50"
+    ],
+    "answer": 0,
+    "explain": "MeitY's review puts the number at 92."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "Mandi · Himachal Pradesh",
+   "title": "IIT Mandi opens applications for its 2027 MBA in Data Science and AI.",
+   "summary": "IIT Mandi has opened applications for its 2027 MBA programme in Data Science and Artificial Intelligence. The last date to apply is 25 January 2027. Such programmes combine management training with skills in data analysis and AI, which employers in banking, finance and consulting increasingly want.",
+   "gk": "IIT Mandi in Himachal Pradesh was set up in 2009. Admission to most IIT MBA programmes uses CAT scores.",
+   "source": "CareerIndia school assembly headlines, 23 Dec 2026",
+   "url": "https://www.careerindia.com/news/school-assembly-news-headlines-today-december-23-2026-national-international-sports-news-070551.html",
+   "exam": "IIT Mandi MBA (Data Science & AI) 2027: apply by 25 Jan 2027. IIT Mandi: est. 2009, Himachal Pradesh.",
+   "quiz": {
+    "q": "What is the last date to apply for IIT Mandi's MBA in Data Science and AI?",
+    "options": [
+     "31 December 2026",
+     "15 January 2027",
+     "25 January 2027",
+     "28 February 2027"
+    ],
+    "answer": 2,
+    "explain": "Applications close on 25 January 2027."
+   }
+  }
+ ],
+ "weather": {
+  "city": "Delhi-NCR",
+  "days": [
+   {
+    "date": "2026-12-24",
+    "condition": "Moderate fog in the morning; partly cloudy",
+    "max": 22,
+    "min": 11
+   },
+   {
+    "date": "2026-12-25",
+    "condition": "Cloudy; isolated light rain possible",
+    "max": 21,
+    "min": 12
+   },
+   {
+    "date": "2026-12-26",
+    "condition": "Cloudy; scattered light rain possible",
+    "max": 20,
+    "min": 12
+   },
+   {
+    "date": "2026-12-27",
+    "condition": "Fog in the morning, then clearing",
+    "max": 21,
+    "min": 11
+   },
+   {
+    "date": "2026-12-28",
+    "condition": "Dense fog in the morning; sunny later",
+    "max": 21,
+    "min": 10
+   }
+  ],
+  "facts": [
+   {
+    "label": "Sunrise",
+    "value": "about 07:12"
+   },
+   {
+    "label": "Sunset",
+    "value": "about 17:32"
+   },
+   {
+    "label": "22 Dec max, Delhi",
+    "value": "27.1 °C, reported as the warmest December day since 2014"
+   },
+   {
+    "label": "23 Dec IMD forecast, Delhi",
+    "value": "max 21-23 °C, min 10-12 °C (1.6-3 °C above normal)"
+   }
+  ],
+  "note": "Fog again this morning, so take care on the roads before 9 am. A western disturbance has reached the hills: IMD expects isolated to scattered rain in Delhi, Haryana and Chandigarh around 25-26 December, then dense fog returning from 27-29 December. Nights stay mild at about 10-12 °C. Exact IMD figures for 24-28 December were not available, so these temperatures are estimated from IMD's 23 December forecast ranges and outlook.",
+  "regions": [
+   {
+    "icon": "snow",
+    "alert": true,
+    "name": "Himachal Pradesh & Uttarakhand",
+    "outlook": "Orange alert for heavy rain or snow at isolated places in Himachal on 25-27 December; cold-day conditions in the hills."
+   },
+   {
+    "icon": "snow",
+    "alert": true,
+    "name": "Jammu & Kashmir & Ladakh",
+    "outlook": "Rain and snow widespread till 29 December, heavy on 26 December."
+   },
+   {
+    "icon": "storm",
+    "alert": true,
+    "name": "Punjab, Haryana & Rajasthan",
+    "outlook": "Rain on 25-27 December with hail possible in Punjab, Haryana and parts of Rajasthan on 25-26 December."
+   },
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Uttar Pradesh, Bihar & North-East",
+    "outlook": "Dense to very dense fog in the early morning through 25-29 December."
+   },
+   {
+    "icon": "rain",
+    "alert": false,
+    "name": "Kerala, Tamil Nadu & Karnataka",
+    "outlook": "Rain from 23-29 December; isolated heavy rain in Tamil Nadu and Puducherry on 26 December."
+   },
+   {
+    "icon": "smog",
+    "alert": true,
+    "name": "Delhi-NCR air",
+    "outlook": "Air stays 'very poor'; GRAP Stage II in force."
+   }
+  ],
+  "source": "ETV Bharat (23 Dec 2026), Open Magazine (23 Dec 2026) and The News Mill/ANI (23 Dec 2026), citing IMD",
+  "url": "https://www.etvbharat.com/en/bharat/heavy-snowfall-alert-for-north-india-ahead-of-christmas-delhi-ncr-shivers-as-aqi-remains-very-poor-enn26122301287"
+ },
+ "aqi": {
+  "asOf": "Ghaziabad: CPCB 4 pm bulletin, Wednesday 23 December (Amar Ujala). Delhi, Noida, Gurugram, Faridabad: CPCB readings on Wednesday morning, 23 December (Open Magazine, UPUKLive). Overnight figures for 23-24 December were not yet available.",
+  "cities": [
+   {
+    "name": "Ghaziabad",
+    "aqi": 319,
+    "home": true
+   },
+   {
+    "name": "Delhi",
+    "aqi": 319
+   },
+   {
+    "name": "Noida",
+    "aqi": 264
+   },
+   {
+    "name": "Gurugram",
+    "aqi": 267
+   },
+   {
+    "name": "Faridabad",
+    "aqi": 230
+   }
+  ],
+  "note": "Ghaziabad stayed 'very poor' (319) for the third day running, and Nai Tehsil-Loni crossed 400 ('severe'). Wind was slow, about 4.8 km/h, trapping smoke and dust. Delhi's average was 319 on Wednesday morning, with seven stations above 400. GRAP Stage II remains in force. Wear a mask outdoors and avoid hard exercise on foggy mornings.",
+  "source": "Amar Ujala Ghaziabad (CPCB), 24 Dec 2026; UPUKLive (CPCB), 23 Dec 2026; Open Magazine, 23 Dec 2026",
+  "url": "https://www.amarujala.com/delhi-ncr/ghaziabad/the-citys-air-quality-is-in-the-red-zone-please-wear-a-mask-when-stepping-outside-ghaziabad-news-c-198-1-gbd1023-28302-2026-12-24"
+ }
+}
