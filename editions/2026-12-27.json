@@ -1,0 +1,505 @@
+{
+  "date": "2026-12-27",
+  "title": "PM Modi chairs Chief Secretaries' conference; Sheikh Hasina to return to Bangladesh; India women beat South Africa in 1st T20I",
+  "updatedAt": "2026-12-27T06:30:00+05:30",
+  "morning": {
+    "greeting": "Good morning!",
+    "line": "It's Sunday, 27 December. Rain and thunder are likely in Delhi-NCR today and it will turn colder, with foggy mornings ahead, so keep warm clothes and an umbrella handy.",
+    "thought": "A strong tree does not grow in one day. It grows a little every morning, through sun and through rain. Learn one small thing each day, and one day you will be surprised how tall you have grown.",
+    "day": {
+      "name": "This day in history: 'Jana Gana Mana' first sung",
+      "about": "On 27 December 1911, 'Jana Gana Mana', written by Rabindranath Tagore, was sung for the first time at the Calcutta session of the Indian National Congress. Its Hindi version was adopted as India's National Anthem by the Constituent Assembly on 24 January 1950. The full anthem takes about 52 seconds to sing."
+    },
+    "word": {
+      "word": "Avalanche",
+      "meaning": "(noun) a large mass of snow, ice and rocks sliding quickly down a mountainside; also, a sudden flood of anything.",
+      "example": "Avalanches struck areas near Drass in Ladakh after heavy snowfall."
+    },
+    "task": "Find out in which language Rabindranath Tagore first wrote 'Jana Gana Mana'. Then write the names of any three States or regions mentioned in the anthem."
+  },
+  "headlines": [
+    {
+      "aud": "students",
+      "cat": "National",
+      "place": "New Delhi · India",
+      "title": "PM Modi chairs the 6th National Conference of Chief Secretaries.",
+      "summary": "Prime Minister Narendra Modi is chairing a two-day National Conference of Chief Secretaries in New Delhi on 26-27 December, with the top officers of all States and Union Territories. The main themes include 'Viksit Rajya for Viksit Bharat @2047', mining for economic growth and stronger state finances, and technology in governance. Sessions also cover Free Trade Agreements, piped natural gas, the PM SETU scheme, GOBARdhan (waste to wealth) and Nasha Mukt Bharat.",
+      "gk": "A Chief Secretary is the senior-most civil servant of a State and heads its administration. NITI Aayog, which replaced the Planning Commission in 2015, is chaired by the Prime Minister.",
+      "source": "News On AIR, 26 Dec 2026",
+      "url": "https://newsonair.gov.in/pm-modi-chairs-6th-national-conference-of-chief-secretaries-in-new-delhi/"
+    },
+    {
+      "aud": "students",
+      "cat": "National",
+      "place": "New Delhi · India",
+      "title": "22 children receive the Pradhan Mantri Rashtriya Bal Puraskar 2026.",
+      "summary": "On Veer Baal Diwas (26 December), President Droupadi Murmu conferred the Pradhan Mantri Rashtriya Bal Puraskar 2026 on 22 children from 16 States and UTs. The awards honour children in six fields: bravery, art and culture, environment, science and technology, social service and sports.",
+      "gk": "The Pradhan Mantri Rashtriya Bal Puraskar is India's highest civilian honour for children aged 5 to 18. It is run by the Ministry of Women and Child Development.",
+      "source": "CrackTarget current affairs, 26 Dec 2026",
+      "url": "https://cracktarget.com/current-affairs-26-december-2026/"
+    },
+    {
+      "aud": "students",
+      "cat": "World",
+      "place": "Dhaka · Bangladesh",
+      "title": "Sheikh Hasina to return to Bangladesh on 28 December, says Awami League.",
+      "summary": "Bangladesh's Awami League party says former Prime Minister Sheikh Hasina, 79, will return home on the morning of 28 December through the Benapole land port on the India-Bangladesh border. Supporters have been asked to gather in Jashore district to welcome her. Bangladesh has stepped up security at airports, border areas and key places amid political tension.",
+      "gk": "Bangladesh became independent in 1971. Its capital is Dhaka and its currency is the taka. Benapole-Petrapole is the busiest land port between India and Bangladesh.",
+      "source": "News On AIR, 26 Dec 2026",
+      "url": "https://newsonair.gov.in/former-pm-sheikh-hasina-to-return-to-bangladesh-on-december-28-announces-awami-league-party/"
+    },
+    {
+      "aud": "students",
+      "cat": "Environment",
+      "place": "Jammu & Kashmir · Ladakh",
+      "title": "Heavy snow and rain shut highway; Vaishno Devi Yatra suspended.",
+      "summary": "Heavy rain and fresh snowfall disrupted road and rail links in Jammu and Kashmir. The Jammu-Srinagar National Highway (NH44) was closed after heavy snow near Qazigund, and the Shri Mata Vaishno Devi Yatra in Katra was suspended for safety. Avalanches hit areas near Drass in Kargil, Ladakh, where police rescued stranded passengers. IMD issued a red warning for heavy rain and snow in J&K.",
+      "gk": "A western disturbance is a storm system that comes from the Mediterranean region and brings winter rain and snow to north India. Drass in Ladakh is one of the coldest inhabited places in India.",
+      "source": "News On AIR, 26 Dec 2026",
+      "url": "https://newsonair.gov.in/heavy-snowfall-disrupts-air-rail-services-in-j-multiple-avalanches-hit-areas-in-drass/"
+    },
+    {
+      "aud": "students",
+      "cat": "Science",
+      "place": "Vijayawada · Andhra Pradesh",
+      "title": "India's first home-built 10-qubit quantum processor unveiled.",
+      "summary": "SRSTI Quantum unveiled a 10-qubit superconducting quantum processor at a 'Quantum Leap Day' event in Vijayawada, built in India within six months. The chip measures 10 mm by 10 mm. Chief Minister N. Chandrababu Naidu also released the logo of Amaravati Quantum Valley with the theme 'Built in Amaravati – Made for the World'.",
+      "gk": "A qubit (quantum bit) can be 0 and 1 at the same time, which lets quantum computers solve some problems much faster. India's National Quantum Mission was approved in 2023.",
+      "source": "AffairsCloud, 26 Dec 2026",
+      "url": "https://affairscloud.com/current-affairs-26-december-2026/"
+    },
+    {
+      "aud": "students",
+      "cat": "Sports",
+      "place": "Benoni · South Africa",
+      "title": "Shafali Verma's 61* helps India women beat South Africa in the 1st T20I.",
+      "summary": "India women beat South Africa by five wickets in the first T20I at Willowmoore Park, Benoni, on 26 December. South Africa made 157 for 9, with Tazmin Brits scoring 51 and Renuka Singh taking 2 for 23. Shafali Verma scored an unbeaten 61 off 45 balls, and Richa Ghosh hit the winning six in her 100th T20I. India lead the three-match series 1-0; the second match is at Potchefstroom on 29 December.",
+      "gk": "A T20 International has 20 overs per side. Smriti Mandhana captains India. India host the first Women's Champions Trophy in February.",
+      "source": "Outlook India, 27 Dec 2026",
+      "url": "https://www.outlookindia.com/sports/cricket/india-vs-south-africa-womens-1st-t20i-2026-match-report"
+    },
+    {
+      "aud": "adults",
+      "cat": "Banking",
+      "place": "Mumbai · India",
+      "title": "RBI: ₹100 a day compensation for delayed refunds of failed digital payments.",
+      "summary": "The Reserve Bank of India has issued new directions bringing digital payment rules under one framework. If a bank or payment provider misses the set turnaround time (TAT) for refunding a failed UPI, card, ATM or micro-ATM transaction, the customer gets ₹100 per day as compensation, without needing to file a complaint. Offline payments are capped at ₹500 per transaction and ₹2,000 in total per instrument.",
+      "gk": "The RBI was set up on 1 April 1935 under the RBI Act, 1934 and nationalised in 1949. UPI is run by the National Payments Corporation of India (NPCI), set up in 2008.",
+      "source": "AffairsCloud and CrackTarget, 26 Dec 2026",
+      "url": "https://affairscloud.com/current-affairs-26-december-2026/",
+      "exam": "RBI digital payment directions 2026: ₹100/day compensation if TAT missed for failed UPI/card/ATM/micro-ATM refunds; no complaint needed. Offline cap ₹500/txn, ₹2,000 cumulative. RBI est. 1935."
+    },
+    {
+      "aud": "adults",
+      "cat": "Markets",
+      "place": "Mumbai · India",
+      "title": "SEBI overhauls SME IPO rules; minimum application halved to ₹1 lakh.",
+      "summary": "SEBI has changed the rules for small and medium enterprise (SME) IPOs. The minimum application size is halved to ₹1 lakh, the trading lot in the secondary market is cut to one share, and the minimum number of allottees rises from 200 to 500. The compulsory three-year market-making after listing has been removed. SME public issues fell 17% in 2026, from 254 to 210.",
+      "gk": "SEBI was set up in 1988 and got statutory powers under the SEBI Act, 1992. Its headquarters is in Mumbai. SME platforms: BSE SME and NSE Emerge.",
+      "source": "CrackTarget current affairs, 26 Dec 2026",
+      "url": "https://cracktarget.com/current-affairs-26-december-2026/",
+      "exam": "SEBI SME IPO changes: min application ₹1 lakh; trading lot 1 share; min allottees 200→500; 3-yr market making removed. SEBI: 1988, statutory 1992, HQ Mumbai."
+    },
+    {
+      "aud": "adults",
+      "cat": "Schemes",
+      "place": "New Delhi · India",
+      "title": "'One Pensioner, One Portal' scheme of ₹83 crore approved.",
+      "summary": "Announced by MoS Dr Jitendra Singh on Good Governance Day (25 December), the ₹83-crore Central Sector Scheme 'One Pensioner, One Portal' will run in phases till March 2031. It will join 19 pension-disbursing banks with PFMS, SPARSH and other systems, and offer an AI dashboard with voice access in 22 Indian languages. The DARPG also said grievance disposal time on CPGRAMS has fallen from 157 days to 13 days.",
+      "gk": "Good Governance Day is observed on 25 December, the birth anniversary of former PM Atal Bihari Vajpayee. CPGRAMS is the government's online public grievance portal, run by DARPG.",
+      "source": "CrackTarget current affairs, 26 Dec 2026",
+      "url": "https://cracktarget.com/current-affairs-26-december-2026/",
+      "exam": "One Pensioner One Portal: ₹83 cr Central Sector Scheme till Mar 2031; 19 banks + PFMS, SPARSH; AI voice in 22 languages. CPGRAMS disposal 157→13 days. Good Governance Day 25 Dec."
+    },
+    {
+      "aud": "adults",
+      "cat": "Rural development",
+      "place": "New Delhi · India",
+      "title": "50 extra workdays under VB-G RAM G for drought-hit areas of five States.",
+      "summary": "The Ministry of Rural Development has approved 50 additional days of guaranteed work under VB-G RAM G for households in notified drought-hit areas of Karnataka, Andhra Pradesh, Rajasthan, Telangana and Maharashtra, raising the yearly limit from 125 to 175 days. The scheme has given work to over 5.08 crore workers in more than 3.19 crore rural households.",
+      "gk": "VB-G RAM G (Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin)) replaced MGNREGA and guarantees 125 days of wage work a year to rural households.",
+      "source": "CrackTarget current affairs, 26 Dec 2026",
+      "url": "https://cracktarget.com/current-affairs-26-december-2026/",
+      "exam": "VB-G RAM G: +50 days in drought areas (Karnataka, AP, Rajasthan, Telangana, Maharashtra): 125→175 days. 5.08 cr workers, 3.19 cr households, 79 cr+ person-days."
+    },
+    {
+      "aud": "adults",
+      "cat": "Reports",
+      "place": "New Delhi · India",
+      "title": "NITI Aayog releases first Institutional Research Translation Score report.",
+      "summary": "NITI Aayog, with FAST India, released the first Institutional Research Translation Score (IRTS) report, which measures how well research is turned into real-world use. It covered 31 institutions: 14 higher education institutions and 17 centrally funded R&D labs, using FY25 and FY26 data. IIT Bombay and IISc Bengaluru were the top performers among higher education institutions.",
+      "gk": "IRTS pillars and weights: Translation Outputs 40%, Industry Collaboration 30%, Translation Pathways 20%, Leadership and Culture 10%. NITI Aayog was set up on 1 January 2015.",
+      "source": "AffairsCloud, 26 Dec 2026",
+      "url": "https://affairscloud.com/current-affairs-26-december-2026/",
+      "exam": "NITI Aayog IRTS report (with FAST India): 31 institutions (14 HEIs + 17 R&D labs); top HEIs IIT Bombay, IISc Bengaluru. Released by NITI VC Ashok Kumar Lahiri."
+    },
+    {
+      "aud": "adults",
+      "cat": "Industry",
+      "place": "Gwalior · Madhya Pradesh",
+      "title": "Amit Shah lays foundation of Asia's first Telecom Manufacturing Zone in Gwalior.",
+      "summary": "Union Home Minister Amit Shah laid the foundation stone of Asia's first Telecom Manufacturing Zone at Gwalior, Madhya Pradesh. Investment commitments of over ₹5,000 crore have come from 29 companies, including Tejas Networks and Dixon Technologies. The project is run by an SPV owned 51% by the MP government and 49% by the Department of Telecommunications; Phase I covers 170 acres with ₹493 crore of central help.",
+      "gk": "The Department of Telecommunications (DoT) is under the Ministry of Communications. The telecom PLI scheme was launched in 2021 to boost local manufacturing.",
+      "source": "AffairsCloud, 26 Dec 2026",
+      "url": "https://affairscloud.com/current-affairs-26-december-2026/",
+      "exam": "Asia's 1st Telecom Manufacturing Zone: Gwalior (MP); ₹5,000 cr+ from 29 cos; SPV 51% MP govt / 49% DoT; Phase I 170 acres, ₹493 cr central aid."
+    }
+  ],
+  "quiz": [
+    {
+      "headline": 1,
+      "q": "What is the main theme of the 6th National Conference of Chief Secretaries?",
+      "options": [
+        "Swachh Bharat 2030",
+        "Viksit Rajya for Viksit Bharat @2047",
+        "Digital India 2035",
+        "Make in India 2028"
+      ],
+      "answer": 1,
+      "explain": "The conference in New Delhi focuses on 'Viksit Rajya for Viksit Bharat @2047'."
+    },
+    {
+      "headline": 2,
+      "q": "How many children received the PM Rashtriya Bal Puraskar 2026?",
+      "options": [
+        "22",
+        "17",
+        "20",
+        "30"
+      ],
+      "answer": 0,
+      "explain": "22 children from 16 States and UTs were honoured on Veer Baal Diwas."
+    },
+    {
+      "headline": 3,
+      "q": "Through which land port is Sheikh Hasina expected to return to Bangladesh?",
+      "options": [
+        "Akhaura",
+        "Dawki",
+        "Hili",
+        "Benapole"
+      ],
+      "answer": 3,
+      "explain": "The Awami League said she will enter through Benapole on 28 December."
+    },
+    {
+      "headline": 4,
+      "q": "Which national highway was closed after heavy snow near Qazigund?",
+      "options": [
+        "NH48",
+        "NH19",
+        "NH44",
+        "NH1"
+      ],
+      "answer": 2,
+      "explain": "NH44 is the Jammu-Srinagar National Highway."
+    },
+    {
+      "headline": 5,
+      "q": "How many qubits does India's first home-built quantum processor, unveiled in Vijayawada, have?",
+      "options": [
+        "5",
+        "10",
+        "50",
+        "100"
+      ],
+      "answer": 1,
+      "explain": "It is a 10-qubit superconducting processor on a 10 mm × 10 mm chip."
+    },
+    {
+      "headline": 6,
+      "q": "Who scored an unbeaten 61 in India women's win in the 1st T20I at Benoni?",
+      "options": [
+        "Smriti Mandhana",
+        "Jemimah Rodrigues",
+        "Richa Ghosh",
+        "Shafali Verma"
+      ],
+      "answer": 3,
+      "explain": "Shafali Verma made 61* off 45; Richa Ghosh hit the winning six in her 100th T20I."
+    },
+    {
+      "headline": 7,
+      "q": "Under RBI's new rules, how much compensation per day is due for a delayed refund of a failed digital payment?",
+      "options": [
+        "₹100",
+        "₹50",
+        "₹500",
+        "₹1,000"
+      ],
+      "answer": 0,
+      "explain": "₹100 per day once the turnaround time is missed, without filing a complaint."
+    },
+    {
+      "headline": 8,
+      "q": "What is the new minimum application size for SME IPOs set by SEBI?",
+      "options": [
+        "₹2 lakh",
+        "₹50,000",
+        "₹1 lakh",
+        "₹5 lakh"
+      ],
+      "answer": 2,
+      "explain": "SEBI halved it to ₹1 lakh and raised minimum allottees to 500."
+    },
+    {
+      "headline": 9,
+      "q": "In how many Indian languages will the 'One Pensioner, One Portal' AI dashboard offer voice access?",
+      "options": [
+        "12",
+        "22",
+        "18",
+        "8"
+      ],
+      "answer": 1,
+      "explain": "22 languages, matching the Eighth Schedule of the Constitution."
+    },
+    {
+      "headline": 10,
+      "q": "The extra 50 days under VB-G RAM G raise the yearly work limit in drought areas to:",
+      "options": [
+        "150 days",
+        "200 days",
+        "125 days",
+        "175 days"
+      ],
+      "answer": 3,
+      "explain": "From 125 to 175 days in notified drought-hit areas of five States."
+    },
+    {
+      "headline": 11,
+      "q": "Which two institutions topped NITI Aayog's first IRTS report among higher education institutions?",
+      "options": [
+        "IIT Delhi and IIT Madras",
+        "IIT Bombay and IISc Bengaluru",
+        "IIT Kanpur and JNU",
+        "IIT Kharagpur and BHU"
+      ],
+      "answer": 1,
+      "explain": "IIT Bombay and IISc Bengaluru were the top performers."
+    },
+    {
+      "headline": 12,
+      "q": "Asia's first Telecom Manufacturing Zone is coming up in:",
+      "options": [
+        "Gwalior",
+        "Noida",
+        "Pune",
+        "Hosur"
+      ],
+      "answer": 0,
+      "explain": "Gwalior, Madhya Pradesh; Amit Shah laid the foundation stone."
+    }
+  ],
+  "ai": [
+    {
+      "aud": "students",
+      "place": "Kurnool · Andhra Pradesh",
+      "title": "AI tutors in all Andhra Pradesh government schools from June 2027.",
+      "summary": "Chief Minister N. Chandrababu Naidu announced that AI-based tutors will be available in all government schools of Andhra Pradesh from June 2027. Speaking at a Mega Parent-Teacher Meeting in Yemmiganur, Kurnool, with Education Minister Nara Lokesh, he launched the Bodhan AI Tutor platform for classroom smart boards. He also said 3,000 more teacher posts will be filled.",
+      "gk": "An AI tutor is a computer program that explains lessons, answers questions and adjusts to each student's pace. It helps teachers but does not replace them.",
+      "source": "Elets digitalLEARNING, 24 Dec 2026",
+      "url": "https://digitallearning.eletsonline.com/2026/12/andhra-pradesh-ai-tutors-govt-schools/",
+      "quiz": {
+        "q": "From when will AI tutors be available in all Andhra Pradesh government schools?",
+        "options": [
+          "January 2027",
+          "April 2027",
+          "June 2027",
+          "June 2028"
+        ],
+        "answer": 2,
+        "explain": "The CM said AI tutors will start in June 2027, using the Bodhan AI Tutor platform."
+      }
+    },
+    {
+      "aud": "students",
+      "place": "California · USA",
+      "title": "Google to let schools switch off AI features in Search.",
+      "summary": "Under a settlement with the US Federal Trade Commission, Google will offer schools a version of Search without AI Overviews or AI Mode, and parents can do the same for a child's account. Google will also pay a $1 billion penalty, which the FTC calls the largest ever for breaking a US children's online privacy law. Many school districts had been blocking AI tools on student devices.",
+      "gk": "Generative AI tools create text, pictures or answers from a prompt. Always check AI answers against your textbook or a trusted source, because they can be wrong.",
+      "source": "EdSource and CBS News (AP), 16 Dec 2026",
+      "url": "https://www.cbsnews.com/chicago/news/google-will-let-schools-turn-off-ai-features-1b-settlement/",
+      "quiz": {
+        "q": "How much penalty will Google pay under its settlement with the US FTC?",
+        "options": [
+          "$1 billion",
+          "$100 million",
+          "$10 billion",
+          "$500 million"
+        ],
+        "answer": 0,
+        "explain": "$1 billion, the largest ever penalty under a US children's online privacy law, says the FTC."
+      }
+    },
+    {
+      "aud": "adults",
+      "place": "New Delhi · India",
+      "title": "DIKSHA crosses 618 crore learning sessions; 17,500 teachers trained in AI.",
+      "summary": "In a Rajya Sabha reply on 23 December, MoS Education Jayant Chaudhary said DIKSHA has crossed 618.86 crore learning sessions. It now offers AI tools such as Personalised Adaptive Learning for Classes 9-10 Science and Maths, the 'Ask DIKSHA' chatbot for NCERT books, AI podcasts and AI translation. About 17,500 teachers have been trained through AI courses made by NCERT and the Bharat Bodhan AI Excellence Centre for Education at IIT Madras.",
+      "gk": "DIKSHA (Digital Infrastructure for Knowledge Sharing) was launched in 2017 and is part of PM eVidya. CBSE's Computational Thinking and AI framework for Classes 3-8 starts in 2026-27.",
+      "source": "Elets digitalLEARNING, 24 Dec 2026",
+      "url": "https://digitallearning.eletsonline.com/2026/12/diksha-ai-education-618-crore-sessions/",
+      "exam": "DIKSHA: 618.86 cr sessions; 24 AI courses; PAL for Cl 9-10 Sci/Maths; ~17,500 teachers trained (NCERT + Bharat Bodhan AI CoE, IIT Madras). PM eVidya: 200 DTH channels.",
+      "quiz": {
+        "q": "Which institute hosts the Bharat Bodhan AI Excellence Centre for Education?",
+        "options": [
+          "IIT Bombay",
+          "IISc Bengaluru",
+          "IIT Madras",
+          "IIT Delhi"
+        ],
+        "answer": 2,
+        "explain": "It is at IIT Madras and co-developed AI courses with NCERT."
+      }
+    },
+    {
+      "aud": "adults",
+      "place": "Sullia · Karnataka",
+      "title": "Vice President: colleges must adapt to AI and changing job markets.",
+      "summary": "Vice President C.P. Radhakrishnan, at the golden jubilee of Nehru Memorial College in Sullia, Karnataka, on 26 December, urged educational institutions to adapt to artificial intelligence, globalisation and changing job markets. He said higher education enrolment has risen from 3.4 crore in 2014 to 4.5 crore, and women's enrolment from 1.57 crore to 2.24 crore.",
+      "gk": "The Vice President of India is the ex-officio Chairman of the Rajya Sabha (Article 64). NEP 2020 aims for a 50% Gross Enrolment Ratio in higher education by 2035.",
+      "source": "Deccan Herald, 26 Dec 2026",
+      "url": "https://deccanherald.com/india/karnataka/mangaluru/educational-institutions-should-adapt-to-changes-in-ai-globalisation-vice-president-4268511",
+      "exam": "VP C.P. Radhakrishnan: HE enrolment 3.4 cr (2014) → 4.5 cr; women 1.57 cr → 2.24 cr. VP = ex-officio Chairman, Rajya Sabha (Art. 64). NEP target GER 50% by 2035.",
+      "quiz": {
+        "q": "According to the Vice President, India's higher education enrolment has risen to about:",
+        "options": [
+          "3.4 crore",
+          "2.24 crore",
+          "6 crore",
+          "4.5 crore"
+        ],
+        "answer": 3,
+        "explain": "From 3.4 crore in 2014 to 4.5 crore."
+      }
+    }
+  ],
+  "weather": {
+    "city": "Delhi-NCR",
+    "days": [
+      {
+        "date": "2026-12-27",
+        "condition": "Light to moderate rain with thunder at places",
+        "max": 20,
+        "min": 13
+      },
+      {
+        "date": "2026-12-28",
+        "condition": "Isolated light rain; foggy morning; colder",
+        "max": 19,
+        "min": 11
+      },
+      {
+        "date": "2026-12-29",
+        "condition": "Dense fog in the morning; cold",
+        "max": 19,
+        "min": 9
+      },
+      {
+        "date": "2026-12-30",
+        "condition": "Dense fog in the morning; cold night",
+        "max": 18,
+        "min": 8
+      },
+      {
+        "date": "2026-12-31",
+        "condition": "Dense fog in the morning; cold",
+        "max": 18,
+        "min": 8
+      }
+    ],
+    "facts": [
+      {
+        "label": "Sunrise",
+        "value": "about 07:13"
+      },
+      {
+        "label": "Sunset",
+        "value": "about 17:33"
+      },
+      {
+        "label": "Yesterday's min (26 Dec), Safdarjung",
+        "value": "14.2 °C, 6.7 °C above normal"
+      },
+      {
+        "label": "Max on 25 Dec, Delhi",
+        "value": "27.2 °C, warmest day of the month so far"
+      },
+      {
+        "label": "Yesterday's max (26 Dec)",
+        "value": "not yet reported; IMD forecast was 21-25 °C"
+      }
+    ],
+    "note": "A western disturbance brought clouds and rain from Saturday evening. IMD has a yellow alert for Sunday, with light rain at many places and moderate showers with thunder at a few, and day temperatures falling after the rain. Winds turn north-westerly from Monday: day temperatures may drop to about 18-20 °C by 29 December and nights to 7-9 °C by 30 December, with dense fog likely till New Year. The day-by-day figures are estimated from these IMD ranges, not exact IMD forecasts.",
+    "regions": [
+      {
+        "icon": "snow",
+        "alert": true,
+        "name": "Jammu & Kashmir & Ladakh",
+        "outlook": "IMD red warning for heavy to very heavy rain and snow; NH44 closed, Vaishno Devi Yatra suspended, high avalanche danger in Kargil."
+      },
+      {
+        "icon": "snow",
+        "alert": true,
+        "name": "Himachal Pradesh & Uttarakhand",
+        "outlook": "Rain and snow in Chamba, Kangra, Kinnaur, Kullu and Lahaul-Spiti; isolated heavy rain or snow in Uttarakhand on 27-28 December, hail possible."
+      },
+      {
+        "icon": "storm",
+        "alert": true,
+        "name": "Punjab, Haryana & Rajasthan",
+        "outlook": "Thunderstorms and rain on 26-28 December, heavy at isolated places in Punjab; hail possible in east Rajasthan on 26-27 December."
+      },
+      {
+        "icon": "rain",
+        "alert": false,
+        "name": "Uttar Pradesh",
+        "outlook": "Thunderstorms in western UP on 27-28 December and eastern UP on 27-29 December; dense fog in the mornings."
+      },
+      {
+        "icon": "fog",
+        "alert": true,
+        "name": "North & North-East India",
+        "outlook": "Dense fog likely till New Year over Delhi, Punjab, Haryana, Bihar, Odisha and the north-eastern States."
+      },
+      {
+        "icon": "smog",
+        "alert": true,
+        "name": "Delhi-NCR air",
+        "outlook": "Air 'very poor' in Delhi (AQI 322 on Saturday morning); rain may give some relief."
+      }
+    ],
+    "source": "News24 (26 Dec 2026), Flickonclick (26 Dec 2026), Dynamite News (26 Dec 2026), Nation Press (25 Dec 2026) and News On AIR (26 Dec 2026), all citing IMD",
+    "url": "https://news24online.com/india/delhi-weather-today-temperature-rises-6-7-degrees-above-normal-rain-likely-aqi-remains-very-poor/966200/"
+  },
+  "aqi": {
+    "asOf": "Delhi: CPCB reading at 8 am on Saturday, 26 December (News24). Ghaziabad, Noida, Gurugram and Faridabad: CPCB readings on Friday morning, 25 December (Business Standard/PTI), as no newer NCR city figures were found. A CPCB 4 pm bulletin for 26 December was not available at the time of publishing.",
+    "cities": [
+      {
+        "name": "Ghaziabad",
+        "aqi": 241,
+        "home": true
+      },
+      {
+        "name": "Delhi",
+        "aqi": 322
+      },
+      {
+        "name": "Noida",
+        "aqi": 246
+      },
+      {
+        "name": "Gurugram",
+        "aqi": 276
+      },
+      {
+        "name": "Faridabad",
+        "aqi": 243
+      }
+    ],
+    "note": "Delhi stayed 'very poor' at 322 on Saturday morning, a little better than Friday; Wazirpur, Jahangirpuri and R.K. Puram were among the worst stations. Ghaziabad (241), Noida (246), Gurugram (276) and Faridabad (243) were 'poor' on Friday. GRAP Stage II was in force as last reported (21 December); no newer GRAP order was found. Rain on 26-27 December may clean the air a little, but fog can trap pollution again. Wear a mask outdoors on foggy mornings.",
+    "source": "News24 (CPCB data), 26 Dec 2026; Business Standard (CPCB data), 25 Dec 2026",
+    "url": "https://news24online.com/india/delhi-weather-today-temperature-rises-6-7-degrees-above-normal-rain-likely-aqi-remains-very-poor/966200/"
+  }
+}
