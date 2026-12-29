@@ -1,0 +1,505 @@
+{
+  "date": "2026-12-29",
+  "title": "RBI says banks' bad loans fall to 1.5%; India sweep Sri Lanka 3-0 in T20s; Uttar Pradesh tops 7th National Water Awards in water management",
+  "updatedAt": "2026-12-29T06:30:00+05:30",
+  "morning": {
+    "greeting": "Good morning!",
+    "line": "It's Tuesday, 29 December, and winter is biting hard in Delhi-NCR: a foggy start, a cold day and nights near 7 °C. Wear warm layers and take care on foggy roads.",
+    "thought": "Fog hides the road ahead, but it never hides the next step. You don't need to see the whole year coming to walk well into it; you only need to see clearly enough to take today's step.",
+    "day": {
+      "name": "This day in history: birth of poet Kuvempu (1904)",
+      "about": "Kuppali Venkatappa Puttappa, known as Kuvempu, was born on 29 December 1904. He was a great Kannada poet and wrote 'Sri Ramayana Darshanam', for which he became the first Kannada writer to win the Jnanpith Award (1967). He also wrote Karnataka's State song 'Jaya Bharata Jananiya Tanujate'. Karnataka marks his birthday as Vishwa Manava Dina (Universal Humanity Day)."
+    },
+    "word": {
+      "word": "Exile",
+      "meaning": "(noun) the state of being kept away from one's own country, often for political reasons; (verb) to send someone away from their country.",
+      "example": "After two years in exile, the leader travelled to the border hoping to go home."
+    },
+    "task": "The Jnanpith Award is India's highest literary honour. Find the name of the first Hindi writer to win it, and the year. Then write two lines about a book in your own language that you enjoyed."
+  },
+  "headlines": [
+    {
+      "aud": "students",
+      "cat": "National",
+      "place": "New Delhi · India",
+      "title": "President Murmu presents the 7th National Water Awards; Uttar Pradesh tops water management.",
+      "summary": "President Droupadi Murmu gave away the 7th National Water Awards (for 2025) in New Delhi on 28 December. There are 69 winners. Among States, Uttar Pradesh came first in Water Resource Management, Tamil Nadu topped the Jal Jeevan Mission category, and Andhra Pradesh was first for Jal Sanchay Jan Bhagidari. In the dam-safety category, Himachal Pradesh's Bhakra project won first prize and Odisha's Hirakud came second.",
+      "gk": "The awards are given by the Ministry of Jal Shakti to support the vision of 'Jal Samridh Bharat' (a water-rich India). The Bhakra Dam is on the Sutlej river; Hirakud on the Mahanadi is one of the longest earthen dams in the world.",
+      "source": "News On AIR, 28 Dec 2026",
+      "url": "https://newsonair.gov.in/president-to-confer-7th-national-water-awards-for-2025-in-new-delhi-today/"
+    },
+    {
+      "aud": "students",
+      "cat": "World",
+      "place": "Petrapole · India-Bangladesh border",
+      "title": "Sheikh Hasina reaches the Bangladesh border after more than two years in India.",
+      "summary": "Former Bangladesh Prime Minister Sheikh Hasina flew from New Delhi to Kolkata and then travelled to the Petrapole land port on the India-Bangladesh border on 28 December, planning to go home. It was her first public appearance in nearly two and a half years, and she spoke to the media there. Security was tightened by the BSF, and more than 500 Awami League workers were to go with her. Reports at the time of writing did not confirm whether she crossed into Bangladesh.",
+      "gk": "Petrapole (West Bengal) and Benapole (Bangladesh) form the busiest land port between the two countries. The Border Security Force (BSF), raised in 1965, guards India's borders with Pakistan and Bangladesh.",
+      "source": "News On AIR and The Daily Star (Reuters), 28 Dec 2026",
+      "url": "https://newsonair.gov.in/former-bangladesh-pm-sheikh-hasina-set-to-return-to-her-country-today/"
+    },
+    {
+      "aud": "students",
+      "cat": "World",
+      "place": "Kyiv · Ukraine",
+      "title": "Ukraine strikes inside Russia with its own home-made ballistic missile for the first time.",
+      "summary": "President Volodymyr Zelenskyy said Ukraine has, for the first time, hit a target inside Russia with a ballistic missile it developed itself. The target was the Elektrodetal plant in Russia's Bryansk region, about 120 km from the border, which he said makes parts for Russian missiles. The strike came at the end of the first of three short ceasefires planned around the New Year.",
+      "gk": "A ballistic missile is pushed up by rockets and then falls to its target along a curved path, like a thrown ball. Kyiv is the capital of Ukraine; Russia's capital is Moscow.",
+      "source": "News On AIR, 28 Dec 2026",
+      "url": "https://newsonair.gov.in/ukraine-carries-out-first-strike-inside-russia-using-indigenously-developed-ballistic-missile/"
+    },
+    {
+      "aud": "students",
+      "cat": "Environment",
+      "place": "Srinagar · Jammu & Kashmir",
+      "title": "Record snow and rain cut off Kashmir; IMD issues red alert.",
+      "summary": "Heavy snow and rain from a western disturbance have disrupted life across Kashmir, damaging houses and closing many mountain roads and passes; flights to Srinagar were cancelled for three days. Qazigund received 118.8 mm of rain in 24 hours, a December record (the earlier record was 104 mm in 1968). Parts of Sonamarg have more than 10 feet of snow. IMD expects things to improve from 29 December, but warns of cold-wave conditions after the snow.",
+      "gk": "A western disturbance is a storm system that starts near the Mediterranean Sea and brings winter rain and snow to north India. IMD (India Meteorological Department) was set up in 1875.",
+      "source": "News On AIR and PTC News (citing IMD), 28 Dec 2026",
+      "url": "https://www.ptcnews.tv/nation/india-weather-imd-cold-wave-dense-fog-north-india-new-year-4433297"
+    },
+    {
+      "aud": "students",
+      "cat": "Sports",
+      "place": "Pune · Maharashtra",
+      "title": "India beat Sri Lanka by 17 runs to sweep the T20 series 3-0.",
+      "summary": "India won the third and final T20 International in Pune by 17 runs to complete a 3-0 series win. Batting first, India made 259 for 6, with Vaibhav Sooryavanshi scoring 66 off just 25 balls, and Tilak Varma (54) and captain Shreyas Iyer (51) also scoring fifties. Sri Lanka were all out for 242 despite 76 from Dasun Shanaka. Sooryavanshi was Player of the Match and Ishan Kishan Player of the Series.",
+      "gk": "A T20 International has 20 overs per side. The first men's T20 World Cup in 2007 was won by India under M S Dhoni.",
+      "source": "News On AIR, 28 Dec 2026",
+      "url": "https://newsonair.gov.in/india-defeat-sri-lanka-in-3rd-and-final-t20-international-in-pune/"
+    },
+    {
+      "aud": "students",
+      "cat": "Sports",
+      "place": "Kolkata · West Bengal",
+      "title": "Punjab win the Senior Women's National Hockey Championship.",
+      "summary": "Hockey Punjab beat Hockey Association of Odisha 1-0 in the final to win the 16th Hockey India Senior Women National Championship 2026, played at Salt Lake in Kolkata. Hockey Maharashtra won the bronze medal by beating Hockey Madhya Pradesh 3-0.",
+      "gk": "Hockey India is the national body for field hockey. A hockey match has four quarters of 15 minutes each, with 11 players per team on the field.",
+      "source": "News On AIR, 28 Dec 2026",
+      "url": "https://newsonair.gov.in/punjab-win-16th-hockey-india-senior-women-national-championship-2026/"
+    },
+    {
+      "aud": "adults",
+      "cat": "Banking",
+      "place": "Mumbai · India",
+      "title": "RBI: banks' gross bad loans fall to 1.5% by September 2026.",
+      "summary": "The RBI's Report on Trend and Progress of Banking in India 2025-26 says the gross NPA ratio of scheduled commercial banks fell to 1.5% at end-September 2026, with net NPA at 0.3%. The GNPA ratio was 1.7% in March 2026, down from 2.2% a year earlier. Public sector banks' GNPA fell to 1.9% and private banks' to 1.5%. Banks' net profit rose 7.8% to ₹4.32 lakh crore in 2025-26, and loans grew 15.4%.",
+      "gk": "An NPA (non-performing asset) is a loan on which interest or principal is overdue for more than 90 days. The Trend and Progress report is published every year under Section 36(2) of the Banking Regulation Act, 1949.",
+      "source": "The Tribune (ANI), 28 Dec 2026",
+      "url": "https://tribuneindia.com/news/bad-loans-india/banks-share-of-bad-loans-falls-to-1-5-by-september-2026-rbi",
+      "exam": "RBI Trend & Progress of Banking 2025-26: SCB GNPA 1.5% (Sept 2026), NNPA 0.3%; GNPA 1.7% (Mar 2026) vs 2.2%. PSBs 1.9%, private 1.5%. Net profit +7.8% to ₹4.32 lakh cr; advances +15.4%. Write-offs ₹1.44 lakh cr in FY26."
+    },
+    {
+      "aud": "adults",
+      "cat": "Banking",
+      "place": "Mumbai · India",
+      "title": "Bank branches and digital banking units grow while ATMs shrink: RBI.",
+      "summary": "The same RBI report shows commercial banks had about 1.69 lakh domestic branches at end-March 2026, up about 3%. Banks opened 4,646 new branches in 2025-26, about one-fifth of them in rural areas. Digital Banking Units rose from 113 to 130. But the total number of ATMs fell from 2,51,057 to 2,47,082, mainly because off-site ATMs dropped; white-label ATMs rose to 37,751.",
+      "gk": "White-label ATMs are owned and run by non-bank companies authorised by RBI. Digital Banking Units (DBUs) were launched in October 2022 in 75 districts.",
+      "source": "Business Standard, 28 Dec 2026",
+      "url": "https://www.business-standard.com/industry/banking/bank-branches-digital-banking-units-expand-as-atm-network-shrinks-rbi-126122801223_1.html",
+      "exam": "Mar 2026: ~1.69 lakh branches (+3%); 4,646 new branches in FY26; DBUs 130 (from 113); ATMs 2,47,082 (from 2,51,057); off-site 1,11,444; white-label 37,751. Source: RBI Trend & Progress 2025-26."
+    },
+    {
+      "aud": "adults",
+      "cat": "Banking",
+      "place": "Mumbai · India",
+      "title": "Banks' recovery rate under IBC nearly halves to 19.9% in FY26.",
+      "summary": "According to RBI data, banks recovered only 19.9% of the amount involved in Insolvency and Bankruptcy Code (IBC) cases in 2025-26, down from 36.6% in 2024-25. IBC recoveries fell to ₹42,003 crore. The SARFAESI Act route gave the best recovery rate at 38.4%. Across all recovery channels, the rate fell to 14.6% from 18%.",
+      "gk": "The IBC was passed in 2016; cases of companies are heard by the National Company Law Tribunal (NCLT). The SARFAESI Act, 2002 lets banks seize and sell secured assets without going to court.",
+      "source": "Business Standard, 28 Dec 2026",
+      "url": "https://www.business-standard.com/industry/banking/banks-recovery-rate-under-ibc-nearly-halves-to-19-9-in-fy26-rbi-126122801094_1.html",
+      "exam": "FY26 recovery rates: IBC 19.9% (from 36.6%), ₹42,003 cr; SARFAESI 38.4% (highest, from 31.5%); all channels 14.6% (from 18%), ₹90,938 cr. IBC 2016; SARFAESI 2002."
+    },
+    {
+      "aud": "adults",
+      "cat": "Economy",
+      "place": "New Delhi · India",
+      "title": "PM Modi asks States for district-level plans to use Free Trade Agreements.",
+      "summary": "Chairing the sixth National Conference of Chief Secretaries in New Delhi (26-27 December), Prime Minister Narendra Modi asked States to make product-specific, district-level strategies to benefit from India's Free Trade Agreements. He asked them to solve exporters' problems, set up facilitation desks for businesses, and help sell products of women's Self-Help Groups abroad. The conference also discussed State finances, public services and infrastructure.",
+      "gk": "The National Conference of Chief Secretaries began in 2022 as a 'Team India' forum for the Centre and States. 'One District One Product' (ODOP) promotes one special product from each district.",
+      "source": "News On AIR, 28 Dec 2026",
+      "url": "https://newsonair.gov.in/pm-modi-calls-for-district-level-and-product-specific-strategies-to-harness-opportunities-arising-out-of-ftas/",
+      "exam": "6th National Conference of Chief Secretaries, New Delhi, 26-27 Dec 2026, chaired by PM. Focus: district-level/product-specific FTA strategies, export facilitation desks, SHG products."
+    },
+    {
+      "aud": "adults",
+      "cat": "Scheme",
+      "place": "New Delhi · India",
+      "title": "Month-long FTA outreach campaign for exporters from 5 January.",
+      "summary": "The Centre plans a nationwide campaign from 5 January to 5 February 2027 to help exporters, especially MSMEs, use benefits under Free Trade Agreements. Workshops will be held in export hubs such as Tiruppur, Bhadohi and Ludhiana, covering tariff cuts, rules of origin, certification and customs rules. The Department of Commerce will work with State governments, and Indian missions abroad may join by video.",
+      "gk": "India has FTAs in force with partners including the UAE, Australia, the UK, Oman, New Zealand and Mauritius. Bhadohi (UP) is famous for carpets, Tiruppur (Tamil Nadu) for knitwear, Ludhiana (Punjab) for hosiery.",
+      "source": "News On AIR, 28 Dec 2026",
+      "url": "https://newsonair.gov.in/centre-planning-nationwide-outreach-campaign-to-help-indian-exporters-tap-opportunities-under-on-ftas/",
+      "exam": "FTA outreach campaign: 5 Jan-5 Feb 2027; focus MSMEs; hubs Tiruppur, Bhadohi, Ludhiana; coordinated by Department of Commerce. Rules of origin decide which goods qualify for FTA tariff concessions."
+    },
+    {
+      "aud": "adults",
+      "cat": "Polity",
+      "place": "New Delhi · India",
+      "title": "Lok Sabha holds Rule 193 discussion on development of tribal communities.",
+      "summary": "The Lok Sabha took up a short-duration discussion under Rule 193 on 'Ensuring Dignity, Opportunities and Inclusive Development of Tribals – Journey towards Viksit Bharat' on 28 December. Such a discussion ends without a vote. The government said it would highlight PM-JANMAN, the Dharti Aaba Janjatiya Gram Utkarsh Abhiyan and Eklavya Model Residential Schools. In the Rajya Sabha, the Railways (Amendment) Bill, 2026 was listed to be moved by Ashwini Vaishnaw.",
+      "gk": "Rule 193 of the Lok Sabha's Rules of Procedure allows short-duration discussions without a formal motion or voting. Scheduled Tribes are listed under Article 342 of the Constitution.",
+      "source": "News On AIR, 28 Dec 2026",
+      "url": "https://newsonair.gov.in/lok-sabha-to-take-up-discussion-on-ensuring-dignity-opportunities-and-inclusive-development-of-tribals-today/",
+      "exam": "Rule 193 (Lok Sabha) = short-duration discussion, no voting (Rajya Sabha equivalent: Rule 176). Tribal schemes: PM-JANMAN (PVTGs), Dharti Aaba Janjatiya Gram Utkarsh Abhiyan, EMRS. STs notified under Art. 342."
+    }
+  ],
+  "quiz": [
+    {
+      "headline": 1,
+      "q": "Which State came first in Water Resource Management at the 7th National Water Awards?",
+      "options": [
+        "Tamil Nadu",
+        "Andhra Pradesh",
+        "Uttar Pradesh",
+        "Himachal Pradesh"
+      ],
+      "answer": 2,
+      "explain": "Uttar Pradesh won first prize for Water Resource Management among States."
+    },
+    {
+      "headline": 2,
+      "q": "At which land port on the India-Bangladesh border did Sheikh Hasina arrive?",
+      "options": [
+        "Petrapole",
+        "Attari",
+        "Raxaul",
+        "Moreh"
+      ],
+      "answer": 0,
+      "explain": "She reached the Petrapole land port in West Bengal, opposite Benapole in Bangladesh."
+    },
+    {
+      "headline": 3,
+      "q": "Ukraine's first strike with its own ballistic missile hit a plant in which Russian region?",
+      "options": [
+        "Kursk",
+        "Belgorod",
+        "Rostov",
+        "Bryansk"
+      ],
+      "answer": 3,
+      "explain": "The Elektrodetal plant in Russia's Bryansk region, about 120 km from the border, was hit."
+    },
+    {
+      "headline": 4,
+      "q": "Qazigund's 118.8 mm of rain in 24 hours broke a December record set in which year?",
+      "options": [
+        "1988",
+        "1968",
+        "2005",
+        "1947"
+      ],
+      "answer": 1,
+      "explain": "The earlier December record was 104 mm, set in 1968."
+    },
+    {
+      "headline": 5,
+      "q": "Who was Player of the Match in the third T20I against Sri Lanka in Pune?",
+      "options": [
+        "Ishan Kishan",
+        "Shreyas Iyer",
+        "Vaibhav Sooryavanshi",
+        "Tilak Varma"
+      ],
+      "answer": 2,
+      "explain": "Vaibhav Sooryavanshi hit 66 off 25 balls; Ishan Kishan was Player of the Series."
+    },
+    {
+      "headline": 6,
+      "q": "Whom did Punjab beat in the final of the 16th Senior Women National Hockey Championship?",
+      "options": [
+        "Odisha",
+        "Maharashtra",
+        "Madhya Pradesh",
+        "Haryana"
+      ],
+      "answer": 0,
+      "explain": "Punjab beat Hockey Association of Odisha 1-0 in the final in Kolkata."
+    },
+    {
+      "headline": 7,
+      "q": "According to RBI, what was the gross NPA ratio of scheduled commercial banks at end-September 2026?",
+      "options": [
+        "2.2%",
+        "1.7%",
+        "0.3%",
+        "1.5%"
+      ],
+      "answer": 3,
+      "explain": "GNPA fell to 1.5% in September 2026; net NPA was 0.3%."
+    },
+    {
+      "headline": 8,
+      "q": "How many Digital Banking Units were there at end-March 2026?",
+      "options": [
+        "113",
+        "75",
+        "130",
+        "4,646"
+      ],
+      "answer": 2,
+      "explain": "DBUs rose from 113 to 130, while the number of ATMs fell."
+    },
+    {
+      "headline": 9,
+      "q": "Which recovery channel gave banks the highest recovery rate in FY26?",
+      "options": [
+        "SARFAESI Act",
+        "IBC",
+        "Lok Adalats",
+        "Debt Recovery Tribunals"
+      ],
+      "answer": 0,
+      "explain": "SARFAESI gave 38.4%, while the IBC recovery rate fell to 19.9%."
+    },
+    {
+      "headline": 10,
+      "q": "Which edition of the National Conference of Chief Secretaries did PM Modi chair in December 2026?",
+      "options": [
+        "Fourth",
+        "Fifth",
+        "Sixth",
+        "Seventh"
+      ],
+      "answer": 2,
+      "explain": "The sixth conference was held in New Delhi on 26-27 December 2026."
+    },
+    {
+      "headline": 11,
+      "q": "Bhadohi, one of the hubs for the FTA outreach workshops, is famous for which product?",
+      "options": [
+        "Hosiery",
+        "Carpets",
+        "Knitwear",
+        "Brassware"
+      ],
+      "answer": 1,
+      "explain": "Bhadohi in Uttar Pradesh is India's carpet hub; Tiruppur is known for knitwear and Ludhiana for hosiery."
+    },
+    {
+      "headline": 12,
+      "q": "A short-duration discussion under Rule 193 in the Lok Sabha ends with:",
+      "options": [
+        "A voice vote",
+        "A division vote",
+        "No vote at all",
+        "A two-thirds vote"
+      ],
+      "answer": 2,
+      "explain": "Rule 193 discussions do not end with any vote."
+    }
+  ],
+  "ai": [
+    {
+      "aud": "students",
+      "place": "New Delhi · India",
+      "title": "AI and Computational Thinking now part of CBSE classes 3 to 8.",
+      "summary": "A year-end review of 2026 notes that CBSE brought in a Computational Thinking and Artificial Intelligence curriculum for Classes 3 to 8 from the 2026-27 session. Classes 3-5 learn the basics of computational thinking, while Classes 6-8 move on to harder ideas and basic AI literacy. The lessons build problem-solving, logical reasoning, pattern recognition and data skills, and are activity-based, so schools do not need special devices or platforms.",
+      "gk": "Computational thinking means breaking a problem into small steps, spotting patterns and writing clear instructions, the same way a computer program works. NEP 2020 recommends coding and computational thinking from the middle stage.",
+      "source": "Deccan Herald, 28 Dec 2026",
+      "url": "https://www.deccanherald.com/education/year-ender-2026-two-board-exams-digital-evaluation-ai-curriculum-what-changed-for-students-in-2026-4269859",
+      "quiz": {
+        "q": "CBSE's new Computational Thinking and AI curriculum covers which classes?",
+        "options": [
+          "Classes 9-12",
+          "Classes 1-5",
+          "Classes 6-10",
+          "Classes 3-8"
+        ],
+        "answer": 3,
+        "explain": "It covers Classes 3 to 8 from the 2026-27 session; AI literacy starts in Classes 6-8."
+      }
+    },
+    {
+      "aud": "students",
+      "place": "Tokyo · Japan",
+      "title": "Japan's new word of 2026 'gyurareru' is about losing jobs to AI.",
+      "summary": "Japanese dictionary publisher Sanseido picked 'gyurareru' as its New Word of the Year for 2026. The word describes the worry that AI will take over people's work. It joins the 'gyu' sound from 'singularity' (the point where AI becomes smarter than humans) with 'rareru', a Japanese ending meaning something unwelcome is done to you. Other 2026 picks: Oxford chose 'slopaganda', Merriam-Webster 'agency' and Cambridge 'human'.",
+      "gk": "The 'technological singularity' is an imagined future point when machines become more intelligent than humans. Japan's capital is Tokyo and its currency is the yen.",
+      "source": "The Daily Jagran, 24 Dec 2026 (updated 28 Dec)",
+      "url": "https://www.thedailyjagran.com/world/news/what-is-gyurareru-japans-2026-word-of-the-year-for-ai-job-replacement-fears-10341196",
+      "quiz": {
+        "q": "Which word did Japan's Sanseido choose as its 2026 New Word of the Year?",
+        "options": [
+          "Gyurareru",
+          "Slopaganda",
+          "Agency",
+          "Singularity"
+        ],
+        "answer": 0,
+        "explain": "'Gyurareru' describes the fear of losing work to AI; 'slopaganda' was Oxford's choice."
+      }
+    },
+    {
+      "aud": "adults",
+      "place": "New Delhi · India",
+      "title": "AI changed hiring in India in 2026: fewer bulk fresher hires, more AI roles.",
+      "summary": "A PTI review says hiring in India stayed positive in 2026, but AI took over many entry-level tasks and firms used hiring freezes and role redesign instead of big layoffs. Naukri's review found IT hiring broadly flat while AI and machine-learning jobs grew sharply. Nasscom estimates about 1.35 lakh net tech jobs added in FY26 (2.3% growth). ManpowerGroup's survey of over 3,000 employers found 77% expanded headcount in 2026 and 71% plan more hiring in January-March 2027.",
+      "gk": "Nasscom is the trade body of India's IT industry, founded in 1988. GCCs (Global Capability Centres) are offshore units of multinational companies; India hosts the largest number of them.",
+      "source": "Business Standard (PTI), 28 Dec 2026",
+      "url": "https://www.business-standard.com/industry/news/how-ai-and-silent-layoffs-reshaped-india-s-hiring-landscape-in-2026-126122800380_1.html",
+      "exam": "Nasscom FY26: ~1.35 lakh net tech jobs, ~2.3% growth. ManpowerGroup Employment Outlook: 77% of Indian employers expanded headcount in 2026; 71% plan hiring in Q1 2027. Roles at risk: manual testing, scripted support, routine code maintenance.",
+      "quiz": {
+        "q": "As per the ManpowerGroup survey cited, what share of Indian employers expanded headcount in 2026?",
+        "options": [
+          "71%",
+          "2.3%",
+          "77%",
+          "35%"
+        ],
+        "answer": 2,
+        "explain": "77% expanded headcount in 2026; 71% plan more hiring in January-March 2027."
+      }
+    },
+    {
+      "aud": "adults",
+      "place": "New Delhi · India",
+      "title": "MeitY: Centre working to back at least two Indian trillion-parameter AI models.",
+      "summary": "The Secretary of the Ministry of Electronics and IT (MeitY) said the government is working to support at least two players building AI models with one trillion parameters. Nine start-ups have so far launched 15 home-grown foundation models under the IndiaAI Mission. The aim is to give India its own large AI models trained for Indian languages and needs.",
+      "gk": "A foundation model is a large AI model trained on huge data that can be adapted for many tasks. 'Parameters' are the internal settings a model learns; more parameters usually mean a larger model. The IndiaAI Mission was approved in March 2024 with an outlay of about ₹10,372 crore.",
+      "source": "Hindu BusinessLine, 27 Dec 2026 (via AI eNews daily digest)",
+      "url": "https://aienews.org/digest/2026-12-27/",
+      "exam": "IndiaAI Mission (approved Mar 2024, ~₹10,372 cr, implemented by MeitY): 15 indigenous foundation models launched by 9 start-ups; govt aims to back at least 2 trillion-parameter models.",
+      "quiz": {
+        "q": "Under the IndiaAI Mission, how many indigenous foundation models have nine start-ups launched?",
+        "options": [
+          "2",
+          "9",
+          "15",
+          "100"
+        ],
+        "answer": 2,
+        "explain": "Nine start-ups have launched 15 foundation models; the Centre now aims to support at least two trillion-parameter models."
+      }
+    }
+  ],
+  "weather": {
+    "city": "Delhi-NCR",
+    "days": [
+      {
+        "date": "2026-12-29",
+        "condition": "Fog in the morning, dense in places; partly cloudy and much colder",
+        "max": 18,
+        "min": 8
+      },
+      {
+        "date": "2026-12-30",
+        "condition": "Dense fog in the morning; cold day likely",
+        "max": 18,
+        "min": 6
+      },
+      {
+        "date": "2026-12-31",
+        "condition": "Dense fog in the morning; cold",
+        "max": 18,
+        "min": 6
+      },
+      {
+        "date": "2027-01-01",
+        "condition": "Dense fog in the morning; cold",
+        "max": 18,
+        "min": 6
+      },
+      {
+        "date": "2027-01-02",
+        "condition": "Dense fog in the morning; nights slightly less cold",
+        "max": 19,
+        "min": 8
+      }
+    ],
+    "facts": [
+      {
+        "label": "Sunrise",
+        "value": "about 07:14"
+      },
+      {
+        "label": "Sunset",
+        "value": "about 17:35"
+      },
+      {
+        "label": "Yesterday's morning temperature",
+        "value": "14.8 °C on Monday morning (IMD)"
+      },
+      {
+        "label": "Yesterday's rain (Safdarjung)",
+        "value": "1.5 mm between 8:30 and 11:30 am"
+      },
+      {
+        "label": "Yesterday's max",
+        "value": "IMD forecast 20-22 °C; exact reading not yet reported"
+      }
+    ],
+    "note": "After Monday's light rain, cold north-westerly winds have set in. IMD expects a minimum of 7-9 °C and a maximum of about 17-20 °C on Tuesday, and nights of 5-8 °C on Wednesday, with cold-day conditions on 29-30 December. Dense to very dense fog is likely in Delhi, Haryana and Punjab till 2 January, so expect slow traffic and delayed trains in the mornings. IMD says night temperatures may rise by 2-4 °C after 1 January. The day-by-day figures are estimated from these IMD ranges; 31 December to 2 January are estimates.",
+    "regions": [
+      {
+        "icon": "snow",
+        "alert": true,
+        "name": "Jammu & Kashmir & Ladakh",
+        "outlook": "Snow and rain till 30 December, then cold-wave conditions at isolated places on 29-30 December; Qazigund set a December rain record."
+      },
+      {
+        "icon": "snow",
+        "alert": true,
+        "name": "Himachal Pradesh & Uttarakhand",
+        "outlook": "Snow and rain in Himachal till 31 December; cold wave in Himachal from 30 December to 1 January; severe cold day in parts of Uttarakhand on Tuesday."
+      },
+      {
+        "icon": "fog",
+        "alert": true,
+        "name": "Uttar Pradesh & Bihar",
+        "outlook": "Orange alert: very dense fog in UP till 1 January, with visibility below 50 m in places; dense fog in Bihar from Wednesday."
+      },
+      {
+        "icon": "fog",
+        "alert": true,
+        "name": "Punjab, Haryana & Delhi",
+        "outlook": "Orange fog alert on Tuesday and Wednesday; dense fog till 2 January and cold-day conditions on 29-30 December."
+      },
+      {
+        "icon": "sun",
+        "alert": false,
+        "name": "West Rajasthan & Gujarat",
+        "outlook": "Mostly dry; cold wave in west Rajasthan on Tuesday and in Saurashtra-Kutch."
+      },
+      {
+        "icon": "smog",
+        "alert": false,
+        "name": "Delhi-NCR air",
+        "outlook": "Air improved to 'poor' (274) on Monday after rain and wind; stronger winds may keep it from worsening quickly."
+      }
+    ],
+    "source": "PTC News (28 Dec 2026), The Open Press (29 Dec 2026), Business Standard (28 Dec 2026, citing IMD bulletin) and News On AIR (28 Dec 2026), all citing IMD",
+    "url": "https://www.ptcnews.tv/nation/india-weather-imd-cold-wave-dense-fog-north-india-new-year-4433297"
+  },
+  "aqi": {
+    "asOf": "Delhi: CPCB 24-hour average at 4 pm on Monday, 28 December (The Patriot). Ghaziabad, Noida, Gurugram and Faridabad: CPCB readings at 7 am on Monday, 28 December (Business Standard); their 4 pm bulletin figures were not available at the time of publishing.",
+    "cities": [
+      {
+        "name": "Ghaziabad",
+        "aqi": 222,
+        "home": true
+      },
+      {
+        "name": "Delhi",
+        "aqi": 274
+      },
+      {
+        "name": "Noida",
+        "aqi": 261
+      },
+      {
+        "name": "Gurugram",
+        "aqi": 315
+      },
+      {
+        "name": "Faridabad",
+        "aqi": 208
+      }
+    ],
+    "note": "Rain and stronger winds brought Delhi's air down from 'very poor' (326 on Sunday, 333 at 7 am Monday) to 'poor' (274) by Monday afternoon. On Monday morning Ghaziabad (222), Noida (261) and Faridabad (208) were 'poor' and Gurugram (315) 'very poor'. GRAP Stage II remains in force across Delhi-NCR. The early warning system expects slow improvement till the New Year, but fog and calm mornings can trap pollution.",
+    "source": "The Patriot (CPCB data), 28 Dec 2026; Business Standard (CPCB data), 28 Dec 2026",
+    "url": "https://thepatriot.in/delhi-ncr/delhis-air-quality-improves-to-poor-category-after-rain-stronger-winds-93806"
+  }
+}
