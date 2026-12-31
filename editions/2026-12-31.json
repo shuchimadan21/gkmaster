@@ -1,0 +1,505 @@
+{
+ "date": "2026-12-31",
+ "title": "Praggnanandhaa beats Carlsen at World Blitz; Parliament passes Railways (Amendment) Bill; Russia-Ukraine to swap 1,400 prisoners",
+ "updatedAt": "2026-12-31T06:15:00+05:30",
+ "morning": {
+  "greeting": "Good morning!",
+  "line": "It's Thursday, 31 December, the last day of 2026 and New Year's Eve. Expect a foggy, cold start in Delhi-NCR with a low of about 7-9 °C, so wrap up warmly and take care on the roads.",
+  "thought": "A year is made of 365 ordinary days. What you did on most of them matters more than what you did on one big day. Pick one small habit you will keep every day in 2027.",
+  "day": {
+   "name": "This day in history: the East India Company gets its charter (1600)",
+   "about": "On 31 December 1600, Queen Elizabeth I of England granted a royal charter to the East India Company, giving it the right to trade in the East. It began as a trading company but later came to rule large parts of India. After the Revolt of 1857, the Government of India Act, 1858 ended its rule and the British Crown took direct control."
+  },
+  "word": {
+   "word": "Resolution",
+   "meaning": "(noun) a firm decision to do or not to do something; also, a formal decision taken by a group after a vote.",
+   "example": "My New Year resolution is to read one page of the newspaper every morning."
+  },
+  "task": "Today the Census 2027 story says you can count yourself online from 10 January. Ask your family: how many people live in your house? Then write three New Year resolutions: one for studies, one for health and one for helping others."
+ },
+ "headlines": [
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "Istanbul · Türkiye",
+   "title": "R Praggnanandhaa beats world No. 1 Magnus Carlsen at the World Blitz Championship.",
+   "summary": "Indian Grandmaster R Praggnanandhaa, 21, defeated Magnus Carlsen of Norway in round seven of the FIDE World Blitz Championship 2026 in Istanbul. Playing with the black pieces, he won in 51 moves and moved to six points from seven rounds. It was Carlsen's second defeat of the event. The blitz event has 19 rounds. A day earlier, India's V Pranav had won the World Rapid title at the same venue.",
+   "gk": "Blitz chess is the fastest of the three main formats (classical, rapid, blitz): each player usually gets only a few minutes for the whole game. Viswanathan Anand became India's first Grandmaster in 1988.",
+   "source": "News On AIR, 30 Dec 2026",
+   "url": "https://newsonair.gov.in/indian-grandmaster-praggnanandhaa-defeats-world-no-1-carlsen-at-world-blitz-championship/"
+  },
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "New Delhi · India",
+   "title": "Parliament passes the Railways (Amendment) Bill, 2026; it will help run India's bullet train.",
+   "summary": "After the Rajya Sabha on Monday, the Lok Sabha also passed the Railways (Amendment) Bill, 2026, so it has now been passed by Parliament. It amends the Railways Act, 1989 and the NIA Act, 2008, and sets rules for high-speed rail: building, running, safety, certification and financing. It also punishes offences like stone-pelting on trains (₹3,000 fine), placing objects on tracks and theft. Railway Minister Ashwini Vaishnaw said 15,711 stone-pelting cases were reported in five years. The Railway Protection Force (RPF) gets powers to act quickly.",
+   "gk": "A Bill becomes an Act only after both Houses of Parliament pass it and the President gives assent. India's first high-speed (bullet train) corridor links Mumbai and Ahmedabad.",
+   "source": "News On AIR, 30 Dec 2026",
+   "url": "https://newsonair.gov.in/parliament-passes-railways-amendment-bill-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "New Delhi · India",
+   "title": "Census 2027: house-listing done in all states except Manipur; you can count yourself online from 10 January.",
+   "summary": "The Ministry of Home Affairs said the first phase of Census 2027, house-listing, is complete in all states and Union Territories except Manipur. The second phase, counting people, is already over in snow-bound areas: Ladakh, parts of Jammu and Kashmir, Himachal Pradesh and Uttarakhand. Self-enumeration (filling in your own details online) will run from 10 to 24 January 2027. Population enumeration will run from 25 January to 28 February 2027, and a revision round from 1 to 5 March 2027.",
+   "gk": "India's Census is done by the Registrar General and Census Commissioner under the Home Ministry. The last Census was in 2011. Census 2027 is India's first digital Census.",
+   "source": "CrackTarget daily current affairs (Ministry/PIB releases), 30 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-30-december-2026/"
+  },
+  {
+   "aud": "students",
+   "cat": "Science",
+   "place": "Chandipur · Odisha",
+   "title": "DRDO successfully tests an advanced Pinaka long-range guided rocket.",
+   "summary": "The Defence Research and Development Organisation (DRDO) flight-tested an advanced version of the Pinaka Long Range Guided Rocket at its maximum range at the Integrated Test Range, Chandipur, Odisha. It was fired from a launcher already in use with the Army, which shows the same launcher can fire different Pinaka types. The rocket used guidance and control technology made by DRDO, did all its planned manoeuvres and hit the target. Defence Minister Rajnath Singh called it a big step towards Aatmanirbharta (self-reliance).",
+   "gk": "Pinaka is a multi-barrel rocket launcher system made in India, named after the bow of Lord Shiva. DRDO was set up in 1958 and is headquartered in New Delhi.",
+   "source": "News On AIR, 30 Dec 2026",
+   "url": "https://newsonair.gov.in/india-successfully-tests-advanced-pinaka-long-range-guided-rocket-raksha-mantri-congratulates-drdo/"
+  },
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "Moscow · Russia / Kyiv · Ukraine",
+   "title": "Russia and Ukraine to swap 1,400 prisoners of war; Kremlin says new peace talks possible in January.",
+   "summary": "Russia and Ukraine agreed to exchange 1,400 prisoners of war (700 from each side) in Belarus over two days, in a deal arranged by the United States in Abu Dhabi. US President Donald Trump called it the largest prisoner exchange of the war and announced a New Year ceasefire. After a call between Putin and Trump on 30 December, Kremlin aide Yury Ushakov said a new round of US-mediated talks could be held in Abu Dhabi as early as January. Attacks continued before the pause, and Ukraine still rejects Russia's demand that it give up the rest of the Donbas region.",
+   "gk": "Russia began its full-scale invasion of Ukraine in February 2022. Abu Dhabi is the capital of the United Arab Emirates (UAE). The Geneva Conventions set rules for treating prisoners of war.",
+   "source": "News On AIR and Al Jazeera (Reuters), 30 Dec 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
+  },
+  {
+   "aud": "students",
+   "cat": "Environment",
+   "place": "Leh · Ladakh",
+   "title": "Heavy snow and avalanches hit Ladakh; a fresh Western Disturbance will bring more snow from 2 January.",
+   "summary": "Heavy snowfall and avalanches blocked the Leh-Srinagar highway and other roads in Ladakh, and flights were disrupted for four days. Rescue work went on at Minamarg near Drass. IMD said conditions should improve from 30 December, but a fresh Western Disturbance is likely to bring rain and snow to the Western Himalayas and nearby plains from 2 to 4 January 2027. IMD also gave an orange alert for dense to very dense fog over Punjab, Haryana, Delhi, Uttar Pradesh, Bihar and Odisha this week.",
+   "gk": "A Western Disturbance is a storm system that starts near the Mediterranean Sea and brings winter rain and snow to north India. Drass in Ladakh is one of the coldest inhabited places in India.",
+   "source": "News On AIR, 30 Dec 2026",
+   "url": "https://newsonair.gov.in/fresh-western-disturbance-to-bring-rain-and-snowfall-over-himalayan-region-from-january-2-4/"
+  },
+  {
+   "aud": "adults",
+   "cat": "Schemes",
+   "place": "New Delhi · India",
+   "title": "Atal Pension Yojana crosses 10 crore enrolments; women are 55% of new members this year.",
+   "summary": "The Atal Pension Yojana (APY) crossed 10 crore gross enrolments as of 16 December 2026, the Finance Ministry said. In 2026-27 it added one crore subscribers, its fastest-ever addition in a financial year. Women made up 55.35% of gross enrolments in 2026-27. The scheme is open to Indian citizens aged 18 to 40 who are not and have not been income-tax payers.",
+   "gk": "APY was launched on 9 May 2015 and is administered by PFRDA. It gives a guaranteed monthly pension of ₹1,000 to ₹5,000 from age 60, depending on contribution.",
+   "source": "News On AIR, 30 Dec 2026",
+   "url": "https://newsonair.gov.in/atal-pension-yojana-crosses-10-crore-enrolments-records-fastest-ever-addition-of-one-crore-subscribers-in-2026-27/",
+   "exam": "APY: 10 crore gross enrolments (as of 16 Dec 2026); 1 crore added in FY27 (fastest ever); women 55.35%. Launched 9 May 2015; regulator PFRDA; age 18-40; pension ₹1,000-5,000 at 60."
+  },
+  {
+   "aud": "adults",
+   "cat": "Banking",
+   "place": "Mumbai · India",
+   "title": "RBI amends its Digital Banking Channels directions to tighten cyber security and outsourcing rules.",
+   "summary": "The Reserve Bank of India issued amended Digital Banking Channels Authorisation directions on 29 December 2026, with immediate effect. Banks must follow guidelines on outsourcing IT services, cyber security, digital payment security and fraud risk management. A bank that outsources any financial service needs a board-approved outsourcing policy, and senior management must assess the risks. The change follows a rise in cyberattacks on financial institutions, including AI-driven ones.",
+   "gk": "RBI was set up on 1 April 1935 under the RBI Act, 1934 and nationalised in 1949. Its headquarters is in Mumbai.",
+   "source": "CrackTarget daily current affairs (Ministry/PIB releases), 30 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-30-december-2026/",
+   "exam": "RBI amended Digital Banking Channels Authorisation directions (29 Dec 2026, immediate effect): outsourcing of financial services needs board-approved policy; covers IT outsourcing, cyber security, digital payment security, fraud risk."
+  },
+  {
+   "aud": "adults",
+   "cat": "Insurance",
+   "place": "New Delhi · India",
+   "title": "IRDAI registers Jio Allianz General Insurance; India now has 30 general insurers.",
+   "summary": "The Insurance Regulatory and Development Authority of India (IRDAI) granted a certificate of registration to Jio Allianz General Insurance after its meeting on 29 December 2026. The company is promoted by Jio Financial Services and Allianz Europe B.V. This takes the number of general insurers in India to 30. It is IRDAI's fifth registration of 2026 (three general insurers, one standalone health insurer and one reinsurer).",
+   "gk": "IRDAI was set up under the IRDA Act, 1999 and is headquartered in Hyderabad. Allianz is a German insurance company.",
+   "source": "CrackTarget daily current affairs (Ministry/PIB releases), 30 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-30-december-2026/",
+   "exam": "Jio Allianz General Insurance registered by IRDAI (29 Dec 2026); promoters Jio Financial Services + Allianz Europe B.V.; general insurers now 30; 5th IRDAI registration of 2026. IRDAI HQ: Hyderabad."
+  },
+  {
+   "aud": "adults",
+   "cat": "Industry",
+   "place": "New Delhi · India",
+   "title": "Five companies selected under the ₹7,280 crore rare earth permanent magnet scheme.",
+   "summary": "The Ministry of Heavy Industries issued letters of intent to five beneficiaries under the scheme to make sintered rare earth permanent magnets in India, with a combined capacity of 5,400 tonnes a year. The approved outlay is ₹7,280 crore: ₹750 crore capital subsidy, ₹6,450 crore sales-linked incentives and ₹80 crore for administration. The firms have two years to set up their plants.",
+   "gk": "Neodymium-iron-boron (NdFeB) magnets are used in electric vehicles, wind turbines, electronics, defence and aerospace. China currently dominates world rare earth processing.",
+   "source": "CrackTarget daily current affairs (Ministry/PIB releases), 30 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-30-december-2026/",
+   "exam": "Rare Earth Permanent Magnet scheme (Ministry of Heavy Industries): 5 beneficiaries, 5,400 TPA capacity, outlay ₹7,280 cr (₹750 cr capital subsidy + ₹6,450 cr sales-linked incentive + ₹80 cr admin); 2 years to set up."
+  },
+  {
+   "aud": "adults",
+   "cat": "Economy",
+   "place": "New Delhi · India",
+   "title": "India's services production grew 9.9% in October 2026, shows MoSPI's new trial index.",
+   "summary": "The Ministry of Statistics and Programme Implementation (MoSPI) released its trial Index of Services Production for October 2026, showing annual growth of 9.9%. The index uses 2024-25 as base year and covers 22 sub-sectors; 20 grew and 14 grew in double digits. Administrative and support services rose 20.8%, water transport 19.0% and road transport 18.8%, while air transport fell 8.8%.",
+   "gk": "The Index of Industrial Production (IIP) measures factory, mining and electricity output; the new Index of Services Production does a similar job for services, which make up more than half of India's GDP.",
+   "source": "CrackTarget daily current affairs (Ministry/PIB releases), 30 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-30-december-2026/",
+   "exam": "Index of Services Production (trial, MoSPI), Oct 2026: +9.9% YoY; base year 2024-25; 22 sub-sectors (20 positive, 14 double-digit). Top: admin & support +20.8%; air transport -8.8%."
+  },
+  {
+   "aud": "adults",
+   "cat": "Trade",
+   "place": "New Delhi · India",
+   "title": "India-Australia trade pact ECTA turns four; India's exports to Australia more than doubled.",
+   "summary": "On the fourth anniversary of the India-Australia Economic Cooperation and Trade Agreement (ECTA) on 29 December, Commerce and Industry Minister Piyush Goyal said India's exports to Australia rose by more than 110%, from US$4 billion in 2020-21 to US$8.5 billion in 2024-25. Since 1 January 2026, all Indian exports enter Australia duty-free. Textiles, gems and jewellery, leather, engineering goods, medicines and farm products have gained.",
+   "gk": "India-Australia ECTA came into force on 29 December 2022. Australia's capital is Canberra and its currency is the Australian dollar.",
+   "source": "CrackTarget daily current affairs (Ministry/PIB releases), 30 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-30-december-2026/",
+   "exam": "Ind-Aus ECTA (in force 29 Dec 2022) completes 4 years: India's exports to Australia +110% (US$4 bn in FY21 to US$8.5 bn in FY25); 100% Indian exports duty-free since 1 Jan 2026 (Piyush Goyal)."
+  }
+ ],
+ "quiz": [
+  {
+   "headline": 1,
+   "q": "Whom did R Praggnanandhaa defeat in round seven of the World Blitz Championship 2026?",
+   "options": [
+    "Hikaru Nakamura",
+    "V Pranav",
+    "Magnus Carlsen",
+    "Ding Liren"
+   ],
+   "answer": 2,
+   "explain": "He beat world No. 1 Magnus Carlsen with the black pieces in 51 moves."
+  },
+  {
+   "headline": 2,
+   "q": "What fine does the Railways (Amendment) Bill, 2026 set for stone-pelting at trains?",
+   "options": [
+    "₹3,000",
+    "₹500",
+    "₹10,000",
+    "₹1,000"
+   ],
+   "answer": 0,
+   "explain": "The Bill prescribes a ₹3,000 penalty for stone-pelting at trains, tracks or stations."
+  },
+  {
+   "headline": 3,
+   "q": "In which state has Census 2027 house-listing NOT yet been completed?",
+   "options": [
+    "Ladakh",
+    "Uttarakhand",
+    "Bihar",
+    "Manipur"
+   ],
+   "answer": 3,
+   "explain": "House-listing is complete everywhere except Manipur."
+  },
+  {
+   "headline": 4,
+   "q": "Where was the advanced Pinaka long-range guided rocket tested?",
+   "options": [
+    "Pokhran, Rajasthan",
+    "Chandipur, Odisha",
+    "Sriharikota, Andhra Pradesh",
+    "Thumba, Kerala"
+   ],
+   "answer": 1,
+   "explain": "It was tested at the Integrated Test Range, Chandipur, Odisha."
+  },
+  {
+   "headline": 5,
+   "q": "How many prisoners of war will Russia and Ukraine exchange in the latest deal?",
+   "options": [
+    "350",
+    "700",
+    "1,400",
+    "3,404"
+   ],
+   "answer": 2,
+   "explain": "1,400 in total, 700 from each side, in Belarus."
+  },
+  {
+   "headline": 6,
+   "q": "What weather system will bring rain and snow to the Western Himalayas from 2 to 4 January?",
+   "options": [
+    "A Western Disturbance",
+    "A tropical cyclone",
+    "The south-west monsoon",
+    "A heat wave"
+   ],
+   "answer": 0,
+   "explain": "IMD says a fresh Western Disturbance will bring rain and snow from 2 to 4 January."
+  },
+  {
+   "headline": 7,
+   "q": "What share of Atal Pension Yojana enrolments in 2026-27 were women?",
+   "options": [
+    "25.5%",
+    "40%",
+    "55.35%",
+    "70%"
+   ],
+   "answer": 2,
+   "explain": "Women made up 55.35% of gross enrolments in 2026-27."
+  },
+  {
+   "headline": 8,
+   "q": "Which body issued the amended Digital Banking Channels Authorisation directions?",
+   "options": [
+    "SEBI",
+    "NPCI",
+    "IRDAI",
+    "RBI"
+   ],
+   "answer": 3,
+   "explain": "The Reserve Bank of India issued them on 29 December 2026."
+  },
+  {
+   "headline": 9,
+   "q": "With Jio Allianz General Insurance, how many general insurers does India now have?",
+   "options": [
+    "30",
+    "25",
+    "32",
+    "21"
+   ],
+   "answer": 0,
+   "explain": "IRDAI's registration took the number of general insurers to 30."
+  },
+  {
+   "headline": 10,
+   "q": "What is the total outlay of the rare earth permanent magnet scheme?",
+   "options": [
+    "₹750 crore",
+    "₹7,280 crore",
+    "₹6,450 crore",
+    "₹5,400 crore"
+   ],
+   "answer": 1,
+   "explain": "₹7,280 crore: ₹750 crore capital subsidy, ₹6,450 crore incentives, ₹80 crore admin."
+  },
+  {
+   "headline": 11,
+   "q": "What is the base year of MoSPI's trial Index of Services Production?",
+   "options": [
+    "2011-12",
+    "2017-18",
+    "2022-23",
+    "2024-25"
+   ],
+   "answer": 3,
+   "explain": "The trial index uses 2024-25 as its base year."
+  },
+  {
+   "headline": 12,
+   "q": "By how much did India's exports to Australia rise under ECTA, as per Piyush Goyal?",
+   "options": [
+    "More than 110%",
+    "About 25%",
+    "About 50%",
+    "Exactly 200%"
+   ],
+   "answer": 0,
+   "explain": "From US$4 billion (2020-21) to US$8.5 billion (2024-25), more than 110%."
+  }
+ ],
+ "ai": [
+  {
+   "aud": "students",
+   "place": "Mumbai · India",
+   "title": "National AI Skilling Initiative gets over 87,000 registrations for 15,000 scholarships.",
+   "summary": "The National AI Skilling Initiative, launched in March 2026 by the Indian Institute of Creative Technologies (IICT), Mumbai, with industry partners, has received 87,029 registrations for 15,000 scholarships. Of these, 69,641 are students and 27,082 are women. Phase I has four online modules of 33 hours in all, and 2,182 people have finished it. Phase II has in-person workshops in Gurugram, Hyderabad, Bengaluru and Mumbai. The figures were given by IT Minister Ashwini Vaishnaw in the Lok Sabha.",
+   "gk": "IICT Mumbai is India's institute for animation, visual effects, gaming, comics and extended reality (AVGC-XR), set up on the lines of IITs and IIMs.",
+   "source": "Impressive Times, 30 Dec 2026",
+   "url": "https://impressivetimes.com/latest/national-ai-skilling-initiative-receives-87029-registrations-for-15000-scholarships/",
+   "quiz": {
+    "q": "How many scholarships are offered under the National AI Skilling Initiative?",
+    "options": [
+     "87,029",
+     "15,000",
+     "2,182",
+     "69,641"
+    ],
+    "answer": 1,
+    "explain": "15,000 scholarships were announced; 87,029 people registered."
+   }
+  },
+  {
+   "aud": "students",
+   "place": "London · UK",
+   "title": "AI lesson planner saved teachers about 49 minutes a week in a UK trial.",
+   "summary": "A year-end review by EdTech Innovation Hub looked at how schools and universities are using AI. In an Education Endowment Foundation trial in England, primary teachers using Oak National Academy's AI planning assistant 'Aila' spent about 49 minutes less each week on lesson preparation. The University of Bath now labels exams as 'open' when AI use is allowed and 'closed' when they are designed to prevent it. The article also notes that India's CBSE has introduced a computational thinking and AI curriculum for Classes 3 to 8.",
+   "gk": "CBSE (Central Board of Secondary Education) was set up in 1929 and is headquartered in Delhi. Computational thinking means breaking a problem into small, logical steps, as a computer program does.",
+   "source": "EdTech Innovation Hub, 28 Dec 2026",
+   "url": "https://edtechinnovationhub.com/news/10-edtech-predictions-for-2027-from-ai-rules-to-the-tools-schools-keep",
+   "quiz": {
+    "q": "About how much lesson-planning time per week did teachers save using the AI assistant Aila?",
+    "options": [
+     "10 minutes",
+     "2 hours",
+     "5 hours",
+     "49 minutes"
+    ],
+    "answer": 3,
+    "explain": "Teachers saved about 49 minutes a week in the trial."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "New Delhi · India",
+   "title": "244 IndiaAI Data and AI Labs sanctioned in ITIs, polytechnics and NIELIT centres; 27 are running.",
+   "summary": "The Centre has sanctioned 244 IndiaAI Data and AI Labs across 23 states and UTs. 27 labs at NIELIT centres are working, while 217 at government ITIs and polytechnics are being set up. The Centre has released ₹42.80 crore for the 217 labs and ₹8.20 crore for the NIELIT labs; each lab can get ₹68.98 lakh over three years. At the 27 NIELIT labs, 9,906 students registered, 8,446 completed training and 4,374 were certified.",
+   "gk": "NIELIT (National Institute of Electronics and Information Technology) works under the Ministry of Electronics and IT (MeitY). The IndiaAI Mission was approved in March 2024 with an outlay of over ₹10,000 crore.",
+   "source": "Elets digitalLEARNING, 24 Dec 2026",
+   "url": "https://digitallearning.eletsonline.com/2026/12/indiaai-data-ai-labs-nielit/",
+   "exam": "IndiaAI Data & AI Labs: 244 sanctioned (23 States/UTs); 27 live at NIELIT; 217 in ITIs/polytechnics; ₹68.98 lakh per lab over 3 years; 4,374 certified so far.",
+   "quiz": {
+    "q": "How many IndiaAI Data and AI Labs are already operational at NIELIT centres?",
+    "options": [
+     "244",
+     "217",
+     "27",
+     "23"
+    ],
+    "answer": 2,
+    "explain": "27 labs at NIELIT centres are operational; 217 more are being set up."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "New Delhi · India",
+   "title": "India's AI year: 38,000 GPUs onboarded and over 7.6 lakh enrolments in SOAR AI courses.",
+   "summary": "A year-end review says the IndiaAI Mission has onboarded more than 38,000 GPUs through a subsidised computing facility, and the AIKosh platform hosts over 9,500 datasets and 273 sector models. The SOAR (Skilling for AI Readiness) programme, launched in July 2025 with 50 courses, had 7,66,975 enrolments as of 17 December. The National AI Talent Mission announced in August 2026 aims to train one crore youth in AI, and NCVET has approved 160 AI-related qualifications.",
+   "gk": "A GPU (graphics processing unit) is a chip that can do many calculations at once, which is why it is used to train AI models. NCVET regulates vocational education and training in India.",
+   "source": "Nation Press, 22 Dec 2026",
+   "url": "https://www.nationpress.com/sciencetech/indias-ai-year-38000-gpus-job-fears",
+   "exam": "IndiaAI Mission: 38,000+ GPUs; AIKosh 9,500+ datasets, 273 models; SOAR (July 2025, 50 courses) 7,66,975 enrolments; National AI Talent Mission (Aug 2026) target 1 crore youth; NCVET 160 AI qualifications.",
+   "quiz": {
+    "q": "What does SOAR stand for in India's AI skilling programme?",
+    "options": [
+     "Skilling for AI Readiness",
+     "System of AI Research",
+     "Scheme for Online AI Resources",
+     "Students' Open AI Registry"
+    ],
+    "answer": 0,
+    "explain": "SOAR is Skilling for AI Readiness, launched in July 2025."
+   }
+  }
+ ],
+ "weather": {
+  "city": "Delhi-NCR",
+  "days": [
+   {
+    "date": "2026-12-31",
+    "condition": "Morning fog, dense in places; partly cloudy and cold",
+    "max": 18,
+    "min": 8
+   },
+   {
+    "date": "2027-01-01",
+    "condition": "Morning fog; partly cloudy",
+    "max": 19,
+    "min": 8
+   },
+   {
+    "date": "2027-01-02",
+    "condition": "Morning fog; clouds may increase with a Western Disturbance",
+    "max": 20,
+    "min": 10
+   },
+   {
+    "date": "2027-01-03",
+    "condition": "Partly cloudy; nights less cold",
+    "max": 20,
+    "min": 11
+   },
+   {
+    "date": "2027-01-04",
+    "condition": "Morning fog; partly cloudy",
+    "max": 21,
+    "min": 11
+   }
+  ],
+  "facts": [
+   {
+    "label": "Sunrise",
+    "value": "about 07:14"
+   },
+   {
+    "label": "Sunset",
+    "value": "about 17:37"
+   },
+   {
+    "label": "Tuesday's max (Safdarjung)",
+    "value": "18.5 °C, the lowest maximum of the season so far, nearly 2 °C below normal"
+   },
+   {
+    "label": "Tuesday's min (Safdarjung)",
+    "value": "9.2 °C, down from 14.1 °C on Monday"
+   },
+   {
+    "label": "Wednesday's readings",
+    "value": "Not yet reported; IMD had forecast a low of 5-7 °C and a high of 17-19 °C"
+   }
+  ],
+  "note": "Cold north-westerly winds are keeping Delhi-NCR chilly. For New Year's Eve the forecast is a minimum of 7-9 °C and a maximum of 17-19 °C with morning fog, and 7-9 °C / 18-20 °C on New Year's Day. IMD has an orange alert for dense to very dense fog over Delhi, Punjab, Haryana, UP, Bihar and Odisha this week, so trains and flights may run late. A fresh Western Disturbance from 2 to 4 January may bring clouds to the plains. Figures for 31 Dec and 1 Jan are the middle of the forecast ranges; 2-4 January are estimates.",
+  "regions": [
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Delhi, Uttar Pradesh, Punjab & Haryana",
+    "outlook": "Orange alert for dense to very dense fog this week; very dense fog in Meerut, Agra, Lucknow, Kanpur, Prayagraj and in Amritsar, Ludhiana, Ambala and Hisar, with cold-wave conditions."
+   },
+   {
+    "icon": "snow",
+    "alert": true,
+    "name": "Ladakh and Jammu & Kashmir",
+    "outlook": "Heavy snow and avalanches closed the Leh-Srinagar highway; cold wave for two more days and fresh snow likely from 2 to 4 January."
+   },
+   {
+    "icon": "snow",
+    "alert": false,
+    "name": "Himachal Pradesh & Uttarakhand",
+    "outlook": "Snow on higher reaches and fog in the plains for 3-4 days; more rain and snow likely from 2 to 4 January."
+   },
+   {
+    "icon": "fog",
+    "alert": false,
+    "name": "Bihar, Jharkhand, Odisha, West Bengal & Sikkim",
+    "outlook": "Dense fog in the mornings; Bihar and Odisha are under the orange fog alert."
+   },
+   {
+    "icon": "fog",
+    "alert": false,
+    "name": "Rajasthan",
+    "outlook": "Cold wave for two days and foggy mornings for the next 3-4 days."
+   },
+   {
+    "icon": "smog",
+    "alert": false,
+    "name": "Delhi-NCR air",
+    "outlook": "Delhi's AQI was 203 ('poor', just above 'moderate') on Wednesday morning, better than last week; calm foggy mornings can trap pollution."
+   }
+  ],
+  "source": "News On AIR (30 Dec 2026, citing IMD), Nation Press/IANS (30 Dec 2026), Asianet Newsable (30 Dec 2026) and News24 (30 Dec 2026)",
+  "url": "https://newsonair.gov.in/fresh-western-disturbance-to-bring-rain-and-snowfall-over-himalayan-region-from-january-2-4/"
+ },
+ "aqi": {
+  "asOf": "Delhi: CPCB average at 8 am on Wednesday, 30 December (Nation Press/IANS). Ghaziabad, Noida, Gurugram and Faridabad: latest confirmed CPCB readings found, 7 am on Tuesday, 29 December (Business Standard). No newer NCR city figures were available at the time of publishing.",
+  "cities": [
+   {
+    "name": "Ghaziabad",
+    "aqi": 104,
+    "home": true
+   },
+   {
+    "name": "Delhi",
+    "aqi": 203
+   },
+   {
+    "name": "Noida",
+    "aqi": 112
+   },
+   {
+    "name": "Gurugram",
+    "aqi": 146
+   },
+   {
+    "name": "Faridabad",
+    "aqi": 122
+   }
+  ],
+  "note": "The air is much better than last week. Delhi's average AQI was 203 at 8 am on Wednesday, just inside 'poor', after 172 ('moderate') on Tuesday; on the same day in 2025 it was 401. Jahangirpuri (313) was the only Delhi station in 'very poor'. Ghaziabad, Noida, Gurugram and Faridabad were all 'moderate' in Tuesday's readings (Wednesday's figures for these cities were not found, so treat them as a day old). Today's sources did not mention the current GRAP stage. Calm, foggy mornings can let pollution build up again, so check live readings before outdoor activity.",
+  "source": "Nation Press/IANS (CPCB data), 30 Dec 2026; Business Standard (CPCB data), 29 Dec 2026",
+  "url": "https://www.nationpress.com/national/delhi-shivers-in-fog-aqi-eases-to-203"
+ }
+}
