@@ -1,0 +1,495 @@
+{
+ "date": "2027-01-01",
+ "title": "Centre sets up Delimitation Commission; ISRO plans 14 launches in 2027; Carlsen wins record 10th World Blitz title",
+ "updatedAt": "2027-01-01T06:05:00+05:30",
+ "morning": {
+  "greeting": "Happy New Year!",
+  "line": "It's Friday, 1 January 2027, the first day of the new year. Delhi-NCR wakes up to a cold, foggy morning with a low of about 5-7 °C, so wrap up well and take care on the roads.",
+  "thought": "A new year is like a clean notebook. You don't have to fill it perfectly; just write something good on each page, one day at a time.",
+  "day": {
+   "name": "New Year's Day and Global Family Day",
+   "about": "1 January is New Year's Day in the Gregorian calendar, which most of the world uses. It is also marked as Global Family Day, a day to spend with family and to think about peace and sharing. In history, on 1 January 1877, Queen Victoria was proclaimed 'Empress of India' at the Delhi Durbar."
+  },
+  "word": {
+   "word": "Delimitation",
+   "meaning": "(noun) the act of fixing limits or boundaries; in politics, redrawing the boundaries of election constituencies.",
+   "example": "The Delimitation Commission will redraw the boundaries of Lok Sabha constituencies."
+  },
+  "task": "Find out which Lok Sabha constituency your home falls in and who its MP is. Then write one New Year goal and stick it where you will see it every morning."
+ },
+ "headlines": [
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "New Delhi · India",
+   "title": "Centre sets up a Delimitation Commission to redraw Lok Sabha and Assembly constituencies.",
+   "summary": "The Ministry of Law and Justice has constituted a Delimitation Commission to redraw the boundaries of Lok Sabha and State Assembly constituencies because of changes in population. Retired Supreme Court judge Justice Satish Chandra Sharma is its Chairperson, and Chief Election Commissioner Gyanesh Kumar is an ex-officio member along with the State Election Commissioners of the states concerned. The Commission has a two-year term. Law Minister Arjun Ram Meghwal said the exercise will pave the way for 33% reservation for women in the Lok Sabha and State Assemblies.",
+   "gk": "Delimitation means fixing the number and boundaries of constituencies. India has had Delimitation Commissions in 1952, 1963, 1973 and 2002. The orders of a Delimitation Commission cannot be challenged in any court.",
+   "source": "News On AIR, 31 Dec 2026",
+   "url": "https://newsonair.gov.in/centre-constitutes-delimitation-commission-to-redraw-boundaries-of-lok-sabha-and-state-assembly-constituencies-in-view-of-changes-in-population/"
+  },
+  {
+   "aud": "students",
+   "cat": "Science",
+   "place": "New Delhi · India",
+   "title": "ISRO plans 14 launches in 2027, with focus on Gaganyaan, Chandrayaan and other national missions.",
+   "summary": "Minister of State for Space Dr Jitendra Singh told the Lok Sabha that ISRO's proposed schedule for 2027 has 14 launches, with two more planned by NewSpace India Limited (NSIL). ISRO will focus on national missions such as Gaganyaan and Chandrayaan. He said that of 434 foreign satellites launched by ISRO so far, more than 90% were launched after 2014. India's space economy is about US$9 billion and is expected to reach US$45 billion in about ten years.",
+   "gk": "ISRO was founded in 1969 and is headquartered in Bengaluru. Gaganyaan is India's first human spaceflight mission. NSIL is ISRO's commercial arm.",
+   "source": "News On AIR, 31 Dec 2026",
+   "url": "https://newsonair.gov.in/isro-plans-14-launches-in-2027-with-focus-on-national-missions/"
+  },
+  {
+   "aud": "students",
+   "cat": "Sports",
+   "place": "Istanbul · Türkiye",
+   "title": "Magnus Carlsen wins a record 10th World Blitz chess title.",
+   "summary": "World No. 1 Magnus Carlsen of Norway won the FIDE World Blitz Championship in Istanbul, his record 10th blitz title. He beat 18-year-old Ediz Gürel of Türkiye 2.5-0.5 in the final, after defeating China's Yu Yangyi in a sudden-death semi-final. American GM Hans Niemann took bronze. Indian players including Arjun Erigaisi, R Praggnanandhaa and V Pranav did not reach the knockout stage, but Pranav had won the World Rapid title at the same event, with Carlsen second.",
+   "gk": "FIDE (Fédération Internationale des Échecs) is the world chess body, founded in 1924 in Paris. Carlsen now has 22 world titles across classical, rapid and blitz.",
+   "source": "News On AIR, 31 Dec 2026",
+   "url": "https://newsonair.gov.in/world-number-one-magnus-carlsen-of-norway-wins-fide-world-blitz-championship-in-istanbul/"
+  },
+  {
+   "aud": "students",
+   "cat": "World",
+   "place": "Kyiv · Ukraine / Moscow · Russia",
+   "title": "A 48-hour New Year ceasefire between Russia and Ukraine comes into effect.",
+   "summary": "A two-day ceasefire between Russia and Ukraine came into effect and is due to end on the evening of 1 January. In the first phase of a prisoner swap, 700 of the planned 1,400 prisoners were exchanged in Belarus, and Ukraine said another exchange of 500 is agreed for early January. Before the truce, a Ukrainian drone strike on Lgov in Russia's Kursk region killed 18 people, and a Russian attack on Kyiv killed one. This is the second of three planned holiday truces; the third is set for 6-7 January, Orthodox Christmas.",
+   "gk": "A ceasefire is a temporary stop to fighting agreed by both sides. Belarus borders both Russia and Ukraine; its capital is Minsk.",
+   "source": "News On AIR, 31 Dec 2026",
+   "url": "https://newsonair.gov.in/48-hour-ceasefire-between-russia-and-ukraine-comes-into-effect/"
+  },
+  {
+   "aud": "students",
+   "cat": "National",
+   "place": "Bhubaneswar · Odisha",
+   "title": "President Murmu opens the 25th Janjati National Sports Competition for tribal athletes.",
+   "summary": "President Droupadi Murmu inaugurated the silver jubilee (25th) Janjati National Sports Competition at Kalinga Stadium, Bhubaneswar. The four-day event is organised by the Akhil Bharatiya Vanavasi Kalyan Ashram, and over 1,200 tribal athletes are expected to take part in sports such as athletics and archery. It is part of the President's five-day visit to Odisha, during which she will also open Amrit Bharat railway stations at Badampahar and Rairangpur.",
+   "gk": "Droupadi Murmu is India's 15th President and the first from a tribal community; she is from Mayurbhanj district, Odisha. A 25th anniversary is called a silver jubilee.",
+   "source": "News On AIR, 31 Dec 2026",
+   "url": "https://newsonair.gov.in/president-droupadi-murmu-to-inaugurate-25th-janjati-national-sports-competition-in-bhubaneswar-today/"
+  },
+  {
+   "aud": "students",
+   "cat": "Environment",
+   "place": "Srinagar · J&K / Shimla · Himachal Pradesh",
+   "title": "New Year begins with snow in the hills and cold wave, dense fog in the north Indian plains.",
+   "summary": "IMD forecast snowfall on New Year's Day in Lahaul-Spiti, Kinnaur and higher parts of Himachal Pradesh, and in Gulmarg, Pahalgam and Sonamarg in Kashmir, with sub-zero nights in Srinagar. A severe cold wave is gripping Uttar Pradesh, Punjab and Haryana, and very dense fog alerts were issued for cities like Meerut, Agra, Lucknow, Kanpur and Prayagraj. A Western Disturbance from 2 to 4 January may bring light to moderate rain to Punjab, Haryana and parts of Delhi on 3 January.",
+   "gk": "IMD (India Meteorological Department) was set up in 1875 and works under the Ministry of Earth Sciences. A cold wave is declared in the plains when the minimum temperature is 10 °C or less and well below normal.",
+   "source": "News24 (citing IMD), 1 Jan 2027",
+   "url": "https://news24online.com/photos/india/weather-today-january-1-2027-more-snowfall-looms-in-kashmir-himachal-on-new-years-day-cold-wave-fog-to-persist-over-delhi-ncr-up-punjab-haryana-check-full-imd-forecast-967618"
+  },
+  {
+   "aud": "adults",
+   "cat": "Banking",
+   "place": "Mumbai · India",
+   "title": "RBI Financial Stability Report: banks' gross NPA ratio falls to 1.6%; gold loans up 51%.",
+   "summary": "The RBI's half-yearly Financial Stability Report (December 2026), released on 30 December, says the gross NPA ratio of banks fell from 1.8% in March 2026 to 1.6% in September 2026, and the capital adequacy ratio (CRAR) stands at 17.6%. Under the most severe stress scenario, the combined CRAR of 46 banks would fall to 13% by March 2028, still above the 9% minimum. Gold loans grew 51.3% in a year and now make up 7.7% of bank and NBFC credit. A survey found 88% of banks and NBFCs surveyed use generative AI.",
+   "gk": "The Financial Stability Report is published twice a year (June and December) by the RBI, reflecting the views of the Sub-Committee of the Financial Stability and Development Council (FSDC).",
+   "source": "VisionIAS News Today, 31 Dec 2026",
+   "url": "https://visionias.in/current-affairs/news-today/2026-12-31/economy/rbi-financial-stability-report-december-2026",
+   "exam": "FSR Dec 2026: GNPA 1.6% (Sept 2026), CRAR 17.6%, gold loans +51.3%. FSR is half-yearly; regulatory minimum CRAR in stress test is 9%."
+  },
+  {
+   "aud": "adults",
+   "cat": "Banking",
+   "place": "Mumbai · India",
+   "title": "Yes Bank board approves merger plan with Japan's SMBC; SMBC stake to rise to about 62%.",
+   "summary": "The board of Yes Bank approved a composite scheme of amalgamation with Sumitomo Mitsui Banking Corporation (SMBC) of Japan. SMBC will invest up to ₹53,180 crore of fresh equity, and its four Indian branches (Mumbai, Delhi, Chennai and Bengaluru) will merge into Yes Bank. SMBC's holding will rise from 24.9% to about 62%, with an open offer for up to 26% more. The total deal is worth up to US$7.5 billion.",
+   "gk": "Yes Bank was set up in 2004 and is headquartered in Mumbai. In 2020 the RBI put it under a moratorium and SBI led its rescue. An open offer is required under SEBI's takeover rules when an acquirer crosses set ownership limits.",
+   "source": "CrackTarget daily current affairs, 31 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-31-december-2026/",
+   "exam": "Yes Bank + SMBC (Japan): fresh equity up to ₹53,180 crore; stake 24.9% → ~62%; open offer up to 26%."
+  },
+  {
+   "aud": "adults",
+   "cat": "Appointments",
+   "place": "New Delhi · India",
+   "title": "Pavan Kapoor takes charge as India's new Foreign Secretary, succeeding Vikram Misri.",
+   "summary": "Pavan Kapoor, a 1990-batch Indian Foreign Service (IFS) officer, assumed charge as Foreign Secretary on 30 December 2026. He succeeds Vikram Misri. The Appointments Committee of the Cabinet (ACC) has given him a two-year tenure.",
+   "gk": "The Foreign Secretary is the senior-most diplomat and administrative head of the Ministry of External Affairs. The ACC is chaired by the Prime Minister.",
+   "source": "CrackTarget daily current affairs, 31 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-31-december-2026/",
+   "exam": "New Foreign Secretary: Pavan Kapoor (IFS 1990), took charge 30 Dec 2026; predecessor Vikram Misri; ACC approves such appointments."
+  },
+  {
+   "aud": "adults",
+   "cat": "Schemes",
+   "place": "New Delhi · India",
+   "title": "PM Vidyalaxmi: over 1.56 lakh education loans worth ₹21,416 crore sanctioned.",
+   "summary": "Under the PM Vidyalaxmi scheme, 1,56,322 education loans worth ₹21,416.34 crore were sanctioned between its launch and 9 December 2026. Loans of above ₹25 lakh to ₹50 lakh made up 13.7% of loans by number and 32.9% by amount. Twenty private banks together sanctioned 1,368 loans worth ₹131.55 crore.",
+   "gk": "PM Vidyalaxmi was approved by the Union Cabinet on 6 November 2024. It gives collateral-free, guarantor-free education loans to meritorious students admitted to top-ranked higher education institutions, through a single online portal.",
+   "source": "CrackTarget daily current affairs, 31 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-31-december-2026/",
+   "exam": "PM Vidyalaxmi (Nov 2024): collateral-free education loans for students in top quality HEIs; 1,56,322 loans, ₹21,416.34 crore till 9 Dec 2026."
+  },
+  {
+   "aud": "adults",
+   "cat": "Governance",
+   "place": "New Delhi · India",
+   "title": "UIDAI keeps Aadhaar email updates free on the Aadhaar app for all of 2027.",
+   "summary": "The Unique Identification Authority of India (UIDAI) has extended the waiver of the fee for updating email in Aadhaar through the Aadhaar mobile app, from 1 January to 31 December 2027. The normal charge is ₹75. The waiver had been in force from 1 July to 31 December 2026, and was extended because of the good response, the Ministry of Electronics and IT said.",
+   "gk": "UIDAI is a statutory authority set up under the Aadhaar Act, 2016, under MeitY. An Aadhaar number has 12 digits. The first Aadhaar was issued in 2010 in Nandurbar, Maharashtra.",
+   "source": "News On AIR, 31 Dec 2026",
+   "url": "https://newsonair.gov.in/uidai-extends-free-email-update-facility-through-aadhaar-app-till-december-2027/",
+   "exam": "UIDAI: email update via Aadhaar app free till 31 Dec 2027 (normal fee ₹75). UIDAI works under MeitY; statutory body under Aadhaar Act 2016."
+  },
+  {
+   "aud": "adults",
+   "cat": "Polity",
+   "place": "New Delhi · India",
+   "title": "Winter Session of Parliament adjourned sine die; seven Bills passed by both Houses.",
+   "summary": "The Winter Session of Parliament, which began on 21 December, was adjourned sine die on 30 December 2026. It had seven sittings in ten days, and seven Bills were passed by both Houses, including the Railways (Amendment) Bill, 2026. The first batch of Supplementary Demands for Grants for 2026-27 was also taken up.",
+   "gk": "'Sine die' means without fixing a date for the next sitting. The President prorogues (formally ends) a session. Supplementary grants are sought under Article 115 of the Constitution when the money approved in the Budget is not enough.",
+   "source": "CrackTarget daily current affairs, 31 Dec 2026",
+   "url": "https://cracktarget.com/current-affairs-31-december-2026/",
+   "exam": "Adjournment sine die is done by the Presiding Officer; prorogation by the President. Supplementary grants: Article 115."
+  }
+ ],
+ "quiz": [
+  {
+   "headline": 1,
+   "q": "Who heads the new Delimitation Commission?",
+   "options": [
+    "Gyanesh Kumar",
+    "Justice Satish Chandra Sharma",
+    "Arjun Ram Meghwal",
+    "Justice D.Y. Chandrachud"
+   ],
+   "answer": 1,
+   "explain": "Retired Supreme Court judge Justice Satish Chandra Sharma is the Chairperson; CEC Gyanesh Kumar is an ex-officio member."
+  },
+  {
+   "headline": 2,
+   "q": "How many launches has ISRO proposed for 2027?",
+   "options": [
+    "4",
+    "9",
+    "14",
+    "45"
+   ],
+   "answer": 2,
+   "explain": "ISRO plans 14 launches in 2027, and NSIL two more."
+  },
+  {
+   "headline": 3,
+   "q": "Whom did Magnus Carlsen beat in the World Blitz final?",
+   "options": [
+    "Ediz Gürel",
+    "Hans Niemann",
+    "Yu Yangyi",
+    "R Praggnanandhaa"
+   ],
+   "answer": 0,
+   "explain": "He beat 18-year-old Ediz Gürel of Türkiye 2.5-0.5."
+  },
+  {
+   "headline": 4,
+   "q": "In which country did the Russia-Ukraine prisoner exchange take place?",
+   "options": [
+    "Türkiye",
+    "UAE",
+    "Poland",
+    "Belarus"
+   ],
+   "answer": 3,
+   "explain": "The first phase of the exchange, 700 prisoners, took place in Belarus."
+  },
+  {
+   "headline": 5,
+   "q": "Where is the 25th Janjati National Sports Competition being held?",
+   "options": [
+    "Ranchi",
+    "Bhubaneswar",
+    "Raipur",
+    "Guwahati"
+   ],
+   "answer": 1,
+   "explain": "It is at Kalinga Stadium, Bhubaneswar, Odisha."
+  },
+  {
+   "headline": 6,
+   "q": "Which weather system may bring rain to north India from 2 to 4 January?",
+   "options": [
+    "South-west monsoon",
+    "A cyclone from the Bay of Bengal",
+    "A Western Disturbance",
+    "The retreating monsoon"
+   ],
+   "answer": 2,
+   "explain": "A Western Disturbance, a storm system from the Mediterranean region, brings winter rain and snow to north India."
+  },
+  {
+   "headline": 7,
+   "q": "According to the RBI's December 2026 FSR, what was banks' gross NPA ratio in September 2026?",
+   "options": [
+    "1.6%",
+    "2.6%",
+    "1.8%",
+    "3.9%"
+   ],
+   "answer": 0,
+   "explain": "It fell to 1.6% from 1.8% in March 2026."
+  },
+  {
+   "headline": 8,
+   "q": "Sumitomo Mitsui Banking Corporation (SMBC), which plans to raise its stake in Yes Bank, belongs to which country?",
+   "options": [
+    "South Korea",
+    "Singapore",
+    "Japan",
+    "United States"
+   ],
+   "answer": 2,
+   "explain": "SMBC is a Japanese bank; its stake in Yes Bank will rise to about 62%."
+  },
+  {
+   "headline": 9,
+   "q": "Who has taken charge as India's Foreign Secretary?",
+   "options": [
+    "Vikram Misri",
+    "S. Jaishankar",
+    "Vinay Kwatra",
+    "Pavan Kapoor"
+   ],
+   "answer": 3,
+   "explain": "Pavan Kapoor took charge on 30 December 2026, succeeding Vikram Misri."
+  },
+  {
+   "headline": 10,
+   "q": "PM Vidyalaxmi is a scheme for:",
+   "options": [
+    "Education loans for students",
+    "Scholarships for SC students",
+    "Pensions for teachers",
+    "Girls' hostels"
+   ],
+   "answer": 0,
+   "explain": "It offers collateral-free, guarantor-free education loans for higher studies."
+  },
+  {
+   "headline": 11,
+   "q": "What is the normal fee for updating email in Aadhaar that UIDAI has waived for 2027?",
+   "options": [
+    "₹25",
+    "₹50",
+    "₹75",
+    "₹100"
+   ],
+   "answer": 2,
+   "explain": "The normal ₹75 charge is waived on the Aadhaar app till 31 December 2027."
+  },
+  {
+   "headline": 12,
+   "q": "Under which Article of the Constitution are Supplementary Demands for Grants presented?",
+   "options": [
+    "Article 110",
+    "Article 112",
+    "Article 123",
+    "Article 115"
+   ],
+   "answer": 3,
+   "explain": "Article 115 deals with supplementary, additional or excess grants; Article 112 is the Annual Financial Statement (Budget)."
+  }
+ ],
+ "ai": [
+  {
+   "aud": "students",
+   "place": "New Delhi · India",
+   "title": "NDMC schools start an AI education programme; new computer lab opens at Navyug School.",
+   "summary": "The New Delhi Municipal Council (NDMC) has launched an AI education programme for its schools. Chairman Manoj Kumar Dwivedi announced it while opening an upgraded computer lab at Navyug School, Sarojini Nagar, with 20 computers donated by IDBI Bank; it will serve about 200 students a day. Students will learn AI basics, coding and computer applications. It builds on a 12-week AI literacy course that reached about 2,741 students of Classes 9-12 in nine NDMC schools, covering prompt writing, responsible use, data privacy and deepfakes. Dwivedi said computer skills matter for arts and commerce students too, not just science.",
+   "gk": "A deepfake is a fake photo, video or audio made with AI to look real. CSR (Corporate Social Responsibility) spending is compulsory for large companies under the Companies Act, 2013.",
+   "source": "Elets digitalLEARNING, 28 Dec 2026",
+   "url": "https://digitallearning.eletsonline.com/2026/12/ndmc-ai-education-schools/",
+   "quiz": {
+    "q": "About how many NDMC students took the 12-week AI literacy course?",
+    "options": [
+     "200",
+     "2,741",
+     "20",
+     "27,410"
+    ],
+    "answer": 1,
+    "explain": "About 2,741 students of Classes 9 to 12 in nine NDMC schools took the course."
+   }
+  },
+  {
+   "aud": "students",
+   "place": "United States",
+   "title": "Experts say 2027 will be the year schools deal with 'agentic AI'.",
+   "summary": "In EdSurge's look ahead to 2027, education experts said AI was behind nearly every big education story of 2026. Helen Crompton of Old Dominion University predicts 2027 is when education begins to grapple with agentic AI, tools that can carry out tasks on their own. Mike Kentz of AI Friction Labs expects many high school and college teachers to learn to 'vibe-code' (build apps by describing them to AI). Jean-Claude Brizard of Digital Promise expects schools to demand proof that AI tools are effective and safe before using them.",
+   "gk": "'Agentic AI' means AI that can plan and take actions to finish a goal, not just answer a question. Always check AI answers with a trusted source.",
+   "source": "EdSurge, 22 Dec 2026",
+   "url": "https://www.edsurge.com/news/whats-ahead-for-education-and-edtech-in-2027",
+   "quiz": {
+    "q": "What is 'agentic AI'?",
+    "options": [
+     "AI that only draws pictures",
+     "AI that can plan and carry out tasks on its own",
+     "A robot teacher",
+     "AI used only by spies"
+    ],
+    "answer": 1,
+    "explain": "Agentic AI can take actions step by step to complete a goal."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "Mumbai · India",
+   "title": "RBI survey: 88% of banks and NBFCs surveyed use generative AI; 70% saw AI-assisted attack attempts.",
+   "summary": "The RBI's Financial Stability Report (December 2026) includes a technology survey of 18 banks and eight NBFCs. It found that 88% used generative AI and 54% used agentic AI, while around 70% had detected attempts at AI-assisted cyberattacks. The report flags risks from shared technology providers, quantum computing and AI models, and recommends board-approved AI policies.",
+   "gk": "NBFCs (Non-Banking Financial Companies) give loans but cannot accept demand deposits or issue cheques. The RBI's FREE-AI committee framed a framework for responsible AI in finance in 2025.",
+   "source": "VisionIAS News Today, 31 Dec 2026",
+   "url": "https://visionias.in/current-affairs/news-today/2026-12-31/economy/rbi-financial-stability-report-december-2026",
+   "exam": "FSR Dec 2026 tech survey (18 banks + 8 NBFCs): GenAI 88%, agentic AI 54%, AI-assisted attack attempts ~70%.",
+   "quiz": {
+    "q": "What share of surveyed banks and NBFCs used generative AI, as per RBI's FSR?",
+    "options": [
+     "54%",
+     "70%",
+     "88%",
+     "26%"
+    ],
+    "answer": 2,
+    "explain": "88% used generative AI; 54% used agentic AI."
+   }
+  },
+  {
+   "aud": "adults",
+   "place": "Patna · Bihar",
+   "title": "Bihar asked 5.24 lakh government teachers to finish an AI course on iGOT Karmayogi by 31 December.",
+   "summary": "Bihar's Education Department directed about 5.24 lakh teachers in 76,054 government schools to register on the iGOT Karmayogi portal by 10 December 2026 and complete at least one AI-related course by 31 December 2026. Ten courses are offered, such as 'Introduction to Artificial Intelligence', 'Ethical Use of Artificial Intelligence' and 'Getting Started with ChatGPT for Educators'. District Education Officers monitor progress, with headmasters supporting teachers.",
+   "gk": "iGOT Karmayogi is the Government of India's online training platform for public servants under Mission Karmayogi (National Programme for Civil Services Capacity Building), launched in 2020.",
+   "source": "Global Education News and KollegeApply, 5 Dec 2026",
+   "url": "https://globaleducationnews.org/ai-enters-government-classrooms-bihar-sets-training-deadline-for-5-24-lakh-teachers/",
+   "exam": "Mission Karmayogi (2020) → iGOT Karmayogi platform; Bihar: 5.24 lakh teachers, 76,054 schools, AI course deadline 31 Dec 2026.",
+   "quiz": {
+    "q": "On which platform were Bihar's teachers asked to take AI courses?",
+    "options": [
+     "DIKSHA",
+     "SWAYAM",
+     "iGOT Karmayogi",
+     "PM eVidya"
+    ],
+    "answer": 2,
+    "explain": "Teachers register and complete the AI courses on the iGOT Karmayogi portal."
+   }
+  }
+ ],
+ "weather": {
+  "city": "Delhi-NCR",
+  "days": [
+   {
+    "date": "2027-01-01",
+    "condition": "Shallow to moderate fog in the morning, dense in places; cold",
+    "max": 18,
+    "min": 6
+   },
+   {
+    "date": "2027-01-02",
+    "condition": "Morning fog; partly cloudy",
+    "max": 18,
+    "min": 7
+   },
+   {
+    "date": "2027-01-03",
+    "condition": "Cloudy; light rain possible in isolated places",
+    "max": 19,
+    "min": 9
+   },
+   {
+    "date": "2027-01-04",
+    "condition": "Partly cloudy; nights less cold",
+    "max": 20,
+    "min": 10
+   },
+   {
+    "date": "2027-01-05",
+    "condition": "Morning fog; partly cloudy",
+    "max": 20,
+    "min": 9
+   }
+  ],
+  "facts": [
+   {
+    "label": "Sunrise",
+    "value": "about 07:15"
+   },
+   {
+    "label": "Sunset",
+    "value": "about 17:38"
+   },
+   {
+    "label": "Thursday's max (Safdarjung)",
+    "value": "18.6 °C, 1.8 °C below normal"
+   },
+   {
+    "label": "Thursday's min (Safdarjung)",
+    "value": "7.0 °C, near normal; Palam was coldest at 4.9 °C"
+   }
+  ],
+  "note": "IMD's bulletin of 30 December gave Delhi a maximum of 17-19 °C and a minimum of 4-6 °C for New Year's Day, though some reports put the minimum at 7-9 °C; the figures shown are from the middle of these ranges. Saturday: 17-19 °C / 6-8 °C. A Western Disturbance (2-4 January) may bring isolated light rain on Sunday 3 January, with nights 2-4 °C warmer. Figures for 3-5 January are estimates. Winds are weak, so fog and pollution may linger in the mornings.",
+  "regions": [
+   {
+    "icon": "fog",
+    "alert": true,
+    "name": "Uttar Pradesh, Punjab & Haryana",
+    "outlook": "Severe cold wave and very dense fog alerts in Meerut, Agra, Aligarh, Lucknow, Kanpur, Prayagraj, and in Amritsar, Ludhiana, Ambala and Hisar; light to moderate rain in Punjab and Haryana on 3 January."
+   },
+   {
+    "icon": "snow",
+    "alert": false,
+    "name": "Jammu & Kashmir and Ladakh",
+    "outlook": "Snow in the higher reaches including Gulmarg, Pahalgam and Sonamarg, sub-zero nights in Srinagar; widespread rain and snow likely around 3-4 January."
+   },
+   {
+    "icon": "snow",
+    "alert": false,
+    "name": "Himachal Pradesh & Uttarakhand",
+    "outlook": "Snow in Lahaul-Spiti, Kinnaur and higher areas on New Year's Day; dense fog in Dehradun and Haridwar, rain in places till 3 January."
+   },
+   {
+    "icon": "fog",
+    "alert": false,
+    "name": "Bihar, Odisha & Rajasthan",
+    "outlook": "Dense to very dense fog in Bihar and Odisha in the mornings; fog in parts of Rajasthan."
+   },
+   {
+    "icon": "smog",
+    "alert": false,
+    "name": "Delhi-NCR air",
+    "outlook": "Air quality is 'poor' (Delhi AQI 235 on Thursday morning); weak winds and fog can trap pollution."
+   }
+  ],
+  "source": "Business Standard (31 Dec 2026, citing IMD), News24 (1 Jan 2027, citing IMD), Informalnewz (31 Dec 2026) and Flickonclick (31 Dec 2026)",
+  "url": "https://www.business-standard.com/india-news/delhi-air-pollution-poor-air-persists-as-capital-records-an-aqi-of-235-126123100077_1.html"
+ },
+ "aqi": {
+  "asOf": "CPCB readings reported on the morning of Thursday, 31 December (Delhi: 7 am average). No newer NCR city figures were available at the time of publishing.",
+  "cities": [
+   {
+    "name": "Ghaziabad",
+    "aqi": 140,
+    "home": true
+   },
+   {
+    "name": "Delhi",
+    "aqi": 235
+   },
+   {
+    "name": "Noida",
+    "aqi": 122
+   },
+   {
+    "name": "Gurugram",
+    "aqi": 189
+   },
+   {
+    "name": "Faridabad",
+    "aqi": 124
+   }
+  ],
+  "note": "Delhi's air was 'poor' (AQI 235) on Thursday morning, worse than 203 a day earlier. Ghaziabad (140), Noida (122), Gurugram (189) and Faridabad (124) were 'moderate'. GRAP Stage II is in force in Delhi-NCR, as per the CAQM website. Weak winds and fog may make the air worse on New Year's Day, so check live readings before outdoor activity.",
+  "source": "Business Standard (CPCB data), 31 Dec 2026",
+  "url": "https://www.business-standard.com/india-news/delhi-air-pollution-poor-air-persists-as-capital-records-an-aqi-of-235-126123100077_1.html"
+ }
+}
